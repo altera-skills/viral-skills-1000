@@ -1,0 +1,5 @@
+name: ai-hours-mission-log
+title: "AI Hours Mission Log"
+description: "A space mission log for AI session hours: launch, anomalies, and contact with mission control."
+category: Viral Skills
+include_in_prompt: true

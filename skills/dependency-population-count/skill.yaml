@@ -1,0 +1,5 @@
+name: dependency-population-count
+title: "Dependency Population Count"
+description: "A census report on dependencies: population, growth, migration and one ghost town."
+category: Viral Skills
+include_in_prompt: true

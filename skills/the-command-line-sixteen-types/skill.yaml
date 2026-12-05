@@ -1,0 +1,5 @@
+name: the-command-line-sixteen-types
+title: "The Command Line Sixteen Types"
+description: "A 16-type personality test scored from terminal history: your type, strengths and blind spot."
+category: Viral Skills
+include_in_prompt: true

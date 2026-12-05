@@ -1,0 +1,5 @@
+name: binge-scoreboard
+title: "Binge Scoreboard"
+description: "Live sports commentary on watch history: play-by-play, stats and a post-match interview."
+category: Viral Skills
+include_in_prompt: true

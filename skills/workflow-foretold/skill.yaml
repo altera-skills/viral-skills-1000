@@ -1,0 +1,5 @@
+name: workflow-foretold
+title: "Workflow Foretold"
+description: "A prophecy scroll for agent tool calls: three predictions, each tied to a real pattern."
+category: Viral Skills
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: flashcard-zoo
+title: "Flashcard Zoo"
+description: "A zoo exhibit for flashcards: species signs, endangered list and feeding times."
+category: Viral Skills
+include_in_prompt: true

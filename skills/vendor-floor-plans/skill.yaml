@@ -1,0 +1,5 @@
+name: vendor-floor-plans
+title: "Vendor Floor Plans"
+description: "A real-estate listing for dependencies: 'cozy', 'full of character', priced to move."
+category: Viral Skills
+include_in_prompt: true

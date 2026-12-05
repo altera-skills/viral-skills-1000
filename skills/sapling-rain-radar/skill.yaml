@@ -1,0 +1,5 @@
+name: sapling-rain-radar
+title: "Sapling Rain Radar"
+description: "A weather forecast for branches: today's conditions, risk of storms and a 7-day outlook."
+category: Viral Skills
+include_in_prompt: true

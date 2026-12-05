@@ -1,0 +1,5 @@
+name: commit-yearbook
+title: "Commit Yearbook"
+description: "Yearbook superlatives for commit times: Most Likely To..., class photos and a signature page."
+category: Viral Skills
+include_in_prompt: true

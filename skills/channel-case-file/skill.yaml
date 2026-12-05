@@ -1,0 +1,5 @@
+name: channel-case-file
+title: "Channel Case File"
+description: "A detective case file on channel stats: clues, suspects, timeline and the twist ending."
+category: Viral Skills
+include_in_prompt: true

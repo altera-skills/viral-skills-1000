@@ -1,0 +1,5 @@
+name: keystrokes-cards-of-terminal
+title: "Keystrokes Cards of Terminal"
+description: "A three-card tarot pull from terminal history: past, present and the card you keep avoiding."
+category: Viral Skills
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: the-billing-launchpad
+title: "The Billing Launchpad"
+description: "A space mission log for invoices: launch, anomalies, and contact with mission control."
+category: Viral Skills
+include_in_prompt: true

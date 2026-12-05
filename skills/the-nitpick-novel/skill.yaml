@@ -1,0 +1,5 @@
+name: the-nitpick-novel
+title: "The Nitpick Novel"
+description: "A book cover and blurb for code reviews: title, chapter list and a review quote."
+category: Viral Skills
+include_in_prompt: true

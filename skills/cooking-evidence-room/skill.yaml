@@ -1,0 +1,5 @@
+name: cooking-evidence-room
+title: "Cooking Evidence Room"
+description: "A mock trial of cooking history: charges, evidence with receipts, a defence and a verdict card."
+category: Viral Skills
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: loadout-cards-of-skill
+title: "Loadout Cards of Skill"
+description: "A three-card tarot pull from skills used: past, present and the card you keep avoiding."
+category: Viral Skills
+include_in_prompt: true

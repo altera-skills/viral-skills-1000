@@ -1,0 +1,5 @@
+name: commit-trading-card
+title: "Commit Trading Card"
+description: "A collectible trading card for commit times: rarity, stats, special move and a weakness."
+category: Viral Skills
+include_in_prompt: true

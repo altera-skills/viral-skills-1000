@@ -1,0 +1,5 @@
+name: snapshot-seeds
+title: "Snapshot Seeds"
+description: "A single-elimination bracket for photo library: seeds, upsets and one champion."
+category: Viral Skills
+include_in_prompt: true

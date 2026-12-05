@@ -1,0 +1,5 @@
+name: listening-board-game
+title: "Listening Board Game"
+description: "A board game built from listening history: board, cards, house rules and one broken strategy."
+category: Viral Skills
+include_in_prompt: true

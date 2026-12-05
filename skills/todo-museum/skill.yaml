@@ -1,0 +1,5 @@
+name: todo-museum
+title: TODO Museum
+description: "A museum for the TODOs your codebase forgot. Now with carbon dating."
+category: Viral Skills
+include_in_prompt: true

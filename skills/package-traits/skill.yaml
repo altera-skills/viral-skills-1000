@@ -1,0 +1,5 @@
+name: package-traits
+title: "Package Traits"
+description: "A 16-type personality test scored from dependencies: your type, strengths and blind spot."
+category: Viral Skills
+include_in_prompt: true

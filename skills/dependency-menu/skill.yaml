@@ -1,0 +1,5 @@
+name: dependency-menu
+title: "Dependency Menu"
+description: "A restaurant menu and critic review of dependencies: signature dishes and one to send back."
+category: Viral Skills
+include_in_prompt: true

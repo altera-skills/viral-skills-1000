@@ -1,0 +1,5 @@
+name: diff-hidden-riches
+title: "Diff Hidden Riches"
+description: "A treasure map of pull requests: X marks the valuable thing buried three folders deep."
+category: Viral Skills
+include_in_prompt: true

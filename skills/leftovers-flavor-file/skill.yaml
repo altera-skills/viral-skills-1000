@@ -1,0 +1,5 @@
+name: leftovers-flavor-file
+title: "Leftovers Flavor File"
+description: "A recipe card for cooking history: ingredients, method, and why it sometimes fails."
+category: Viral Skills
+include_in_prompt: true

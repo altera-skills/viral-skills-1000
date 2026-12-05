@@ -1,0 +1,5 @@
+name: diary-of-calendar
+title: "Diary of Calendar"
+description: "A diary written by calendar: entries in its voice, based on real events."
+category: Viral Skills
+include_in_prompt: true

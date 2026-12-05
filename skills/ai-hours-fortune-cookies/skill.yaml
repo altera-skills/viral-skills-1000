@@ -1,0 +1,5 @@
+name: ai-hours-fortune-cookies
+title: "AI Hours Fortune Cookies"
+description: "Fortune cookies baked from AI session hours: one a day, each with a lucky number from real data."
+category: Viral Skills
+include_in_prompt: true

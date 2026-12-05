@@ -1,0 +1,5 @@
+name: meeting-mission-log
+title: "Meeting Mission Log"
+description: "A space mission log for meeting notes: launch, anomalies, and contact with mission control."
+category: Viral Skills
+include_in_prompt: true

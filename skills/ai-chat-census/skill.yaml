@@ -1,0 +1,5 @@
+name: ai-chat-census
+title: "AI Chat Census"
+description: "A census report on AI chats: population, growth, migration and one ghost town."
+category: Viral Skills
+include_in_prompt: true

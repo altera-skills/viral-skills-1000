@@ -1,0 +1,5 @@
+name: downloads-garden-report
+title: "Downloads Garden Report"
+description: "A garden report on downloads folder: what is growing, what needs water, what quietly died."
+category: Viral Skills
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: reading-list-report-card
+title: "Reading List Report Card"
+description: "A school report card for reading list: grades per subject, teacher comments and attendance."
+category: Viral Skills
+include_in_prompt: true

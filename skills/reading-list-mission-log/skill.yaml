@@ -1,0 +1,5 @@
+name: reading-list-mission-log
+title: "Reading List Mission Log"
+description: "A space mission log for reading list: launch, anomalies, and contact with mission control."
+category: Viral Skills
+include_in_prompt: true

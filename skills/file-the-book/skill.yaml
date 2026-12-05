@@ -1,0 +1,5 @@
+name: file-the-book
+title: "File: The Book"
+description: "A book cover and blurb for files: title, chapter list and a review quote."
+category: Viral Skills
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: the-approval-predictions
+title: "The Approval Predictions"
+description: "A prophecy scroll for pull requests: three predictions, each tied to a real pattern."
+category: Viral Skills
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: title-slide-seeds
+title: "Title Slide Seeds"
+description: "A single-elimination bracket for slide decks: seeds, upsets and one champion."
+category: Viral Skills
+include_in_prompt: true

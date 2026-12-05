@@ -1,0 +1,5 @@
+name: tool-call-awards
+title: "Tool Call Awards"
+description: "An award show for agent tool calls: nominees, winners, acceptance speeches and one lifetime award."
+category: Viral Skills
+include_in_prompt: true

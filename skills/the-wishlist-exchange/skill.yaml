@@ -1,0 +1,5 @@
+name: the-wishlist-exchange
+title: "The Wishlist Exchange"
+description: "A stock ticker for order history: price moves, analyst notes and a buy/sell/hold verdict."
+category: Viral Skills
+include_in_prompt: true

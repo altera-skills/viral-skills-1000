@@ -1,0 +1,5 @@
+name: flake-sale-room
+title: "Flake Sale Room"
+description: "An auction catalogue for test results: lots, provenance, estimates and one bidding war."
+category: Viral Skills
+include_in_prompt: true

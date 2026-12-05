@@ -1,0 +1,5 @@
+name: the-nitpick-temperament
+title: "The Nitpick Temperament"
+description: "A 16-type personality test scored from code reviews: your type, strengths and blind spot."
+category: Viral Skills
+include_in_prompt: true

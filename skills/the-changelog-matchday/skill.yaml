@@ -1,0 +1,5 @@
+name: the-changelog-matchday
+title: "The Changelog Matchday"
+description: "Live sports commentary on release notes: play-by-play, stats and a post-match interview."
+category: Viral Skills
+include_in_prompt: true

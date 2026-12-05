@@ -1,0 +1,5 @@
+name: patch-blurb
+title: "Patch Blurb"
+description: "A book cover and blurb for bugs and issues: title, chapter list and a review quote."
+category: Viral Skills
+include_in_prompt: true

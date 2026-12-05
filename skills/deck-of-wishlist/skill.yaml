@@ -1,0 +1,5 @@
+name: deck-of-wishlist
+title: "Deck of Wishlist"
+description: "A collectible trading card for order history: rarity, stats, special move and a weakness."
+category: Viral Skills
+include_in_prompt: true

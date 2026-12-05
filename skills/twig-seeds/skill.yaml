@@ -1,0 +1,5 @@
+name: twig-seeds
+title: "Twig Seeds"
+description: "A single-elimination bracket for branches: seeds, upsets and one champion."
+category: Viral Skills
+include_in_prompt: true

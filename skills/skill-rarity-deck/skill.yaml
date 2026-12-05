@@ -1,0 +1,5 @@
+name: skill-rarity-deck
+title: "Skill Rarity Deck"
+description: "A collectible trading card for skills used: rarity, stats, special move and a weakness."
+category: Viral Skills
+include_in_prompt: true

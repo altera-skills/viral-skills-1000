@@ -1,0 +1,5 @@
+name: command-line-numbers-game
+title: "Command Line Numbers Game"
+description: "A lottery ticket drawn from terminal history: lucky numbers, odds, and last week's near-miss."
+category: Viral Skills
+include_in_prompt: true

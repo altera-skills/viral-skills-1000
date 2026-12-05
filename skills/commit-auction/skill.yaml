@@ -1,0 +1,5 @@
+name: commit-auction
+title: "Commit Auction"
+description: "An auction catalogue for commit times: lots, provenance, estimates and one bidding war."
+category: Viral Skills
+include_in_prompt: true

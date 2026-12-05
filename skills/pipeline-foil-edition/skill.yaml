@@ -1,0 +1,5 @@
+name: pipeline-foil-edition
+title: "Pipeline Foil Edition"
+description: "A collectible trading card for test results: rarity, stats, special move and a weakness."
+category: Viral Skills
+include_in_prompt: true

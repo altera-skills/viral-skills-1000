@@ -1,0 +1,5 @@
+name: playlist-recipe
+title: "Playlist Recipe"
+description: "A recipe card for playlists: ingredients, method, and why it sometimes fails."
+category: Viral Skills
+include_in_prompt: true

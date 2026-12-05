@@ -1,0 +1,5 @@
+name: the-blueprint-maps
+title: "The Blueprint Maps"
+description: "An atlas of repo structure: regions, borders, capital city and uncharted territory."
+category: Viral Skills
+include_in_prompt: true

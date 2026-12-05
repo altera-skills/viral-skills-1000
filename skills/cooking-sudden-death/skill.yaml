@@ -1,0 +1,5 @@
+name: cooking-sudden-death
+title: "Cooking Sudden Death"
+description: "A single-elimination bracket for cooking history: seeds, upsets and one champion."
+category: Viral Skills
+include_in_prompt: true

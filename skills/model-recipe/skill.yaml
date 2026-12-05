@@ -1,0 +1,5 @@
+name: model-recipe
+title: "Model Recipe"
+description: "A recipe card for model usage: ingredients, method, and why it sometimes fails."
+category: Viral Skills
+include_in_prompt: true

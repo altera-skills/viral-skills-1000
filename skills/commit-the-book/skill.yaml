@@ -1,0 +1,5 @@
+name: commit-the-book
+title: "Commit: The Book"
+description: "A book cover and blurb for commit times: title, chapter list and a review quote."
+category: Viral Skills
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: habit-personality-test
+title: "Habit Personality Test"
+description: "A 16-type personality test scored from habit tracker: your type, strengths and blind spot."
+category: Viral Skills
+include_in_prompt: true

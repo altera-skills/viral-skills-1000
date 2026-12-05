@@ -1,0 +1,5 @@
+name: the-footnote-novel
+title: "The Footnote Novel"
+description: "A book cover and blurb for commit messages: title, chapter list and a review quote."
+category: Viral Skills
+include_in_prompt: true

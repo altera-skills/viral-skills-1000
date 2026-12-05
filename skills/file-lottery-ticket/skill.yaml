@@ -1,0 +1,5 @@
+name: file-lottery-ticket
+title: "File Lottery Ticket"
+description: "A lottery ticket drawn from files: lucky numbers, odds, and last week's near-miss."
+category: Viral Skills
+include_in_prompt: true

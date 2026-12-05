@@ -1,0 +1,5 @@
+name: morning-pages-analyst-desk
+title: "Morning Pages Analyst Desk"
+description: "A stock ticker for journal: price moves, analyst notes and a buy/sell/hold verdict."
+category: Viral Skills
+include_in_prompt: true

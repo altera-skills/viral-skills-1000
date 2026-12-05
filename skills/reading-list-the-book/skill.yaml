@@ -1,0 +1,5 @@
+name: reading-list-the-book
+title: "Reading List: The Book"
+description: "A book cover and blurb for reading list: title, chapter list and a review quote."
+category: Viral Skills
+include_in_prompt: true

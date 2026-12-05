@@ -1,0 +1,5 @@
+name: the-totals-pull
+title: "The Totals Pull"
+description: "A collectible trading card for spreadsheets: rarity, stats, special move and a weakness."
+category: Viral Skills
+include_in_prompt: true

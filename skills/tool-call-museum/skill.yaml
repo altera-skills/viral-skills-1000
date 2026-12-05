@@ -1,0 +1,5 @@
+name: tool-call-museum
+title: "Tool Call Museum"
+description: "A museum exhibit of agent tool calls: oldest artefacts carbon-dated, labelled and lit like treasures."
+category: Viral Skills
+include_in_prompt: true

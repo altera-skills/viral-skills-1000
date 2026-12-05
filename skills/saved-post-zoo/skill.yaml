@@ -1,0 +1,5 @@
+name: saved-post-zoo
+title: "Saved Post Zoo"
+description: "A zoo exhibit for saved posts: species signs, endangered list and feeding times."
+category: Viral Skills
+include_in_prompt: true

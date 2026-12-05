@@ -1,0 +1,5 @@
+name: channel-prophecy
+title: "Channel Prophecy"
+description: "A prophecy scroll for channel stats: three predictions, each tied to a real pattern."
+category: Viral Skills
+include_in_prompt: true

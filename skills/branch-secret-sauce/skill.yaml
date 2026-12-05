@@ -1,0 +1,5 @@
+name: branch-secret-sauce
+title: "Branch Secret Sauce"
+description: "A recipe card for branches: ingredients, method, and why it sometimes fails."
+category: Viral Skills
+include_in_prompt: true

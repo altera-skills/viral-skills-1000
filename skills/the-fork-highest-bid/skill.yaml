@@ -1,0 +1,5 @@
+name: the-fork-highest-bid
+title: "The Fork Highest Bid"
+description: "An auction catalogue for branches: lots, provenance, estimates and one bidding war."
+category: Viral Skills
+include_in_prompt: true

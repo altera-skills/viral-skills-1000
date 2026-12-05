@@ -1,0 +1,5 @@
+name: commit-match-commentary
+title: "Commit Match Commentary"
+description: "Live sports commentary on commit times: play-by-play, stats and a post-match interview."
+category: Viral Skills
+include_in_prompt: true

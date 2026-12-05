@@ -1,0 +1,5 @@
+name: channel-mission-log
+title: "Channel Mission Log"
+description: "A space mission log for channel stats: launch, anomalies, and contact with mission control."
+category: Viral Skills
+include_in_prompt: true

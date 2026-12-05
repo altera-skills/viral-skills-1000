@@ -1,0 +1,5 @@
+name: file-ancestry
+title: "File Ancestry"
+description: "An ancestry DNA breakdown of files: percentages, origins and one surprising relative."
+category: Viral Skills
+include_in_prompt: true

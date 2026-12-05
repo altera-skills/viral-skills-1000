@@ -1,0 +1,5 @@
+name: notes-the-book
+title: "Notes: The Book"
+description: "A book cover and blurb for notes: title, chapter list and a review quote."
+category: Viral Skills
+include_in_prompt: true

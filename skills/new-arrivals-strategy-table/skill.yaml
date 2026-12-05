@@ -1,0 +1,5 @@
+name: new-arrivals-strategy-table
+title: "New Arrivals Strategy Table"
+description: "A board game built from downloads folder: board, cards, house rules and one broken strategy."
+category: Viral Skills
+include_in_prompt: true

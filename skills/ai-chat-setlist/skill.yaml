@@ -1,0 +1,5 @@
+name: ai-chat-setlist
+title: "AI Chat Setlist"
+description: "A concert setlist from AI chats: opener, deep cuts, encore and the song that always lands."
+category: Viral Skills
+include_in_prompt: true

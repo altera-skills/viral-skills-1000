@@ -1,0 +1,5 @@
+name: the-checkout-kitchen
+title: "The Checkout Kitchen"
+description: "A restaurant menu and critic review of order history: signature dishes and one to send back."
+category: Viral Skills
+include_in_prompt: true

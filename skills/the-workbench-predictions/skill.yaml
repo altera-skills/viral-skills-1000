@@ -1,0 +1,5 @@
+name: the-workbench-predictions
+title: "The Workbench Predictions"
+description: "A prophecy scroll for skills used: three predictions, each tied to a real pattern."
+category: Viral Skills
+include_in_prompt: true

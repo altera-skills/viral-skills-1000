@@ -1,0 +1,5 @@
+name: file-wanted-poster
+title: "File Wanted Poster"
+description: "Wanted posters for the repeat offenders hiding in files: crimes, aliases, reward."
+category: Viral Skills
+include_in_prompt: true

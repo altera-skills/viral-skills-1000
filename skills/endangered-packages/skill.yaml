@@ -1,0 +1,5 @@
+name: endangered-packages
+title: Endangered Packages
+description: "Conservation status for your dependencies: Least Concern to Extinct in the Wild."
+category: Viral Skills
+include_in_prompt: true

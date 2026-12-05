@@ -1,0 +1,5 @@
+name: the-quiz-marks
+title: "The Quiz Marks"
+description: "A school report card for flashcards: grades per subject, teacher comments and attendance."
+category: Viral Skills
+include_in_prompt: true

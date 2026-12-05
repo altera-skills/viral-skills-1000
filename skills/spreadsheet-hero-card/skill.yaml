@@ -1,0 +1,5 @@
+name: spreadsheet-hero-card
+title: "Spreadsheet Hero Card"
+description: "A superhero origin card from spreadsheets: powers, weakness and the origin incident."
+category: Viral Skills
+include_in_prompt: true

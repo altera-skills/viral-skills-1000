@@ -1,0 +1,5 @@
+name: video-project-census
+title: "Video Project Census"
+description: "A census report on video projects: population, growth, migration and one ghost town."
+category: Viral Skills
+include_in_prompt: true

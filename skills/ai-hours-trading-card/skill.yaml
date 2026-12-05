@@ -1,0 +1,5 @@
+name: ai-hours-trading-card
+title: "AI Hours Trading Card"
+description: "A collectible trading card for AI session hours: rarity, stats, special move and a weakness."
+category: Viral Skills
+include_in_prompt: true

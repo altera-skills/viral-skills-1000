@@ -1,0 +1,5 @@
+name: cooking-dice-roll
+title: "Cooking Dice Roll"
+description: "A board game built from cooking history: board, cards, house rules and one broken strategy."
+category: Viral Skills
+include_in_prompt: true

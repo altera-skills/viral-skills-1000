@@ -1,0 +1,5 @@
+name: listening-hero-card
+title: "Listening Hero Card"
+description: "A superhero origin card from listening history: powers, weakness and the origin incident."
+category: Viral Skills
+include_in_prompt: true

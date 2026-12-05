@@ -1,0 +1,5 @@
+name: file-olympics
+title: "File Olympics"
+description: "An Olympics for files: events, medal table and one photo-finish controversy."
+category: Viral Skills
+include_in_prompt: true

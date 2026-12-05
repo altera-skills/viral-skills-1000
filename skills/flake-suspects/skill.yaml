@@ -1,0 +1,5 @@
+name: flake-suspects
+title: "Flake Suspects"
+description: "A detective case file on test results: clues, suspects, timeline and the twist ending."
+category: Viral Skills
+include_in_prompt: true

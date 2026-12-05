@@ -1,0 +1,5 @@
+name: flashcard-auction
+title: "Flashcard Auction"
+description: "An auction catalogue for flashcards: lots, provenance, estimates and one bidding war."
+category: Viral Skills
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: the-milestone-exchange
+title: "The Milestone Exchange"
+description: "A stock ticker for release notes: price moves, analyst notes and a buy/sell/hold verdict."
+category: Viral Skills
+include_in_prompt: true

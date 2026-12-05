@@ -1,0 +1,5 @@
+name: commit-passport
+title: "Commit Passport"
+description: "A passport for commit times: stamps for every category, region and milestone reached."
+category: Viral Skills
+include_in_prompt: true

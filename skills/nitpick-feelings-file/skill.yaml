@@ -1,0 +1,5 @@
+name: nitpick-feelings-file
+title: "Nitpick Feelings File"
+description: "A gentle, funny therapy session for code reviews: patterns named, one small homework step."
+category: Viral Skills
+include_in_prompt: true

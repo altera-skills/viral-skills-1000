@@ -1,0 +1,5 @@
+name: the-review-queue-cookie-jar
+title: "The Review Queue Cookie Jar"
+description: "Fortune cookies baked from pull requests: one a day, each with a lucky number from real data."
+category: Viral Skills
+include_in_prompt: true

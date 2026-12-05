@@ -1,0 +1,5 @@
+name: file-time-capsule
+title: "File Time Capsule"
+description: "A time capsule of files: what future-you will find, and what present-you hid."
+category: Viral Skills
+include_in_prompt: true

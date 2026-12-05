@@ -1,0 +1,5 @@
+name: commit-time-capsule
+title: "Commit Time Capsule"
+description: "A time capsule of commit times: what future-you will find, and what present-you hid."
+category: Viral Skills
+include_in_prompt: true

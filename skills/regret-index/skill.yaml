@@ -1,0 +1,5 @@
+name: regret-index
+title: Regret Index
+description: "How fast do you undo your own work? Your Undo Half-Life, measured."
+category: Viral Skills
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: listening-trading-card
+title: "Listening Trading Card"
+description: "A collectible trading card for listening history: rarity, stats, special move and a weakness."
+category: Viral Skills
+include_in_prompt: true

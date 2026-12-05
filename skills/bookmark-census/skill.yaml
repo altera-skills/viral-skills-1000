@@ -1,0 +1,5 @@
+name: bookmark-census
+title: "Bookmark Census"
+description: "A census report on bookmarks: population, growth, migration and one ghost town."
+category: Viral Skills
+include_in_prompt: true

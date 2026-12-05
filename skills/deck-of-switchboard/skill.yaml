@@ -1,0 +1,5 @@
+name: deck-of-switchboard
+title: "Deck of Switchboard"
+description: "A collectible trading card for model usage: rarity, stats, special move and a weakness."
+category: Viral Skills
+include_in_prompt: true

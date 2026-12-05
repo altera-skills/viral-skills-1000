@@ -1,0 +1,5 @@
+name: listening-podcast
+title: "Listening Podcast"
+description: "A podcast episode about listening history: cold open, segments, and a listener question segment."
+category: Viral Skills
+include_in_prompt: true

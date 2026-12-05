@@ -1,0 +1,5 @@
+name: the-souvenir-cookbook
+title: "The Souvenir Cookbook"
+description: "A recipe card for travel history: ingredients, method, and why it sometimes fails."
+category: Viral Skills
+include_in_prompt: true

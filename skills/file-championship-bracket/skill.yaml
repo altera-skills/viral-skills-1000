@@ -1,0 +1,5 @@
+name: file-championship-bracket
+title: "File Championship Bracket"
+description: "A single-elimination bracket for files: seeds, upsets and one champion."
+category: Viral Skills
+include_in_prompt: true

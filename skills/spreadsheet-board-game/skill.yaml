@@ -1,0 +1,5 @@
+name: spreadsheet-board-game
+title: "Spreadsheet Board Game"
+description: "A board game built from spreadsheets: board, cards, house rules and one broken strategy."
+category: Viral Skills
+include_in_prompt: true

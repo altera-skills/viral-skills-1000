@@ -1,0 +1,5 @@
+name: repo-hammer-room
+title: "Repo Hammer Room"
+description: "An auction catalogue for repo structure: lots, provenance, estimates and one bidding war."
+category: Viral Skills
+include_in_prompt: true

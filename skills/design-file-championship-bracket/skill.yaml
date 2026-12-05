@@ -1,0 +1,5 @@
+name: design-file-championship-bracket
+title: "Design File Championship Bracket"
+description: "A single-elimination bracket for design files: seeds, upsets and one champion."
+category: Viral Skills
+include_in_prompt: true

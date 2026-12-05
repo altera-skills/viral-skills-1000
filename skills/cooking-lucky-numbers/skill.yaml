@@ -1,0 +1,5 @@
+name: cooking-lucky-numbers
+title: "Cooking Lucky Numbers"
+description: "Fortune cookies baked from cooking history: one a day, each with a lucky number from real data."
+category: Viral Skills
+include_in_prompt: true

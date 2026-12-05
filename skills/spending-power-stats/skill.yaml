@@ -1,0 +1,5 @@
+name: spending-power-stats
+title: "Spending Power Stats"
+description: "A collectible trading card for spending: rarity, stats, special move and a weakness."
+category: Viral Skills
+include_in_prompt: true

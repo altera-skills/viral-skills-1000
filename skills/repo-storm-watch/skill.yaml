@@ -1,0 +1,5 @@
+name: repo-storm-watch
+title: "Repo Storm Watch"
+description: "A weather forecast for repo structure: today's conditions, risk of storms and a 7-day outlook."
+category: Viral Skills
+include_in_prompt: true

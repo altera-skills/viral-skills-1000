@@ -1,0 +1,5 @@
+name: todo-treasure-map
+title: "TODO Treasure Map"
+description: "A treasure map of TODOs and comments: X marks the valuable thing buried three folders deep."
+category: Viral Skills
+include_in_prompt: true

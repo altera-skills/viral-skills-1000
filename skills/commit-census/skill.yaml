@@ -1,0 +1,5 @@
+name: commit-census
+title: "Commit Census"
+description: "A census report on commit times: population, growth, migration and one ghost town."
+category: Viral Skills
+include_in_prompt: true

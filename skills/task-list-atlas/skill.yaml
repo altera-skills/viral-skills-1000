@@ -1,0 +1,5 @@
+name: task-list-atlas
+title: "Task List Atlas"
+description: "An atlas of task list: regions, borders, capital city and uncharted territory."
+category: Viral Skills
+include_in_prompt: true

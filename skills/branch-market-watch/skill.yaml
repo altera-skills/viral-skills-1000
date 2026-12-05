@@ -1,0 +1,5 @@
+name: branch-market-watch
+title: "Branch Market Watch"
+description: "A stock ticker for branches: price moves, analyst notes and a buy/sell/hold verdict."
+category: Viral Skills
+include_in_prompt: true

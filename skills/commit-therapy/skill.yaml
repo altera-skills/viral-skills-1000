@@ -1,0 +1,5 @@
+name: commit-therapy
+title: "Commit Therapy"
+description: "A gentle, funny therapy session for commit times: patterns named, one small homework step."
+category: Viral Skills
+include_in_prompt: true

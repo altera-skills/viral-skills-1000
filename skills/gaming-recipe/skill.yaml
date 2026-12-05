@@ -1,0 +1,5 @@
+name: gaming-recipe
+title: "Gaming Recipe"
+description: "A recipe card for gaming stats: ingredients, method, and why it sometimes fails."
+category: Viral Skills
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: the-wordsmith-cape
+title: "The Wordsmith Cape"
+description: "A superhero origin card from commit messages: powers, weakness and the origin incident."
+category: Viral Skills
+include_in_prompt: true

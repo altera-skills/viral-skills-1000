@@ -1,0 +1,5 @@
+name: video-project-weather
+title: "Video Project Weather"
+description: "A weather forecast for video projects: today's conditions, risk of storms and a 7-day outlook."
+category: Viral Skills
+include_in_prompt: true

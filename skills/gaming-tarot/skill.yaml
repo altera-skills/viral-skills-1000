@@ -1,0 +1,5 @@
+name: gaming-tarot
+title: "Gaming Tarot"
+description: "A three-card tarot pull from gaming stats: past, present and the card you keep avoiding."
+category: Viral Skills
+include_in_prompt: true

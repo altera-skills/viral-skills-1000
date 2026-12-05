@@ -1,0 +1,5 @@
+name: the-engine-seedlings
+title: "The Engine Seedlings"
+description: "A garden report on model usage: what is growing, what needs water, what quietly died."
+category: Viral Skills
+include_in_prompt: true

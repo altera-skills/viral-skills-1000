@@ -1,0 +1,5 @@
+name: client-project-setlist
+title: "Client Project Setlist"
+description: "A concert setlist from client projects: opener, deep cuts, encore and the song that always lands."
+category: Viral Skills
+include_in_prompt: true

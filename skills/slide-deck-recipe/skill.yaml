@@ -1,0 +1,5 @@
+name: slide-deck-recipe
+title: "Slide Deck Recipe"
+description: "A recipe card for slide decks: ingredients, method, and why it sometimes fails."
+category: Viral Skills
+include_in_prompt: true

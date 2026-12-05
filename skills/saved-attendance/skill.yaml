@@ -1,0 +1,5 @@
+name: saved-attendance
+title: "Saved Attendance"
+description: "A school report card for saved posts: grades per subject, teacher comments and attendance."
+category: Viral Skills
+include_in_prompt: true

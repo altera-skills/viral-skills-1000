@@ -1,0 +1,5 @@
+name: deck-of-to-do
+title: "Deck of To-Do"
+description: "A collectible trading card for task list: rarity, stats, special move and a weakness."
+category: Viral Skills
+include_in_prompt: true

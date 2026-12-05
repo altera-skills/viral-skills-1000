@@ -1,0 +1,5 @@
+name: repro-steps-wild-ones
+title: "Repro Steps Wild Ones"
+description: "A zoo exhibit for bugs and issues: species signs, endangered list and feeding times."
+category: Viral Skills
+include_in_prompt: true

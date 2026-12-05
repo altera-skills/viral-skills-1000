@@ -1,0 +1,5 @@
+name: task-list-olympics
+title: "Task List Olympics"
+description: "An Olympics for task list: events, medal table and one photo-finish controversy."
+category: Viral Skills
+include_in_prompt: true

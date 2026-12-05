@@ -1,0 +1,5 @@
+name: review-queue-strategy-table
+title: "Review Queue Strategy Table"
+description: "A board game built from pull requests: board, cards, house rules and one broken strategy."
+category: Viral Skills
+include_in_prompt: true

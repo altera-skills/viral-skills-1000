@@ -1,0 +1,5 @@
+name: gremlin-blooms
+title: "Gremlin Blooms"
+description: "A garden report on bugs and issues: what is growing, what needs water, what quietly died."
+category: Viral Skills
+include_in_prompt: true

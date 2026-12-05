@@ -1,0 +1,5 @@
+name: commit-message-tarot
+title: "Commit Message Tarot"
+description: "A three-card tarot pull from commit messages: past, present and the card you keep avoiding."
+category: Viral Skills
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: deck-of-nitpick
+title: "Deck of Nitpick"
+description: "A collectible trading card for code reviews: rarity, stats, special move and a weakness."
+category: Viral Skills
+include_in_prompt: true

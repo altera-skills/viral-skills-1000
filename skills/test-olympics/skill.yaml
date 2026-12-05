@@ -1,0 +1,5 @@
+name: test-olympics
+title: Test Olympics
+description: "Your test suite competes: flakiest test takes gold, slowest takes the marathon."
+category: Viral Skills
+include_in_prompt: true

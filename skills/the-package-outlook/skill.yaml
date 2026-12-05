@@ -1,0 +1,5 @@
+name: the-package-outlook
+title: "The Package Outlook"
+description: "A weather forecast for dependencies: today's conditions, risk of storms and a 7-day outlook."
+category: Viral Skills
+include_in_prompt: true

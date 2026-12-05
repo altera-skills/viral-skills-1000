@@ -1,0 +1,5 @@
+name: skill-case-file
+title: "Skill Case File"
+description: "A detective case file on skills used: clues, suspects, timeline and the twist ending."
+category: Viral Skills
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: the-blueprint-gallery
+title: "The Blueprint Gallery"
+description: "A museum exhibit of repo structure: oldest artefacts carbon-dated, labelled and lit like treasures."
+category: Viral Skills
+include_in_prompt: true

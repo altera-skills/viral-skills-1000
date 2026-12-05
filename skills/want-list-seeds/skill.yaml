@@ -1,0 +1,5 @@
+name: want-list-seeds
+title: "Want List Seeds"
+description: "A single-elimination bracket for wishlist: seeds, upsets and one champion."
+category: Viral Skills
+include_in_prompt: true

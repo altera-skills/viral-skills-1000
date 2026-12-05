@@ -1,0 +1,5 @@
+name: channel-menu
+title: "Channel Menu"
+description: "A restaurant menu and critic review of channel stats: signature dishes and one to send back."
+category: Viral Skills
+include_in_prompt: true

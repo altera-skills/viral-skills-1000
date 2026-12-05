@@ -1,0 +1,5 @@
+name: skill-treasure-map
+title: "Skill Treasure Map"
+description: "A treasure map of skills used: X marks the valuable thing buried three folders deep."
+category: Viral Skills
+include_in_prompt: true

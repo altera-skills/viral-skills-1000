@@ -1,0 +1,5 @@
+name: skill-listing
+title: "Skill Listing"
+description: "A real-estate listing for skills used: 'cozy', 'full of character', priced to move."
+category: Viral Skills
+include_in_prompt: true

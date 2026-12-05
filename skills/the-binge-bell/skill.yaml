@@ -1,0 +1,5 @@
+name: the-binge-bell
+title: "The Binge Bell"
+description: "A stock ticker for watch history: price moves, analyst notes and a buy/sell/hold verdict."
+category: Viral Skills
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: task-list-wanted-poster
+title: "Task List Wanted Poster"
+description: "Wanted posters for the repeat offenders hiding in task list: crimes, aliases, reward."
+category: Viral Skills
+include_in_prompt: true

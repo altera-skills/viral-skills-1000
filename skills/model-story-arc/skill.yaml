@@ -1,0 +1,5 @@
+name: model-story-arc
+title: "Model Story Arc"
+description: "A book cover and blurb for model usage: title, chapter list and a review quote."
+category: Viral Skills
+include_in_prompt: true

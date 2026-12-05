@@ -1,0 +1,5 @@
+name: approval-sound-booth
+title: "Approval Sound Booth"
+description: "A podcast episode about pull requests: cold open, segments, and a listener question segment."
+category: Viral Skills
+include_in_prompt: true

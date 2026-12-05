@@ -1,0 +1,5 @@
+name: upstream-tombstones
+title: "Upstream Tombstones"
+description: "A funny funeral for the parts of dependencies that are gone: epitaphs and a memorial card."
+category: Viral Skills
+include_in_prompt: true

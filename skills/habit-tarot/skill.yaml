@@ -1,0 +1,5 @@
+name: habit-tarot
+title: "Habit Tarot"
+description: "A three-card tarot pull from habit tracker: past, present and the card you keep avoiding."
+category: Viral Skills
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: post-draft-tarot
+title: "Post Draft Tarot"
+description: "A three-card tarot pull from post drafts: past, present and the card you keep avoiding."
+category: Viral Skills
+include_in_prompt: true

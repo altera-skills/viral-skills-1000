@@ -1,0 +1,5 @@
+name: the-approval-draw
+title: "The Approval Draw"
+description: "A lottery ticket drawn from pull requests: lucky numbers, odds, and last week's near-miss."
+category: Viral Skills
+include_in_prompt: true

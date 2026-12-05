@@ -1,0 +1,5 @@
+name: the-version-pin-pull
+title: "The Version Pin Pull"
+description: "A collectible trading card for dependencies: rarity, stats, special move and a weakness."
+category: Viral Skills
+include_in_prompt: true

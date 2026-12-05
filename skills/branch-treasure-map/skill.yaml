@@ -1,0 +1,5 @@
+name: branch-treasure-map
+title: "Branch Treasure Map"
+description: "A treasure map of branches: X marks the valuable thing buried three folders deep."
+category: Viral Skills
+include_in_prompt: true

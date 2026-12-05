@@ -1,0 +1,5 @@
+name: ai-chat-trading-card
+title: "AI Chat Trading Card"
+description: "A collectible trading card for AI chats: rarity, stats, special move and a weakness."
+category: Viral Skills
+include_in_prompt: true

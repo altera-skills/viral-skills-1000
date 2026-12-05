@@ -1,0 +1,5 @@
+name: the-revisit-bell
+title: "The Revisit Bell"
+description: "A stock ticker for saved posts: price moves, analyst notes and a buy/sell/hold verdict."
+category: Viral Skills
+include_in_prompt: true
