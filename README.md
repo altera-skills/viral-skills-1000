@@ -1044,6 +1044,7 @@ agent's skills folder, then invoke its trigger (for example `/echo-meter`).
 
 ## Catalog files
 
+- [ALL-1000-NAMES.md](ALL-1000-NAMES.md) — plain list of all 1000 skill names
 - [CATALOG.md](CATALOG.md) — full ranked catalog of all 1000
 - [catalog.json](catalog.json) — machine-readable catalog
 - [REVIVED.md](REVIVED.md) — the 536 skills renamed with coined unique names
