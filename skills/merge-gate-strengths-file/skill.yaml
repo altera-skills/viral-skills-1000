@@ -1,5 +1,0 @@
-name: merge-gate-strengths-file
-title: "Merge Gate Strengths File"
-description: "A coach's scouting report on pull requests: strengths, tendencies and how to beat it."
-category: Viral Skills
-include_in_prompt: true

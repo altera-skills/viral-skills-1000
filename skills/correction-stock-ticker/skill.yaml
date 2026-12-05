@@ -1,5 +1,0 @@
-name: correction-stock-ticker
-title: "Correction Stock Ticker"
-description: "A stock ticker for AI corrections: price moves, analyst notes and a buy/sell/hold verdict."
-category: Viral Skills
-include_in_prompt: true

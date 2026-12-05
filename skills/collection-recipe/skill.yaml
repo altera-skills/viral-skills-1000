@@ -1,5 +1,0 @@
-name: collection-recipe
-title: "Collection Recipe"
-description: "A recipe card for collection: ingredients, method, and why it sometimes fails."
-category: Viral Skills
-include_in_prompt: true

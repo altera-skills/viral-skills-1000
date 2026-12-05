@@ -1,51 +1,1047 @@
-# 1000 Viral Agent Skills
+# Viral Skills 1000
 
-1000 original, share-ready skills for AI coding agents (Claude Code style `SKILL.md` folders).
+**1000 original agent skills — each one in its own repository.**
 
-Every skill turns your own local data — git history, test reports, AI chat sessions, calendars, notes and more — into a result worth screenshotting: a score, a verdict, a medal table, a birthday card. Every number is computed from real local receipts. Nothing is invented, nothing leaves your machine, and people are never ranked or named on share cards.
+Every skill here is an original concept, built to be shared: local-only data,
+receipts-first outputs, and a share card designed to travel. Skills are ranked
+by a transparent viral heuristic (familiarity + specificity + identity + visual
++ loop + safety + novelty). Scores are predictions, never guarantees.
 
-## Highlights
+## Top 10
 
-| # | Skill | What it does |
-|---|-------|--------------|
-| 1 | **Echo Meter** `/echo-meter` | How much does your AI just agree with you? A personal echo score from your own chats. |
-| 2 | **Code Birthdays** `/code-birthdays` | Every day, some of your code has a birthday. Wish it well before it wishes you a bug. |
-| 3 | **Comment Lies** `/comment-lies` | Your comments are lying to you. This skill catches them with receipts. |
-| 4 | **TODO Museum** `/todo-museum` | A museum for the TODOs your codebase forgot. Now with carbon dating. |
-| 5 | **File Yearbook** `/file-yearbook` | Superlatives for your files: Most Likely to Break Production, Class Clown, Most Changed. |
-| 6 | **Regret Index** `/regret-index` | How fast do you undo your own work? Your Undo Half-Life, measured. |
-| 7 | **Branch Wedding** `/branch-wedding` | Your branches have relationship statuses. Some have been engaged for two years. |
-| 8 | **Endangered Packages** `/endangered-packages` | Conservation status for your dependencies: Least Concern to Extinct in the Wild. |
-| 9 | **Test Olympics** `/test-olympics` | Your test suite competes: flakiest test takes gold, slowest takes the marathon. |
-| 10 | **Error Hall of Fame** `/error-hall-of-fame` | Your most-seen errors, inducted with trophies. One gets retired when it finally stops. |
+1. [Echo Meter](https://github.com/altera-skills/echo-meter) — `/echo-meter` · 94/100 — How much does your AI just agree with you? A personal echo score from your own chats.
+2. [Code Birthdays](https://github.com/altera-skills/code-birthdays) — `/code-birthdays` · 92/100 — Every day, some of your code has a birthday. Wish it well before it wishes you a bug.
+3. [Comment Lies](https://github.com/altera-skills/comment-lies) — `/comment-lies` · 91/100 — Your comments are lying to you. This skill catches them with receipts.
+4. [TODO Museum](https://github.com/altera-skills/todo-museum) — `/todo-museum` · 90/100 — A museum for the TODOs your codebase forgot. Now with carbon dating.
+5. [File Yearbook](https://github.com/altera-skills/file-yearbook) — `/file-yearbook` · 90/100 — Superlatives for your files: Most Likely to Break Production, Class Clown, Most Changed.
+6. [Regret Index](https://github.com/altera-skills/regret-index) — `/regret-index` · 89/100 — How fast do you undo your own work? Your Undo Half-Life, measured.
+7. [Branch Wedding](https://github.com/altera-skills/branch-wedding) — `/branch-wedding` · 88/100 — Your branches have relationship statuses. Some have been engaged for two years.
+8. [Endangered Packages](https://github.com/altera-skills/endangered-packages) — `/endangered-packages` · 88/100 — Conservation status for your dependencies: Least Concern to Extinct in the Wild.
+9. [Test Olympics](https://github.com/altera-skills/test-olympics) — `/test-olympics` · 87/100 — Your test suite competes: flakiest test takes gold, slowest takes the marathon.
+10. [Error Hall of Fame](https://github.com/altera-skills/error-hall-of-fame) — `/error-hall-of-fame` · 86/100 — Your most-seen errors, inducted with trophies. One gets retired when it finally stops.
 
-Plus 990 more — see [CATALOG.md](CATALOG.md) for the full ranked list.
+## All 1000 skills
+
+| # | Skill | Trigger | Score | Hook |
+|---|-------|---------|-------|------|
+| 1 | [Echo Meter](https://github.com/altera-skills/echo-meter) | `/echo-meter` | 94 | How much does your AI just agree with you? A personal echo score from your own chats. |
+| 2 | [Code Birthdays](https://github.com/altera-skills/code-birthdays) | `/code-birthdays` | 92 | Every day, some of your code has a birthday. Wish it well before it wishes you a bug. |
+| 3 | [Comment Lies](https://github.com/altera-skills/comment-lies) | `/comment-lies` | 91 | Your comments are lying to you. This skill catches them with receipts. |
+| 4 | [TODO Museum](https://github.com/altera-skills/todo-museum) | `/todo-museum` | 90 | A museum for the TODOs your codebase forgot. Now with carbon dating. |
+| 5 | [File Yearbook](https://github.com/altera-skills/file-yearbook) | `/file-yearbook` | 90 | Superlatives for your files: Most Likely to Break Production, Class Clown, Most Changed. |
+| 6 | [Regret Index](https://github.com/altera-skills/regret-index) | `/regret-index` | 89 | How fast do you undo your own work? Your Undo Half-Life, measured. |
+| 7 | [Branch Wedding](https://github.com/altera-skills/branch-wedding) | `/branch-wedding` | 88 | Your branches have relationship statuses. Some have been engaged for two years. |
+| 8 | [Endangered Packages](https://github.com/altera-skills/endangered-packages) | `/endangered-packages` | 88 | Conservation status for your dependencies: Least Concern to Extinct in the Wild. |
+| 9 | [Test Olympics](https://github.com/altera-skills/test-olympics) | `/test-olympics` | 87 | Your test suite competes: flakiest test takes gold, slowest takes the marathon. |
+| 10 | [Error Hall of Fame](https://github.com/altera-skills/error-hall-of-fame) | `/error-hall-of-fame` | 86 | Your most-seen errors, inducted with trophies. One gets retired when it finally stops. |
+| 11 | [Commit Trading Card](https://github.com/altera-skills/commit-trading-card) | `/commit-trading-card` | 92 | A collectible trading card for commit times: rarity, stats, special move and a weakness. |
+| 12 | [AI Chat Horoscope](https://github.com/altera-skills/ai-chat-horoscope) | `/ai-chat-horoscope` | 91 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 13 | [Commit Ancestry](https://github.com/altera-skills/commit-ancestry) | `/commit-ancestry` | 91 | An ancestry DNA breakdown of commit times: percentages, origins and one surprising relative. |
+| 14 | [File Trading Card](https://github.com/altera-skills/file-trading-card) | `/file-trading-card` | 91 | A collectible trading card for files: rarity, stats, special move and a weakness. |
+| 15 | [AI Hours Horoscope](https://github.com/altera-skills/ai-hours-horoscope) | `/ai-hours-horoscope` | 91 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 16 | [TODO Personality Test](https://github.com/altera-skills/todo-personality-test) | `/todo-personality-test` | 89 | A 16-type personality test scored from TODOs and comments: your type, strengths and blind spot. |
+| 17 | [File Ancestry](https://github.com/altera-skills/file-ancestry) | `/file-ancestry` | 90 | An ancestry DNA breakdown of files: percentages, origins and one surprising relative. |
+| 18 | [The Offshoot Hologram](https://github.com/altera-skills/the-offshoot-hologram) | `/the-offshoot-hologram` | 90 | A collectible trading card for branches: rarity, stats, special move and a weakness. |
+| 19 | [Instruction Moonwatch](https://github.com/altera-skills/instruction-moonwatch) | `/instruction-moonwatch` | 90 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 20 | [Commit Yearbook](https://github.com/altera-skills/commit-yearbook) | `/commit-yearbook` | 89 | Yearbook superlatives for commit times: Most Likely To..., class photos and a signature page. |
+| 21 | [Package Traits](https://github.com/altera-skills/package-traits) | `/package-traits` | 88 | A 16-type personality test scored from dependencies: your type, strengths and blind spot. |
+| 22 | [Roots of Someday](https://github.com/altera-skills/roots-of-someday) | `/roots-of-someday` | 90 | An ancestry DNA breakdown of TODOs and comments: percentages, origins and one surprising relative. |
+| 23 | [Pipeline Foil Edition](https://github.com/altera-skills/pipeline-foil-edition) | `/pipeline-foil-edition` | 90 | A collectible trading card for test results: rarity, stats, special move and a weakness. |
+| 24 | [Listening Horoscope](https://github.com/altera-skills/listening-horoscope) | `/listening-horoscope` | 90 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 25 | [Commit Message Tarot](https://github.com/altera-skills/commit-message-tarot) | `/commit-message-tarot` | 86 | A three-card tarot pull from commit messages: past, present and the card you keep avoiding. |
+| 26 | [The Shredder Cape](https://github.com/altera-skills/the-shredder-cape) | `/the-shredder-cape` | 86 | A superhero origin card from deleted code: powers, weakness and the origin incident. |
+| 27 | [Commit Dating Profile](https://github.com/altera-skills/commit-dating-profile) | `/commit-dating-profile` | 88 | A dating profile for commit times: bio, prompts, green flags, red flags and a dealbreaker. |
+| 28 | [TODO Yearbook](https://github.com/altera-skills/todo-yearbook) | `/todo-yearbook` | 88 | Yearbook superlatives for TODOs and comments: Most Likely To..., class photos and a signature page. |
+| 29 | [The Worn Pages Temperament](https://github.com/altera-skills/the-worn-pages-temperament) | `/the-worn-pages-temperament` | 89 | A 16-type personality test scored from files: your type, strengths and blind spot. |
+| 30 | [AI Chat Ancestry](https://github.com/altera-skills/ai-chat-ancestry) | `/ai-chat-ancestry` | 89 | An ancestry DNA breakdown of AI chats: percentages, origins and one surprising relative. |
+| 31 | [AI Hours Trading Card](https://github.com/altera-skills/ai-hours-trading-card) | `/ai-hours-trading-card` | 90 | A collectible trading card for AI session hours: rarity, stats, special move and a weakness. |
+| 32 | [Deleted Code Championship Bracket](https://github.com/altera-skills/deleted-code-championship-bracket) | `/deleted-code-championship-bracket` | 85 | A single-elimination bracket for deleted code: seeds, upsets and one champion. |
+| 33 | [The Subject Line Outlook](https://github.com/altera-skills/the-subject-line-outlook) | `/the-subject-line-outlook` | 85 | A weather forecast for commit messages: today's conditions, risk of storms and a 7-day outlook. |
+| 34 | [Task List Horoscope](https://github.com/altera-skills/task-list-horoscope) | `/task-list-horoscope` | 89 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 35 | [The Assertion Laurels](https://github.com/altera-skills/the-assertion-laurels) | `/the-assertion-laurels` | 85 | An award show for test results: nominees, winners, acceptance speeches and one lifetime award. |
+| 36 | [Three Fork Signs](https://github.com/altera-skills/three-fork-signs) | `/three-fork-signs` | 86 | A three-card tarot pull from branches: past, present and the card you keep avoiding. |
+| 37 | [The Vendor Origin Incident](https://github.com/altera-skills/the-vendor-origin-incident) | `/the-vendor-origin-incident` | 86 | A superhero origin card from dependencies: powers, weakness and the origin incident. |
+| 38 | [Swipe Fix-Up](https://github.com/altera-skills/swipe-fix-up) | `/swipe-fix-up` | 85 | A dating profile for AI corrections: bio, prompts, green flags, red flags and a dealbreaker. |
+| 39 | [Class of Floor Plan](https://github.com/altera-skills/class-of-floor-plan) | `/class-of-floor-plan` | 86 | Yearbook superlatives for repo structure: Most Likely To..., class photos and a signature page. |
+| 40 | [Commit Personality Test](https://github.com/altera-skills/commit-personality-test) | `/commit-personality-test` | 90 | A 16-type personality test scored from commit times: your type, strengths and blind spot. |
+| 41 | [Robot Hands Star Ledger](https://github.com/altera-skills/robot-hands-star-ledger) | `/robot-hands-star-ledger` | 89 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 42 | [TODO Villain Card](https://github.com/altera-skills/todo-villain-card) | `/todo-villain-card` | 85 | A villain origin card from TODOs and comments: the turning point, the lair and the monologue. |
+| 43 | [Flake Heritage Mix](https://github.com/altera-skills/flake-heritage-mix) | `/flake-heritage-mix` | 89 | An ancestry DNA breakdown of test results: percentages, origins and one surprising relative. |
+| 44 | [File Championship Bracket](https://github.com/altera-skills/file-championship-bracket) | `/file-championship-bracket` | 86 | A single-elimination bracket for files: seeds, upsets and one champion. |
+| 45 | [AI Chat Trading Card](https://github.com/altera-skills/ai-chat-trading-card) | `/ai-chat-trading-card` | 90 | A collectible trading card for AI chats: rarity, stats, special move and a weakness. |
+| 46 | [Lockfile Winners Circle](https://github.com/altera-skills/lockfile-winners-circle) | `/lockfile-winners-circle` | 85 | An award show for dependencies: nominees, winners, acceptance speeches and one lifetime award. |
+| 47 | [Sapling Rain Radar](https://github.com/altera-skills/sapling-rain-radar) | `/sapling-rain-radar` | 85 | A weather forecast for branches: today's conditions, risk of storms and a 7-day outlook. |
+| 48 | [AI Hours Tarot](https://github.com/altera-skills/ai-hours-tarot) | `/ai-hours-tarot` | 86 | A three-card tarot pull from AI session hours: past, present and the card you keep avoiding. |
+| 49 | [The One-Liner Green Flags](https://github.com/altera-skills/the-one-liner-green-flags) | `/the-one-liner-green-flags` | 86 | A dating profile for commit messages: bio, prompts, green flags, red flags and a dealbreaker. |
+| 50 | [Blueprint Secret Identity](https://github.com/altera-skills/blueprint-secret-identity) | `/blueprint-secret-identity` | 85 | A superhero origin card from repo structure: powers, weakness and the origin incident. |
+| 51 | [The Repetition Oracle](https://github.com/altera-skills/the-repetition-oracle) | `/the-repetition-oracle` | 89 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 52 | [Graveyard Most Likely](https://github.com/altera-skills/graveyard-most-likely) | `/graveyard-most-likely` | 87 | Yearbook superlatives for deleted code: Most Likely To..., class photos and a signature page. |
+| 53 | [Correction Personality Test](https://github.com/altera-skills/correction-personality-test) | `/correction-personality-test` | 87 | A 16-type personality test scored from AI corrections: your type, strengths and blind spot. |
+| 54 | [Prompt Olympics](https://github.com/altera-skills/prompt-olympics) | `/prompt-olympics` | 82 | An Olympics for prompts: events, medal table and one photo-finish controversy. |
+| 55 | [Listening Ancestry](https://github.com/altera-skills/listening-ancestry) | `/listening-ancestry` | 88 | An ancestry DNA breakdown of listening history: percentages, origins and one surprising relative. |
+| 56 | [Gremlin Annual](https://github.com/altera-skills/gremlin-annual) | `/gremlin-annual` | 81 | A year-in-review recap of bugs and issues: totals, streaks, top items and one identity label. |
+| 57 | [Reading Stock Ticker](https://github.com/altera-skills/reading-stock-ticker) | `/reading-stock-ticker` | 81 | A stock ticker for reading history: price moves, analyst notes and a buy/sell/hold verdict. |
+| 58 | [The Version Day Lair](https://github.com/altera-skills/the-version-day-lair) | `/the-version-day-lair` | 82 | A villain origin card from release notes: the turning point, the lair and the monologue. |
+| 59 | [Gaming Trading Card](https://github.com/altera-skills/gaming-trading-card) | `/gaming-trading-card` | 88 | A collectible trading card for gaming stats: rarity, stats, special move and a weakness. |
+| 60 | [Commit Weather](https://github.com/altera-skills/commit-weather) | `/commit-weather` | 87 | A weather forecast for commit times: today's conditions, risk of storms and a 7-day outlook. |
+| 61 | [Model Championship Bracket](https://github.com/altera-skills/model-championship-bracket) | `/model-championship-bracket` | 83 | A single-elimination bracket for model usage: seeds, upsets and one champion. |
+| 62 | [The Merge Gate Acceptance Speech](https://github.com/altera-skills/the-merge-gate-acceptance-speech) | `/the-merge-gate-acceptance-speech` | 83 | An award show for pull requests: nominees, winners, acceptance speeches and one lifetime award. |
+| 63 | [Daily Toolkit](https://github.com/altera-skills/daily-toolkit) | `/daily-toolkit` | 89 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 64 | [File Hero Card](https://github.com/altera-skills/file-hero-card) | `/file-hero-card` | 87 | A superhero origin card from files: powers, weakness and the origin incident. |
+| 65 | [TODO Dating Profile](https://github.com/altera-skills/todo-dating-profile) | `/todo-dating-profile` | 87 | A dating profile for TODOs and comments: bio, prompts, green flags, red flags and a dealbreaker. |
+| 66 | [AI Chat Tarot](https://github.com/altera-skills/ai-chat-tarot) | `/ai-chat-tarot` | 86 | A three-card tarot pull from AI chats: past, present and the card you keep avoiding. |
+| 67 | [The Red X Class Photo](https://github.com/altera-skills/the-red-x-class-photo) | `/the-red-x-class-photo` | 87 | Yearbook superlatives for test results: Most Likely To..., class photos and a signature page. |
+| 68 | [Deleted Code Advent Calendar](https://github.com/altera-skills/deleted-code-advent-calendar) | `/deleted-code-advent-calendar` | 82 | An advent calendar of deleted code: one door a day, each hiding a real moment. |
+| 69 | [Divergence Lucky Stars](https://github.com/altera-skills/divergence-lucky-stars) | `/divergence-lucky-stars` | 82 | Fortune cookies baked from branches: one a day, each with a lucky number from real data. |
+| 70 | [Commit Message Passport](https://github.com/altera-skills/commit-message-passport) | `/commit-message-passport` | 82 | A passport for commit messages: stamps for every category, region and milestone reached. |
+| 71 | [AI Hours Personality Test](https://github.com/altera-skills/ai-hours-personality-test) | `/ai-hours-personality-test` | 88 | A 16-type personality test scored from AI session hours: your type, strengths and blind spot. |
+| 72 | [The Transitive Origins](https://github.com/altera-skills/the-transitive-origins) | `/the-transitive-origins` | 89 | An ancestry DNA breakdown of dependencies: percentages, origins and one surprising relative. |
+| 73 | [Correction Stock Ticker](https://github.com/altera-skills/correction-stock-ticker) | `/correction-stock-ticker` | 82 | A stock ticker for AI corrections: price moves, analyst notes and a buy/sell/hold verdict. |
+| 74 | [Year of Skeleton Key](https://github.com/altera-skills/year-of-skeleton-key) | `/year-of-skeleton-key` | 82 | A year-in-review recap of repo structure: totals, streaks, top items and one identity label. |
+| 75 | [Listening Olympics](https://github.com/altera-skills/listening-olympics) | `/listening-olympics` | 82 | An Olympics for listening history: events, medal table and one photo-finish controversy. |
+| 76 | [Prompt Villain Card](https://github.com/altera-skills/prompt-villain-card) | `/prompt-villain-card` | 83 | A villain origin card from prompts: the turning point, the lair and the monologue. |
+| 77 | [Deck of To-Do](https://github.com/altera-skills/deck-of-to-do) | `/deck-of-to-do` | 88 | A collectible trading card for task list: rarity, stats, special move and a weakness. |
+| 78 | [Reading Championship Bracket](https://github.com/altera-skills/reading-championship-bracket) | `/reading-championship-bracket` | 83 | A single-elimination bracket for reading history: seeds, upsets and one champion. |
+| 79 | [Tool Call Awards](https://github.com/altera-skills/tool-call-awards) | `/tool-call-awards` | 83 | An award show for agent tool calls: nominees, winners, acceptance speeches and one lifetime award. |
+| 80 | [Bug Sky Report](https://github.com/altera-skills/bug-sky-report) | `/bug-sky-report` | 89 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 81 | [Model Weather](https://github.com/altera-skills/model-weather) | `/model-weather` | 83 | A weather forecast for model usage: today's conditions, risk of storms and a 7-day outlook. |
+| 82 | [Loadout Powers](https://github.com/altera-skills/loadout-powers) | `/loadout-powers` | 84 | A superhero origin card from skills used: powers, weakness and the origin incident. |
+| 83 | [Gaming Tarot](https://github.com/altera-skills/gaming-tarot) | `/gaming-tarot` | 84 | A three-card tarot pull from gaming stats: past, present and the card you keep avoiding. |
+| 84 | [Land It Signals](https://github.com/altera-skills/land-it-signals) | `/land-it-signals` | 84 | A dating profile for pull requests: bio, prompts, green flags, red flags and a dealbreaker. |
+| 85 | [Commit Front Page](https://github.com/altera-skills/commit-front-page) | `/commit-front-page` | 83 | A front-page newspaper about commit times: headline, scandal, sports section and weather. |
+| 86 | [Flashcard Prophecy](https://github.com/altera-skills/flashcard-prophecy) | `/flashcard-prophecy` | 79 | A prophecy scroll for flashcards: three predictions, each tied to a real pattern. |
+| 87 | [Milestone Reward Posters](https://github.com/altera-skills/milestone-reward-posters) | `/milestone-reward-posters` | 79 | Wanted posters for the repeat offenders hiding in release notes: crimes, aliases, reward. |
+| 88 | [Playlist Yearbook](https://github.com/altera-skills/playlist-yearbook) | `/playlist-yearbook` | 84 | Yearbook superlatives for playlists: Most Likely To..., class photos and a signature page. |
+| 89 | [Stamps of Double-Booked](https://github.com/altera-skills/stamps-of-double-booked) | `/stamps-of-double-booked` | 79 | A passport for calendar: stamps for every category, region and milestone reached. |
+| 90 | [Scrollback Omens](https://github.com/altera-skills/scrollback-omens) | `/scrollback-omens` | 79 | Fortune cookies baked from terminal history: one a day, each with a lucky number from real data. |
+| 91 | [Habit Advent Calendar](https://github.com/altera-skills/habit-advent-calendar) | `/habit-advent-calendar` | 79 | An advent calendar of habit tracker: one door a day, each hiding a real moment. |
+| 92 | [Channel Personality Test](https://github.com/altera-skills/channel-personality-test) | `/channel-personality-test` | 85 | A 16-type personality test scored from channel stats: your type, strengths and blind spot. |
+| 93 | [TODO Olympics](https://github.com/altera-skills/todo-olympics) | `/todo-olympics` | 84 | An Olympics for TODOs and comments: events, medal table and one photo-finish controversy. |
+| 94 | [The Binge Bell](https://github.com/altera-skills/the-binge-bell) | `/the-binge-bell` | 80 | A stock ticker for watch history: price moves, analyst notes and a buy/sell/hold verdict. |
+| 95 | [Thank-You Wrapped](https://github.com/altera-skills/thank-you-wrapped) | `/thank-you-wrapped` | 80 | A year-in-review recap of thank-yous to AI: totals, streaks, top items and one identity label. |
+| 96 | [AI Hours Ancestry](https://github.com/altera-skills/ai-hours-ancestry) | `/ai-hours-ancestry` | 89 | An ancestry DNA breakdown of AI session hours: percentages, origins and one surprising relative. |
+| 97 | [File Villain Card](https://github.com/altera-skills/file-villain-card) | `/file-villain-card` | 85 | A villain origin card from files: the turning point, the lair and the monologue. |
+| 98 | [The Version Pin Pull](https://github.com/altera-skills/the-version-pin-pull) | `/the-version-pin-pull` | 90 | A collectible trading card for dependencies: rarity, stats, special move and a weakness. |
+| 99 | [Twig Honors](https://github.com/altera-skills/twig-honors) | `/twig-honors` | 85 | An award show for branches: nominees, winners, acceptance speeches and one lifetime award. |
+| 100 | [The Retry Climate](https://github.com/altera-skills/the-retry-climate) | `/the-retry-climate` | 85 | A weather forecast for test results: today's conditions, risk of storms and a 7-day outlook. |
+| 101 | [AI Chat Hero Card](https://github.com/altera-skills/ai-chat-hero-card) | `/ai-chat-hero-card` | 86 | A superhero origin card from AI chats: powers, weakness and the origin incident. |
+| 102 | [Ghost Lines Major Arcana](https://github.com/altera-skills/ghost-lines-major-arcana) | `/ghost-lines-major-arcana` | 86 | A three-card tarot pull from deleted code: past, present and the card you keep avoiding. |
+| 103 | [The Neighborhood Final](https://github.com/altera-skills/the-neighborhood-final) | `/the-neighborhood-final` | 84 | A single-elimination bracket for repo structure: seeds, upsets and one champion. |
+| 104 | [Commit Message Case File](https://github.com/altera-skills/commit-message-case-file) | `/commit-message-case-file` | 80 | A detective case file on commit messages: clues, suspects, timeline and the twist ending. |
+| 105 | [The Ask CV](https://github.com/altera-skills/the-ask-cv) | `/the-ask-cv` | 79 | The brutally honest resume of prompts: real skills, gaps explained, references available. |
+| 106 | [Daily Game Over](https://github.com/altera-skills/daily-game-over) | `/daily-game-over` | 89 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 107 | [Listening Dating Profile](https://github.com/altera-skills/listening-dating-profile) | `/listening-dating-profile` | 85 | A dating profile for listening history: bio, prompts, green flags, red flags and a dealbreaker. |
+| 108 | [Correction Prophecy](https://github.com/altera-skills/correction-prophecy) | `/correction-prophecy` | 80 | A prophecy scroll for AI corrections: three predictions, each tied to a real pattern. |
+| 109 | [Class of Levers](https://github.com/altera-skills/class-of-levers) | `/class-of-levers` | 85 | Yearbook superlatives for agent tool calls: Most Likely To..., class photos and a signature page. |
+| 110 | [Glitch Headlines](https://github.com/altera-skills/glitch-headlines) | `/glitch-headlines` | 79 | A front-page newspaper about bugs and issues: headline, scandal, sports section and weather. |
+| 111 | [Skill Wanted Poster](https://github.com/altera-skills/skill-wanted-poster) | `/skill-wanted-poster` | 79 | Wanted posters for the repeat offenders hiding in skills used: crimes, aliases, reward. |
+| 112 | [Reading Passport](https://github.com/altera-skills/reading-passport) | `/reading-passport` | 80 | A passport for reading history: stamps for every category, region and milestone reached. |
+| 113 | [The Review Queue Cookie Jar](https://github.com/altera-skills/the-review-queue-cookie-jar) | `/the-review-queue-cookie-jar` | 80 | Fortune cookies baked from pull requests: one a day, each with a lucky number from real data. |
+| 114 | [Engine Blind Spots](https://github.com/altera-skills/engine-blind-spots) | `/engine-blind-spots` | 86 | A 16-type personality test scored from model usage: your type, strengths and blind spot. |
+| 115 | [Flashcard Advent Calendar](https://github.com/altera-skills/flashcard-advent-calendar) | `/flashcard-advent-calendar` | 80 | An advent calendar of flashcards: one door a day, each hiding a real moment. |
+| 116 | [Task List Olympics](https://github.com/altera-skills/task-list-olympics) | `/task-list-olympics` | 81 | An Olympics for task list: events, medal table and one photo-finish controversy. |
+| 117 | [Commit Wrapped](https://github.com/altera-skills/commit-wrapped) | `/commit-wrapped` | 85 | A year-in-review recap of commit times: totals, streaks, top items and one identity label. |
+| 118 | [Roots of Tag Day](https://github.com/altera-skills/roots-of-tag-day) | `/roots-of-tag-day` | 87 | An ancestry DNA breakdown of release notes: percentages, origins and one surprising relative. |
+| 119 | [Playlist Stock Ticker](https://github.com/altera-skills/playlist-stock-ticker) | `/playlist-stock-ticker` | 80 | A stock ticker for playlists: price moves, analyst notes and a buy/sell/hold verdict. |
+| 120 | [Channel Trading Card](https://github.com/altera-skills/channel-trading-card) | `/channel-trading-card` | 87 | A collectible trading card for channel stats: rarity, stats, special move and a weakness. |
+| 121 | [The Watchlist Mastermind](https://github.com/altera-skills/the-watchlist-mastermind) | `/the-watchlist-mastermind` | 81 | A villain origin card from watch history: the turning point, the lair and the monologue. |
+| 122 | [The Agenda Safari](https://github.com/altera-skills/the-agenda-safari) | `/the-agenda-safari` | 76 | A zoo exhibit for calendar: species signs, endangered list and feeding times. |
+| 123 | [TODO Board Game](https://github.com/altera-skills/todo-board-game) | `/todo-board-game` | 80 | A board game built from TODOs and comments: board, cards, house rules and one broken strategy. |
+| 124 | [The Keystrokes Transfer Target](https://github.com/altera-skills/the-keystrokes-transfer-target) | `/the-keystrokes-transfer-target` | 76 | A coach's scouting report on terminal history: strengths, tendencies and how to beat it. |
+| 125 | [Habit Match Commentary](https://github.com/altera-skills/habit-match-commentary) | `/habit-match-commentary` | 76 | Live sports commentary on habit tracker: play-by-play, stats and a post-match interview. |
+| 126 | [Kind Words Upsets](https://github.com/altera-skills/kind-words-upsets) | `/kind-words-upsets` | 82 | A single-elimination bracket for thank-yous to AI: seeds, upsets and one champion. |
+| 127 | [File Report Card](https://github.com/altera-skills/file-report-card) | `/file-report-card` | 80 | A school report card for files: grades per subject, teacher comments and attendance. |
+| 128 | [Reading List Wedding](https://github.com/altera-skills/reading-list-wedding) | `/reading-list-wedding` | 75 | A wedding story for reading list: how they met, vows, and the relative who objected. |
+| 129 | [Draft Gold Shelf](https://github.com/altera-skills/draft-gold-shelf) | `/draft-gold-shelf` | 81 | An award show for writing drafts: nominees, winners, acceptance speeches and one lifetime award. |
+| 130 | [Video Project: The Book](https://github.com/altera-skills/video-project-the-book) | `/video-project-the-book` | 75 | A book cover and blurb for video projects: title, chapter list and a review quote. |
+| 131 | [Chronicle Skies](https://github.com/altera-skills/chronicle-skies) | `/chronicle-skies` | 81 | A weather forecast for journal: today's conditions, risk of storms and a 7-day outlook. |
+| 132 | [Cabinet of Second Pair](https://github.com/altera-skills/cabinet-of-second-pair) | `/cabinet-of-second-pair` | 75 | A museum exhibit of code reviews: oldest artefacts carbon-dated, labelled and lit like treasures. |
+| 133 | [The Deep Sleep Oracle](https://github.com/altera-skills/the-deep-sleep-oracle) | `/the-deep-sleep-oracle` | 87 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 134 | [Downloads Garden Report](https://github.com/altera-skills/downloads-garden-report) | `/downloads-garden-report` | 75 | A garden report on downloads folder: what is growing, what needs water, what quietly died. |
+| 135 | [AI Hours Dating Profile](https://github.com/altera-skills/ai-hours-dating-profile) | `/ai-hours-dating-profile` | 86 | A dating profile for AI session hours: bio, prompts, green flags, red flags and a dealbreaker. |
+| 136 | [Branch Case File](https://github.com/altera-skills/branch-case-file) | `/branch-case-file` | 80 | A detective case file on branches: clues, suspects, timeline and the twist ending. |
+| 137 | [The Erased Interview](https://github.com/altera-skills/the-erased-interview) | `/the-erased-interview` | 80 | The brutally honest resume of deleted code: real skills, gaps explained, references available. |
+| 138 | [Collection Hero Card](https://github.com/altera-skills/collection-hero-card) | `/collection-hero-card` | 82 | A superhero origin card from collection: powers, weakness and the origin incident. |
+| 139 | [The Flavor Fugitives](https://github.com/altera-skills/the-flavor-fugitives) | `/the-flavor-fugitives` | 77 | Wanted posters for the repeat offenders hiding in cooking history: crimes, aliases, reward. |
+| 140 | [Class of Wordsmith](https://github.com/altera-skills/class-of-wordsmith) | `/class-of-wordsmith` | 87 | Yearbook superlatives for commit messages: Most Likely To..., class photos and a signature page. |
+| 141 | [Test Suite Prophecy](https://github.com/altera-skills/test-suite-prophecy) | `/test-suite-prophecy` | 81 | A prophecy scroll for test results: three predictions, each tied to a real pattern. |
+| 142 | [Listening Tarot](https://github.com/altera-skills/listening-tarot) | `/listening-tarot` | 85 | A three-card tarot pull from listening history: past, present and the card you keep avoiding. |
+| 143 | [Scratchpad Press Room](https://github.com/altera-skills/scratchpad-press-room) | `/scratchpad-press-room` | 77 | A front-page newspaper about notes: headline, scandal, sports section and weather. |
+| 144 | [Dependency Advent Calendar](https://github.com/altera-skills/dependency-advent-calendar) | `/dependency-advent-calendar` | 82 | An advent calendar of dependencies: one door a day, each hiding a real moment. |
+| 145 | [AI Chat Fortune Cookies](https://github.com/altera-skills/ai-chat-fortune-cookies) | `/ai-chat-fortune-cookies` | 82 | Fortune cookies baked from AI chats: one a day, each with a lucky number from real data. |
+| 146 | [Prompt Passport](https://github.com/altera-skills/prompt-passport) | `/prompt-passport` | 81 | A passport for prompts: stamps for every category, region and milestone reached. |
+| 147 | [The Folder Tree Sixteen Types](https://github.com/altera-skills/the-folder-tree-sixteen-types) | `/the-folder-tree-sixteen-types` | 87 | A 16-type personality test scored from repo structure: your type, strengths and blind spot. |
+| 148 | [The Second Draft Roots](https://github.com/altera-skills/the-second-draft-roots) | `/the-second-draft-roots` | 88 | An ancestry DNA breakdown of AI corrections: percentages, origins and one surprising relative. |
+| 149 | [Task List Stock Ticker](https://github.com/altera-skills/task-list-stock-ticker) | `/task-list-stock-ticker` | 81 | A stock ticker for task list: price moves, analyst notes and a buy/sell/hold verdict. |
+| 150 | [Chapter Champions](https://github.com/altera-skills/chapter-champions) | `/chapter-champions` | 81 | An Olympics for reading history: events, medal table and one photo-finish controversy. |
+| 151 | [Tool Call Wrapped](https://github.com/altera-skills/tool-call-wrapped) | `/tool-call-wrapped` | 81 | A year-in-review recap of agent tool calls: totals, streaks, top items and one identity label. |
+| 152 | [Commit Time Capsule](https://github.com/altera-skills/commit-time-capsule) | `/commit-time-capsule` | 80 | A time capsule of commit times: what future-you will find, and what present-you hid. |
+| 153 | [Model Setlist](https://github.com/altera-skills/model-setlist) | `/model-setlist` | 76 | A concert setlist from model usage: opener, deep cuts, encore and the song that always lands. |
+| 154 | [Skill Treasure Map](https://github.com/altera-skills/skill-treasure-map) | `/skill-treasure-map` | 76 | A treasure map of skills used: X marks the valuable thing buried three folders deep. |
+| 155 | [Approval Monologues](https://github.com/altera-skills/approval-monologues) | `/approval-monologues` | 82 | A villain origin card from pull requests: the turning point, the lair and the monologue. |
+| 156 | [The Deck Pull](https://github.com/altera-skills/the-deck-pull) | `/the-deck-pull` | 88 | A collectible trading card for flashcards: rarity, stats, special move and a weakness. |
+| 157 | [Gaming Museum](https://github.com/altera-skills/gaming-museum) | `/gaming-museum` | 77 | A museum exhibit of gaming stats: oldest artefacts carbon-dated, labelled and lit like treasures. |
+| 158 | [Repro Steps Wild Ones](https://github.com/altera-skills/repro-steps-wild-ones) | `/repro-steps-wild-ones` | 77 | A zoo exhibit for bugs and issues: species signs, endangered list and feeding times. |
+| 159 | [The Changelog Matchday](https://github.com/altera-skills/the-changelog-matchday) | `/the-changelog-matchday` | 77 | Live sports commentary on release notes: play-by-play, stats and a post-match interview. |
+| 160 | [Marathon Viewing Strategy Table](https://github.com/altera-skills/marathon-viewing-strategy-table) | `/marathon-viewing-strategy-table` | 76 | A board game built from watch history: board, cards, house rules and one broken strategy. |
+| 161 | [Playlist Horoscope](https://github.com/altera-skills/playlist-horoscope) | `/playlist-horoscope` | 88 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 162 | [TODO Report Card](https://github.com/altera-skills/todo-report-card) | `/todo-report-card` | 80 | A school report card for TODOs and comments: grades per subject, teacher comments and attendance. |
+| 163 | [The Warmth Coach's Eye](https://github.com/altera-skills/the-warmth-coach-s-eye) | `/the-warmth-coach-s-eye` | 76 | A coach's scouting report on thank-yous to AI: strengths, tendencies and how to beat it. |
+| 164 | [Channel Garden Report](https://github.com/altera-skills/channel-garden-report) | `/channel-garden-report` | 76 | A garden report on channel stats: what is growing, what needs water, what quietly died. |
+| 165 | [The Appointment Ceremony](https://github.com/altera-skills/the-appointment-ceremony) | `/the-appointment-ceremony` | 76 | A wedding story for calendar: how they met, vows, and the relative who objected. |
+| 166 | [File: The Book](https://github.com/altera-skills/file-the-book) | `/file-the-book` | 80 | A book cover and blurb for files: title, chapter list and a review quote. |
+| 167 | [Terminal Forecast Desk](https://github.com/altera-skills/terminal-forecast-desk) | `/terminal-forecast-desk` | 82 | A weather forecast for terminal history: today's conditions, risk of storms and a 7-day outlook. |
+| 168 | [Habit Championship Bracket](https://github.com/altera-skills/habit-championship-bracket) | `/habit-championship-bracket` | 82 | A single-elimination bracket for habit tracker: seeds, upsets and one champion. |
+| 169 | [Code Review Trophy Night](https://github.com/altera-skills/code-review-trophy-night) | `/code-review-trophy-night` | 81 | An award show for code reviews: nominees, winners, acceptance speeches and one lifetime award. |
+| 170 | [The Leftovers Timeline](https://github.com/altera-skills/the-leftovers-timeline) | `/the-leftovers-timeline` | 76 | A detective case file on cooking history: clues, suspects, timeline and the twist ending. |
+| 171 | [Swipe Word Count](https://github.com/altera-skills/swipe-word-count) | `/swipe-word-count` | 82 | A dating profile for writing drafts: bio, prompts, green flags, red flags and a dealbreaker. |
+| 172 | [Archive References](https://github.com/altera-skills/archive-references) | `/archive-references` | 76 | The brutally honest resume of notes: real skills, gaps explained, references available. |
+| 173 | [Video Project Tarot](https://github.com/altera-skills/video-project-tarot) | `/video-project-tarot` | 82 | A three-card tarot pull from video projects: past, present and the card you keep avoiding. |
+| 174 | [The File Dump Cape](https://github.com/altera-skills/the-file-dump-cape) | `/the-file-dump-cape` | 82 | A superhero origin card from downloads folder: powers, weakness and the origin incident. |
+| 175 | [Collection Wanted Poster](https://github.com/altera-skills/collection-wanted-poster) | `/collection-wanted-poster` | 77 | Wanted posters for the repeat offenders hiding in collection: crimes, aliases, reward. |
+| 176 | [Sleep Daily Signal](https://github.com/altera-skills/sleep-daily-signal) | `/sleep-daily-signal` | 77 | A front-page newspaper about sleep and fitness: headline, scandal, sports section and weather. |
+| 177 | [AI Hours Yearbook](https://github.com/altera-skills/ai-hours-yearbook) | `/ai-hours-yearbook` | 87 | Yearbook superlatives for AI session hours: Most Likely To..., class photos and a signature page. |
+| 178 | [Inner Voice Foretold](https://github.com/altera-skills/inner-voice-foretold) | `/inner-voice-foretold` | 77 | A prophecy scroll for journal: three predictions, each tied to a real pattern. |
+| 179 | [Side Road Door by Door](https://github.com/altera-skills/side-road-door-by-door) | `/side-road-door-by-door` | 82 | An advent calendar of branches: one door a day, each hiding a real moment. |
+| 180 | [Reading List Fortune Cookies](https://github.com/altera-skills/reading-list-fortune-cookies) | `/reading-list-fortune-cookies` | 78 | Fortune cookies baked from reading list: one a day, each with a lucky number from real data. |
+| 181 | [Green Bar Travel Papers](https://github.com/altera-skills/green-bar-travel-papers) | `/green-bar-travel-papers` | 82 | A passport for test results: stamps for every category, region and milestone reached. |
+| 182 | [The Confession Temperament](https://github.com/altera-skills/the-confession-temperament) | `/the-confession-temperament` | 88 | A 16-type personality test scored from commit messages: your type, strengths and blind spot. |
+| 183 | [AI Chat Stock Ticker](https://github.com/altera-skills/ai-chat-stock-ticker) | `/ai-chat-stock-ticker` | 83 | A stock ticker for AI chats: price moves, analyst notes and a buy/sell/hold verdict. |
+| 184 | [The Vanished Games](https://github.com/altera-skills/the-vanished-games) | `/the-vanished-games` | 83 | An Olympics for deleted code: events, medal table and one photo-finish controversy. |
+| 185 | [The Upstream Draw](https://github.com/altera-skills/the-upstream-draw) | `/the-upstream-draw` | 77 | A lottery ticket drawn from dependencies: lucky numbers, odds, and last week's near-miss. |
+| 186 | [Post Draft Atlas](https://github.com/altera-skills/post-draft-atlas) | `/post-draft-atlas` | 72 | An atlas of post drafts: regions, borders, capital city and uncharted territory. |
+| 187 | [Wishlist Wrapped](https://github.com/altera-skills/wishlist-wrapped) | `/wishlist-wrapped` | 78 | A year-in-review recap of wishlist: totals, streaks, top items and one identity label. |
+| 188 | [Frame Looks](https://github.com/altera-skills/frame-looks) | `/frame-looks` | 72 | A fashion runway show for photo library: looks, designer notes and a best-dressed verdict. |
+| 189 | [The Tabs Verdict](https://github.com/altera-skills/the-tabs-verdict) | `/the-tabs-verdict` | 72 | A mock trial of spreadsheets: charges, evidence with receipts, a defence and a verdict card. |
+| 190 | [Listening Auction](https://github.com/altera-skills/listening-auction) | `/listening-auction` | 76 | An auction catalogue for listening history: lots, provenance, estimates and one bidding war. |
+| 191 | [Newsletter Ancestry](https://github.com/altera-skills/newsletter-ancestry) | `/newsletter-ancestry` | 84 | An ancestry DNA breakdown of newsletter drafts: percentages, origins and one surprising relative. |
+| 192 | [The Receipts Vault](https://github.com/altera-skills/the-receipts-vault) | `/the-receipts-vault` | 73 | A time capsule of spending: what future-you will find, and what present-you hid. |
+| 193 | [Tab Hoard Turning Point](https://github.com/altera-skills/tab-hoard-turning-point) | `/tab-hoard-turning-point` | 79 | A villain origin card from bookmarks: the turning point, the lair and the monologue. |
+| 194 | [Design File Setlist](https://github.com/altera-skills/design-file-setlist) | `/design-file-setlist` | 73 | A concert setlist from design files: opener, deep cuts, encore and the song that always lands. |
+| 195 | [Repo Stat Cards](https://github.com/altera-skills/repo-stat-cards) | `/repo-stat-cards` | 89 | A collectible trading card for repo structure: rarity, stats, special move and a weakness. |
+| 196 | [Correction Treasure Map](https://github.com/altera-skills/correction-treasure-map) | `/correction-treasure-map` | 77 | A treasure map of AI corrections: X marks the valuable thing buried three folders deep. |
+| 197 | [Saved Post Board Game](https://github.com/altera-skills/saved-post-board-game) | `/saved-post-board-game` | 74 | A board game built from saved posts: board, cards, house rules and one broken strategy. |
+| 198 | [Slide Deck Museum](https://github.com/altera-skills/slide-deck-museum) | `/slide-deck-museum` | 74 | A museum exhibit of slide decks: oldest artefacts carbon-dated, labelled and lit like treasures. |
+| 199 | [Prompt Scouting Report](https://github.com/altera-skills/prompt-scouting-report) | `/prompt-scouting-report` | 78 | A coach's scouting report on prompts: strengths, tendencies and how to beat it. |
+| 200 | [Reading Weather](https://github.com/altera-skills/reading-weather) | `/reading-weather` | 83 | A weather forecast for reading history: today's conditions, risk of storms and a 7-day outlook. |
+| 201 | [Task List Match Commentary](https://github.com/altera-skills/task-list-match-commentary) | `/task-list-match-commentary` | 77 | Live sports commentary on task list: play-by-play, stats and a post-match interview. |
+| 202 | [Machinery Blooms](https://github.com/altera-skills/machinery-blooms) | `/machinery-blooms` | 77 | A garden report on agent tool calls: what is growing, what needs water, what quietly died. |
+| 203 | [Flashcard Zoo](https://github.com/altera-skills/flashcard-zoo) | `/flashcard-zoo` | 77 | A zoo exhibit for flashcards: species signs, endangered list and feeding times. |
+| 204 | [Patch Blurb](https://github.com/altera-skills/patch-blurb) | `/patch-blurb` | 77 | A book cover and blurb for bugs and issues: title, chapter list and a review quote. |
+| 205 | [Gaming Report Card](https://github.com/altera-skills/gaming-report-card) | `/gaming-report-card` | 77 | A school report card for gaming stats: grades per subject, teacher comments and attendance. |
+| 206 | [The Arsenal Last Standing](https://github.com/altera-skills/the-arsenal-last-standing) | `/the-arsenal-last-standing` | 83 | A single-elimination bracket for skills used: seeds, upsets and one champion. |
+| 207 | [Model Awards](https://github.com/altera-skills/model-awards) | `/model-awards` | 83 | An award show for model usage: nominees, winners, acceptance speeches and one lifetime award. |
+| 208 | [Two Ship It Hearts](https://github.com/altera-skills/two-ship-it-hearts) | `/two-ship-it-hearts` | 77 | A wedding story for release notes: how they met, vows, and the relative who objected. |
+| 209 | [Pull Request Horoscope](https://github.com/altera-skills/pull-request-horoscope) | `/pull-request-horoscope` | 89 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 210 | [Commit Hero Card](https://github.com/altera-skills/commit-hero-card) | `/commit-hero-card` | 88 | A superhero origin card from commit times: powers, weakness and the origin incident. |
+| 211 | [The Episode Spread](https://github.com/altera-skills/the-episode-spread) | `/the-episode-spread` | 83 | A three-card tarot pull from watch history: past, present and the card you keep avoiding. |
+| 212 | [Channel Case File](https://github.com/altera-skills/channel-case-file) | `/channel-case-file` | 77 | A detective case file on channel stats: clues, suspects, timeline and the twist ending. |
+| 213 | [TODO Honest Resume](https://github.com/altera-skills/todo-honest-resume) | `/todo-honest-resume` | 81 | The brutally honest resume of TODOs and comments: real skills, gaps explained, references available. |
+| 214 | [Habit Dating Profile](https://github.com/altera-skills/habit-dating-profile) | `/habit-dating-profile` | 83 | A dating profile for habit tracker: bio, prompts, green flags, red flags and a dealbreaker. |
+| 215 | [Calendar Front Page](https://github.com/altera-skills/calendar-front-page) | `/calendar-front-page` | 78 | A front-page newspaper about calendar: headline, scandal, sports section and weather. |
+| 216 | [Terminal Signature Page](https://github.com/altera-skills/terminal-signature-page) | `/terminal-signature-page` | 84 | Yearbook superlatives for terminal history: Most Likely To..., class photos and a signature page. |
+| 217 | [Playlist Prophecy](https://github.com/altera-skills/playlist-prophecy) | `/playlist-prophecy` | 78 | A prophecy scroll for playlists: three predictions, each tied to a real pattern. |
+| 218 | [File Wanted Poster](https://github.com/altera-skills/file-wanted-poster) | `/file-wanted-poster` | 82 | Wanted posters for the repeat offenders hiding in files: crimes, aliases, reward. |
+| 219 | [The Gratitude Customs Desk](https://github.com/altera-skills/the-gratitude-customs-desk) | `/the-gratitude-customs-desk` | 79 | A passport for thank-yous to AI: stamps for every category, region and milestone reached. |
+| 220 | [The Manuscript Cookbook](https://github.com/altera-skills/the-manuscript-cookbook) | `/the-manuscript-cookbook` | 72 | A recipe card for writing drafts: ingredients, method, and why it sometimes fails. |
+| 221 | [Video Project Podcast](https://github.com/altera-skills/video-project-podcast) | `/video-project-podcast` | 72 | A podcast episode about video projects: cold open, segments, and a listener question segment. |
+| 222 | [The Index Card Temperament](https://github.com/altera-skills/the-index-card-temperament) | `/the-index-card-temperament` | 84 | A 16-type personality test scored from notes: your type, strengths and blind spot. |
+| 223 | [AI Hours Mission Log](https://github.com/altera-skills/ai-hours-mission-log) | `/ai-hours-mission-log` | 76 | A space mission log for AI session hours: launch, anomalies, and contact with mission control. |
+| 224 | [Vendor Floor Plans](https://github.com/altera-skills/vendor-floor-plans) | `/vendor-floor-plans` | 76 | A real-estate listing for dependencies: 'cozy', 'full of character', priced to move. |
+| 225 | [Collection Eulogy](https://github.com/altera-skills/collection-eulogy) | `/collection-eulogy` | 72 | A funny funeral for the parts of collection that are gone: epitaphs and a memorial card. |
+| 226 | [Diary of Commit Message](https://github.com/altera-skills/diary-of-commit-message) | `/diary-of-commit-message` | 76 | A diary written by commit messages: entries in its voice, based on real events. |
+| 227 | [Reflection December Doors](https://github.com/altera-skills/reflection-december-doors) | `/reflection-december-doors` | 78 | An advent calendar of journal: one door a day, each hiding a real moment. |
+| 228 | [Margin Note Courses](https://github.com/altera-skills/margin-note-courses) | `/margin-note-courses` | 72 | A restaurant menu and critic review of code reviews: signature dishes and one to send back. |
+| 229 | [Cooking Lucky Numbers](https://github.com/altera-skills/cooking-lucky-numbers) | `/cooking-lucky-numbers` | 78 | Fortune cookies baked from cooking history: one a day, each with a lucky number from real data. |
+| 230 | [The Divergence Capital](https://github.com/altera-skills/the-divergence-capital) | `/the-divergence-capital` | 77 | An atlas of branches: regions, borders, capital city and uncharted territory. |
+| 231 | [Deleted Code Stock Ticker](https://github.com/altera-skills/deleted-code-stock-ticker) | `/deleted-code-stock-ticker` | 83 | A stock ticker for deleted code: price moves, analyst notes and a buy/sell/hold verdict. |
+| 232 | [New Arrivals Near Misses](https://github.com/altera-skills/new-arrivals-near-misses) | `/new-arrivals-near-misses` | 73 | A lottery ticket drawn from downloads folder: lucky numbers, odds, and last week's near-miss. |
+| 233 | [The Circadian Rewind](https://github.com/altera-skills/the-circadian-rewind) | `/the-circadian-rewind` | 79 | A year-in-review recap of sleep and fitness: totals, streaks, top items and one identity label. |
+| 234 | [AI Chat Runway](https://github.com/altera-skills/ai-chat-runway) | `/ai-chat-runway` | 77 | A fashion runway show for AI chats: looks, designer notes and a best-dressed verdict. |
+| 235 | [Reading List Ancestry](https://github.com/altera-skills/reading-list-ancestry) | `/reading-list-ancestry` | 85 | An ancestry DNA breakdown of reading list: percentages, origins and one surprising relative. |
+| 236 | [Flake Sale Room](https://github.com/altera-skills/flake-sale-room) | `/flake-sale-room` | 77 | An auction catalogue for test results: lots, provenance, estimates and one bidding war. |
+| 237 | [Photo Library Cross-Examination](https://github.com/altera-skills/photo-library-cross-examination) | `/photo-library-cross-examination` | 72 | A mock trial of photo library: charges, evidence with receipts, a defence and a verdict card. |
+| 238 | [Saved Post Olympics](https://github.com/altera-skills/saved-post-olympics) | `/saved-post-olympics` | 78 | An Olympics for saved posts: events, medal table and one photo-finish controversy. |
+| 239 | [Post Draft Treasure Map](https://github.com/altera-skills/post-draft-treasure-map) | `/post-draft-treasure-map` | 73 | A treasure map of post drafts: X marks the valuable thing buried three folders deep. |
+| 240 | [Favorites Greatest Hits](https://github.com/altera-skills/favorites-greatest-hits) | `/favorites-greatest-hits` | 73 | A concert setlist from bookmarks: opener, deep cuts, encore and the song that always lands. |
+| 241 | [Repo Dark Side](https://github.com/altera-skills/repo-dark-side) | `/repo-dark-side` | 83 | A villain origin card from repo structure: the turning point, the lair and the monologue. |
+| 242 | [Wishlist Trading Card](https://github.com/altera-skills/wishlist-trading-card) | `/wishlist-trading-card` | 85 | A collectible trading card for wishlist: rarity, stats, special move and a weakness. |
+| 243 | [Spreadsheet Time Capsule](https://github.com/altera-skills/spreadsheet-time-capsule) | `/spreadsheet-time-capsule` | 73 | A time capsule of spreadsheets: what future-you will find, and what present-you hid. |
+| 244 | [The Weekly Letter Outlook](https://github.com/altera-skills/the-weekly-letter-outlook) | `/the-weekly-letter-outlook` | 80 | A weather forecast for newsletter drafts: today's conditions, risk of storms and a 7-day outlook. |
+| 245 | [Design File Garden Report](https://github.com/altera-skills/design-file-garden-report) | `/design-file-garden-report` | 74 | A garden report on design files: what is growing, what needs water, what quietly died. |
+| 246 | [Listening Board Game](https://github.com/altera-skills/listening-board-game) | `/listening-board-game` | 78 | A board game built from listening history: board, cards, house rules and one broken strategy. |
+| 247 | [Correction Museum](https://github.com/altera-skills/correction-museum) | `/correction-museum` | 78 | A museum exhibit of AI corrections: oldest artefacts carbon-dated, labelled and lit like treasures. |
+| 248 | [Prompt: The Book](https://github.com/altera-skills/prompt-the-book) | `/prompt-the-book` | 78 | A book cover and blurb for prompts: title, chapter list and a review quote. |
+| 249 | [Slide Deck Zoo](https://github.com/altera-skills/slide-deck-zoo) | `/slide-deck-zoo` | 74 | A zoo exhibit for slide decks: species signs, endangered list and feeding times. |
+| 250 | [Wallet Seeds](https://github.com/altera-skills/wallet-seeds) | `/wallet-seeds` | 80 | A single-elimination bracket for spending: seeds, upsets and one champion. |
+| 251 | [The Evidence Shot Marks](https://github.com/altera-skills/the-evidence-shot-marks) | `/the-evidence-shot-marks` | 73 | A school report card for screenshots: grades per subject, teacher comments and attendance. |
+| 252 | [Inbox Tendencies](https://github.com/altera-skills/inbox-tendencies) | `/inbox-tendencies` | 73 | A coach's scouting report on inbox: strengths, tendencies and how to beat it. |
+| 253 | [Task List Awards](https://github.com/altera-skills/task-list-awards) | `/task-list-awards` | 83 | An award show for task list: nominees, winners, acceptance speeches and one lifetime award. |
+| 254 | [Wanderlust Scoreboard](https://github.com/altera-skills/wanderlust-scoreboard) | `/wanderlust-scoreboard` | 73 | Live sports commentary on travel history: play-by-play, stats and a post-match interview. |
+| 255 | [Flashcard Wedding](https://github.com/altera-skills/flashcard-wedding) | `/flashcard-wedding` | 77 | A wedding story for flashcards: how they met, vows, and the relative who objected. |
+| 256 | [Daily Brain Swap](https://github.com/altera-skills/daily-brain-swap) | `/daily-brain-swap` | 89 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 257 | [Patch Notes Clues](https://github.com/altera-skills/patch-notes-clues) | `/patch-notes-clues` | 78 | A detective case file on release notes: clues, suspects, timeline and the twist ending. |
+| 258 | [Gaming Honest Resume](https://github.com/altera-skills/gaming-honest-resume) | `/gaming-honest-resume` | 78 | The brutally honest resume of gaming stats: real skills, gaps explained, references available. |
+| 259 | [The Green Check Spread](https://github.com/altera-skills/the-green-check-spread) | `/the-green-check-spread` | 84 | A three-card tarot pull from pull requests: past, present and the card you keep avoiding. |
+| 260 | [Bug Origin Story](https://github.com/altera-skills/bug-origin-story) | `/bug-origin-story` | 84 | A superhero origin card from bugs and issues: powers, weakness and the origin incident. |
+| 261 | [The Follow-Up Profile](https://github.com/altera-skills/the-follow-up-profile) | `/the-follow-up-profile` | 80 | A dating profile for meeting notes: bio, prompts, green flags, red flags and a dealbreaker. |
+| 262 | [The Workbench Predictions](https://github.com/altera-skills/the-workbench-predictions) | `/the-workbench-predictions` | 79 | A prophecy scroll for skills used: three predictions, each tied to a real pattern. |
+| 263 | [Reading Yearbook](https://github.com/altera-skills/reading-yearbook) | `/reading-yearbook` | 85 | Yearbook superlatives for reading history: Most Likely To..., class photos and a signature page. |
+| 264 | [Tool Call: The Trailer](https://github.com/altera-skills/tool-call-the-trailer) | `/tool-call-the-trailer` | 73 | A movie-trailer script for agent tool calls: dramatic voiceover lines cut from real moments. |
+| 265 | [Commit Podcast](https://github.com/altera-skills/commit-podcast) | `/commit-podcast` | 78 | A podcast episode about commit times: cold open, segments, and a listener question segment. |
+| 266 | [File Front Page](https://github.com/altera-skills/file-front-page) | `/file-front-page` | 82 | A front-page newspaper about files: headline, scandal, sports section and weather. |
+| 267 | [TODO Wanted Poster](https://github.com/altera-skills/todo-wanted-poster) | `/todo-wanted-poster` | 82 | Wanted posters for the repeat offenders hiding in TODOs and comments: crimes, aliases, reward. |
+| 268 | [Watch History Mission Log](https://github.com/altera-skills/watch-history-mission-log) | `/watch-history-mission-log` | 73 | A space mission log for watch history: launch, anomalies, and contact with mission control. |
+| 269 | [Habit Eulogy](https://github.com/altera-skills/habit-eulogy) | `/habit-eulogy` | 73 | A funny funeral for the parts of habit tracker that are gone: epitaphs and a memorial card. |
+| 270 | [Channel Menu](https://github.com/altera-skills/channel-menu) | `/channel-menu` | 73 | A restaurant menu and critic review of channel stats: signature dishes and one to send back. |
+| 271 | [The Schedule Open House](https://github.com/altera-skills/the-schedule-open-house) | `/the-schedule-open-house` | 73 | A real-estate listing for calendar: 'cozy', 'full of character', priced to move. |
+| 272 | [Diary of Playlist](https://github.com/altera-skills/diary-of-playlist) | `/diary-of-playlist` | 73 | A diary written by playlists: entries in its voice, based on real events. |
+| 273 | [Terminal Visa Pages](https://github.com/altera-skills/terminal-visa-pages) | `/terminal-visa-pages` | 79 | A passport for terminal history: stamps for every category, region and milestone reached. |
+| 274 | [Politeness Omens](https://github.com/altera-skills/politeness-omens) | `/politeness-omens` | 79 | Fortune cookies baked from thank-yous to AI: one a day, each with a lucky number from real data. |
+| 275 | [Test Suite Recipe](https://github.com/altera-skills/test-suite-recipe) | `/test-suite-recipe` | 76 | A recipe card for test results: ingredients, method, and why it sometimes fails. |
+| 276 | [The Sleep Mirror Test](https://github.com/altera-skills/the-sleep-mirror-test) | `/the-sleep-mirror-test` | 84 | A 16-type personality test scored from sleep and fitness: your type, strengths and blind spot. |
+| 277 | [Treasures Twenty-Five Doors](https://github.com/altera-skills/treasures-twenty-five-doors) | `/treasures-twenty-five-doors` | 78 | An advent calendar of collection: one door a day, each hiding a real moment. |
+| 278 | [Draft Lineage Lab](https://github.com/altera-skills/draft-lineage-lab) | `/draft-lineage-lab` | 85 | An ancestry DNA breakdown of writing drafts: percentages, origins and one surprising relative. |
+| 279 | [Commit Message Runway](https://github.com/altera-skills/commit-message-runway) | `/commit-message-runway` | 77 | A fashion runway show for commit messages: looks, designer notes and a best-dressed verdict. |
+| 280 | [AI Hours Olympics](https://github.com/altera-skills/ai-hours-olympics) | `/ai-hours-olympics` | 83 | An Olympics for AI session hours: events, medal table and one photo-finish controversy. |
+| 281 | [Morning Pages Analyst Desk](https://github.com/altera-skills/morning-pages-analyst-desk) | `/morning-pages-analyst-desk` | 79 | A stock ticker for journal: price moves, analyst notes and a buy/sell/hold verdict. |
+| 282 | [The Red Pen Winning Line](https://github.com/altera-skills/the-red-pen-winning-line) | `/the-red-pen-winning-line` | 73 | A lottery ticket drawn from code reviews: lucky numbers, odds, and last week's near-miss. |
+| 283 | [The Fork Highest Bid](https://github.com/altera-skills/the-fork-highest-bid) | `/the-fork-highest-bid` | 77 | An auction catalogue for branches: lots, provenance, estimates and one bidding war. |
+| 284 | [Deleted Code Atlas](https://github.com/altera-skills/deleted-code-atlas) | `/deleted-code-atlas` | 77 | An atlas of deleted code: regions, borders, capital city and uncharted territory. |
+| 285 | [Download Pile Justice Desk](https://github.com/altera-skills/download-pile-justice-desk) | `/download-pile-justice-desk` | 73 | A mock trial of downloads folder: charges, evidence with receipts, a defence and a verdict card. |
+| 286 | [The Notebook Recap](https://github.com/altera-skills/the-notebook-recap) | `/the-notebook-recap` | 79 | A year-in-review recap of notes: totals, streaks, top items and one identity label. |
+| 287 | [The Vendor Lair](https://github.com/altera-skills/the-vendor-lair) | `/the-vendor-lair` | 84 | A villain origin card from dependencies: the turning point, the lair and the monologue. |
+| 288 | [Video Project Treasure Map](https://github.com/altera-skills/video-project-treasure-map) | `/video-project-treasure-map` | 74 | A treasure map of video projects: X marks the valuable thing buried three folders deep. |
+| 289 | [The Prep Work Soundcheck](https://github.com/altera-skills/the-prep-work-soundcheck) | `/the-prep-work-soundcheck` | 74 | A concert setlist from cooking history: opener, deep cuts, encore and the song that always lands. |
+| 290 | [AI Chat Time Capsule](https://github.com/altera-skills/ai-chat-time-capsule) | `/ai-chat-time-capsule` | 78 | A time capsule of AI chats: what future-you will find, and what present-you hid. |
+| 291 | [Reading List Championship Bracket](https://github.com/altera-skills/reading-list-championship-bracket) | `/reading-list-championship-bracket` | 81 | A single-elimination bracket for reading list: seeds, upsets and one champion. |
+| 292 | [Post Draft Trading Card](https://github.com/altera-skills/post-draft-trading-card) | `/post-draft-trading-card` | 85 | A collectible trading card for post drafts: rarity, stats, special move and a weakness. |
+| 293 | [The Headline Gallery](https://github.com/altera-skills/the-headline-gallery) | `/the-headline-gallery` | 74 | A museum exhibit of newsletter drafts: oldest artefacts carbon-dated, labelled and lit like treasures. |
+| 294 | [Cart Dreams Rings](https://github.com/altera-skills/cart-dreams-rings) | `/cart-dreams-rings` | 74 | A wedding story for wishlist: how they met, vows, and the relative who objected. |
+| 295 | [Repo Storm Watch](https://github.com/altera-skills/repo-storm-watch) | `/repo-storm-watch` | 84 | A weather forecast for repo structure: today's conditions, risk of storms and a 7-day outlook. |
+| 296 | [Saved Post Zoo](https://github.com/altera-skills/saved-post-zoo) | `/saved-post-zoo` | 74 | A zoo exhibit for saved posts: species signs, endangered list and feeding times. |
+| 297 | [Spreadsheet Board Game](https://github.com/altera-skills/spreadsheet-board-game) | `/spreadsheet-board-game` | 74 | A board game built from spreadsheets: board, cards, house rules and one broken strategy. |
+| 298 | [Correction Garden Report](https://github.com/altera-skills/correction-garden-report) | `/correction-garden-report` | 78 | A garden report on AI corrections: what is growing, what needs water, what quietly died. |
+| 299 | [Album Full-Time Report](https://github.com/altera-skills/album-full-time-report) | `/album-full-time-report` | 74 | Live sports commentary on photo library: play-by-play, stats and a post-match interview. |
+| 300 | [Design File Horoscope](https://github.com/altera-skills/design-file-horoscope) | `/design-file-horoscope` | 86 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 301 | [Reading Queue Honors](https://github.com/altera-skills/reading-queue-honors) | `/reading-queue-honors` | 80 | An award show for bookmarks: nominees, winners, acceptance speeches and one lifetime award. |
+| 302 | [Listening Report Card](https://github.com/altera-skills/listening-report-card) | `/listening-report-card` | 78 | A school report card for listening history: grades per subject, teacher comments and attendance. |
+| 303 | [Expenses Plot Twists](https://github.com/altera-skills/expenses-plot-twists) | `/expenses-plot-twists` | 74 | A book cover and blurb for spending: title, chapter list and a review quote. |
+| 304 | [Prompt Hero Card](https://github.com/altera-skills/prompt-hero-card) | `/prompt-hero-card` | 85 | A superhero origin card from prompts: powers, weakness and the origin incident. |
+| 305 | [Flashcard Scouting Report](https://github.com/altera-skills/flashcard-scouting-report) | `/flashcard-scouting-report` | 77 | A coach's scouting report on flashcards: strengths, tendencies and how to beat it. |
+| 306 | [Slide Deck Dating Profile](https://github.com/altera-skills/slide-deck-dating-profile) | `/slide-deck-dating-profile` | 81 | A dating profile for slide decks: bio, prompts, green flags, red flags and a dealbreaker. |
+| 307 | [Horsepower Skills Ledger](https://github.com/altera-skills/horsepower-skills-ledger) | `/horsepower-skills-ledger` | 78 | The brutally honest resume of model usage: real skills, gaps explained, references available. |
+| 308 | [The Toolbox Homework](https://github.com/altera-skills/the-toolbox-homework) | `/the-toolbox-homework` | 72 | A gentle, funny therapy session for skills used: patterns named, one small homework step. |
+| 309 | [The Milestone Spread](https://github.com/altera-skills/the-milestone-spread) | `/the-milestone-spread` | 84 | A three-card tarot pull from release notes: past, present and the card you keep avoiding. |
+| 310 | [Task List Case File](https://github.com/altera-skills/task-list-case-file) | `/task-list-case-file` | 78 | A detective case file on task list: clues, suspects, timeline and the twist ending. |
+| 311 | [Travel Written in Stars](https://github.com/altera-skills/travel-written-in-stars) | `/travel-written-in-stars` | 75 | A prophecy scroll for travel history: three predictions, each tied to a real pattern. |
+| 312 | [Action Items Headlines](https://github.com/altera-skills/action-items-headlines) | `/action-items-headlines` | 75 | A front-page newspaper about meeting notes: headline, scandal, sports section and weather. |
+| 313 | [Class of High Score](https://github.com/altera-skills/class-of-high-score) | `/class-of-high-score` | 85 | Yearbook superlatives for gaming stats: Most Likely To..., class photos and a signature page. |
+| 314 | [Thread Blockbuster](https://github.com/altera-skills/thread-blockbuster) | `/thread-blockbuster` | 69 | A movie-trailer script for inbox: dramatic voiceover lines cut from real moments. |
+| 315 | [Proof Outlaws](https://github.com/altera-skills/proof-outlaws) | `/proof-outlaws` | 75 | Wanted posters for the repeat offenders hiding in screenshots: crimes, aliases, reward. |
+| 316 | [Reading Listing](https://github.com/altera-skills/reading-listing) | `/reading-listing` | 74 | A real-estate listing for reading history: 'cozy', 'full of character', priced to move. |
+| 317 | [Tool Call Podcast](https://github.com/altera-skills/tool-call-podcast) | `/tool-call-podcast` | 74 | A podcast episode about agent tool calls: cold open, segments, and a listener question segment. |
+| 318 | [Commit Passport](https://github.com/altera-skills/commit-passport) | `/commit-passport` | 84 | A passport for commit times: stamps for every category, region and milestone reached. |
+| 319 | [The Diff Doors](https://github.com/altera-skills/the-diff-doors) | `/the-diff-doors` | 80 | An advent calendar of pull requests: one door a day, each hiding a real moment. |
+| 320 | [The Regression Kitchen](https://github.com/altera-skills/the-regression-kitchen) | `/the-regression-kitchen` | 74 | A restaurant menu and critic review of bugs and issues: signature dishes and one to send back. |
+| 321 | [Memories Entries](https://github.com/altera-skills/memories-entries) | `/memories-entries` | 69 | A diary written by photo albums: entries in its voice, based on real events. |
+| 322 | [Channel Eulogy](https://github.com/altera-skills/channel-eulogy) | `/channel-eulogy` | 73 | A funny funeral for the parts of channel stats that are gone: epitaphs and a memorial card. |
+| 323 | [Calendar Mission Log](https://github.com/altera-skills/calendar-mission-log) | `/calendar-mission-log` | 73 | A space mission log for calendar: launch, anomalies, and contact with mission control. |
+| 324 | [File Fortune Cookies](https://github.com/altera-skills/file-fortune-cookies) | `/file-fortune-cookies` | 83 | Fortune cookies baked from files: one a day, each with a lucky number from real data. |
+| 325 | [The Credits Ingredients](https://github.com/altera-skills/the-credits-ingredients) | `/the-credits-ingredients` | 73 | A recipe card for watch history: ingredients, method, and why it sometimes fails. |
+| 326 | [Habit Personality Test](https://github.com/altera-skills/habit-personality-test) | `/habit-personality-test` | 85 | A 16-type personality test scored from habit tracker: your type, strengths and blind spot. |
+| 327 | [Order History Family Tree](https://github.com/altera-skills/order-history-family-tree) | `/order-history-family-tree` | 82 | An ancestry DNA breakdown of order history: percentages, origins and one surprising relative. |
+| 328 | [Warmth on Record](https://github.com/altera-skills/warmth-on-record) | `/warmth-on-record` | 74 | A mock trial of thank-yous to AI: charges, evidence with receipts, a defence and a verdict card. |
+| 329 | [Playlist Auction](https://github.com/altera-skills/playlist-auction) | `/playlist-auction` | 74 | An auction catalogue for playlists: lots, provenance, estimates and one bidding war. |
+| 330 | [TODO Runway](https://github.com/altera-skills/todo-runway) | `/todo-runway` | 78 | A fashion runway show for TODOs and comments: looks, designer notes and a best-dressed verdict. |
+| 331 | [The Ensemble Maps](https://github.com/altera-skills/the-ensemble-maps) | `/the-ensemble-maps` | 70 | An atlas of contributor patterns: regions, borders, capital city and uncharted territory. |
+| 332 | [Year of Revision Round](https://github.com/altera-skills/year-of-revision-round) | `/year-of-revision-round` | 76 | A year-in-review recap of client projects: totals, streaks, top items and one identity label. |
+| 333 | [Command Line Numbers Game](https://github.com/altera-skills/command-line-numbers-game) | `/command-line-numbers-game` | 74 | A lottery ticket drawn from terminal history: lucky numbers, odds, and last week's near-miss. |
+| 334 | [Brain Dump Gold Rush](https://github.com/altera-skills/brain-dump-gold-rush) | `/brain-dump-gold-rush` | 79 | An Olympics for notes: events, medal table and one photo-finish controversy. |
+| 335 | [The Unsorted Exchange](https://github.com/altera-skills/the-unsorted-exchange) | `/the-unsorted-exchange` | 79 | A stock ticker for downloads folder: price moves, analyst notes and a buy/sell/hold verdict. |
+| 336 | [Branch Treasure Map](https://github.com/altera-skills/branch-treasure-map) | `/branch-treasure-map` | 78 | A treasure map of branches: X marks the valuable thing buried three folders deep. |
+| 337 | [Collection Trading Card](https://github.com/altera-skills/collection-trading-card) | `/collection-trading-card` | 86 | A collectible trading card for collection: rarity, stats, special move and a weakness. |
+| 338 | [Lockfile Deep Cuts](https://github.com/altera-skills/lockfile-deep-cuts) | `/lockfile-deep-cuts` | 78 | A concert setlist from dependencies: opener, deep cuts, encore and the song that always lands. |
+| 339 | [Journal Time Capsule](https://github.com/altera-skills/journal-time-capsule) | `/journal-time-capsule` | 74 | A time capsule of journal: what future-you will find, and what present-you hid. |
+| 340 | [The Retry Mastermind](https://github.com/altera-skills/the-retry-mastermind) | `/the-retry-mastermind` | 84 | A villain origin card from test results: the turning point, the lair and the monologue. |
+| 341 | [The Second Helpings Post-Match](https://github.com/altera-skills/the-second-helpings-post-match) | `/the-second-helpings-post-match` | 75 | Live sports commentary on cooking history: play-by-play, stats and a post-match interview. |
+| 342 | [Rest Player Tokens](https://github.com/altera-skills/rest-player-tokens) | `/rest-player-tokens` | 75 | A board game built from sleep and fitness: board, cards, house rules and one broken strategy. |
+| 343 | [Video Project Scouting Report](https://github.com/altera-skills/video-project-scouting-report) | `/video-project-scouting-report` | 75 | A coach's scouting report on video projects: strengths, tendencies and how to beat it. |
+| 344 | [Reading List Report Card](https://github.com/altera-skills/reading-list-report-card) | `/reading-list-report-card` | 75 | A school report card for reading list: grades per subject, teacher comments and attendance. |
+| 345 | [The Rough Cut Seedlings](https://github.com/altera-skills/the-rough-cut-seedlings) | `/the-rough-cut-seedlings` | 75 | A garden report on writing drafts: what is growing, what needs water, what quietly died. |
+| 346 | [The Afterlife Survey](https://github.com/altera-skills/the-afterlife-survey) | `/the-afterlife-survey` | 73 | A census report on deleted code: population, growth, migration and one ghost town. |
+| 347 | [The Nitpick Novel](https://github.com/altera-skills/the-nitpick-novel) | `/the-nitpick-novel` | 75 | A book cover and blurb for code reviews: title, chapter list and a review quote. |
+| 348 | [Commit Message Wedding](https://github.com/altera-skills/commit-message-wedding) | `/commit-message-wedding` | 79 | A wedding story for commit messages: how they met, vows, and the relative who objected. |
+| 349 | [AI Chat Zoo](https://github.com/altera-skills/ai-chat-zoo) | `/ai-chat-zoo` | 79 | A zoo exhibit for AI chats: species signs, endangered list and feeding times. |
+| 350 | [AI Hours Championship Bracket](https://github.com/altera-skills/ai-hours-championship-bracket) | `/ai-hours-championship-bracket` | 85 | A single-elimination bracket for AI session hours: seeds, upsets and one champion. |
+| 351 | [Post Draft Weather](https://github.com/altera-skills/post-draft-weather) | `/post-draft-weather` | 80 | A weather forecast for post drafts: today's conditions, risk of storms and a 7-day outlook. |
+| 352 | [The Saved for Later Laurels](https://github.com/altera-skills/the-saved-for-later-laurels) | `/the-saved-for-later-laurels` | 80 | An award show for wishlist: nominees, winners, acceptance speeches and one lifetime award. |
+| 353 | [Listening Museum](https://github.com/altera-skills/listening-museum) | `/listening-museum` | 78 | A museum exhibit of listening history: oldest artefacts carbon-dated, labelled and lit like treasures. |
+| 354 | [The Inbox Edition Oracle](https://github.com/altera-skills/the-inbox-edition-oracle) | `/the-inbox-edition-oracle` | 86 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 355 | [The Spending Application](https://github.com/altera-skills/the-spending-application) | `/the-spending-application` | 75 | The brutally honest resume of spending: real skills, gaps explained, references available. |
+| 356 | [Spreadsheet Hero Card](https://github.com/altera-skills/spreadsheet-hero-card) | `/spreadsheet-hero-card` | 81 | A superhero origin card from spreadsheets: powers, weakness and the origin incident. |
+| 357 | [Ask Cards of Prompt](https://github.com/altera-skills/ask-cards-of-prompt) | `/ask-cards-of-prompt` | 85 | A three-card tarot pull from prompts: past, present and the card you keep avoiding. |
+| 358 | [Bookmark Therapy](https://github.com/altera-skills/bookmark-therapy) | `/bookmark-therapy` | 69 | A gentle, funny therapy session for bookmarks: patterns named, one small homework step. |
+| 359 | [Slide Deck Case File](https://github.com/altera-skills/slide-deck-case-file) | `/slide-deck-case-file` | 75 | A detective case file on slide decks: clues, suspects, timeline and the twist ending. |
+| 360 | [The Collections Profile](https://github.com/altera-skills/the-collections-profile) | `/the-collections-profile` | 81 | A dating profile for saved posts: bio, prompts, green flags, red flags and a dealbreaker. |
+| 361 | [The Skeleton Reward Desk](https://github.com/altera-skills/the-skeleton-reward-desk) | `/the-skeleton-reward-desk` | 80 | Wanted posters for the repeat offenders hiding in repo structure: crimes, aliases, reward. |
+| 362 | [The Golden Hour Chronicle](https://github.com/altera-skills/the-golden-hour-chronicle) | `/the-golden-hour-chronicle` | 76 | A front-page newspaper about photo library: headline, scandal, sports section and weather. |
+| 363 | [Design File Yearbook](https://github.com/altera-skills/design-file-yearbook) | `/design-file-yearbook` | 82 | Yearbook superlatives for design files: Most Likely To..., class photos and a signature page. |
+| 364 | [Correction: The Trailer](https://github.com/altera-skills/correction-the-trailer) | `/correction-the-trailer` | 74 | A movie-trailer script for AI corrections: dramatic voiceover lines cut from real moments. |
+| 365 | [Workflow Foretold](https://github.com/altera-skills/workflow-foretold) | `/workflow-foretold` | 79 | A prophecy scroll for agent tool calls: three predictions, each tied to a real pattern. |
+| 366 | [The Spam Folder Daily Door](https://github.com/altera-skills/the-spam-folder-daily-door) | `/the-spam-folder-daily-door` | 76 | An advent calendar of inbox: one door a day, each hiding a real moment. |
+| 367 | [The Boss Fight Border Book](https://github.com/altera-skills/the-boss-fight-border-book) | `/the-boss-fight-border-book` | 80 | A passport for gaming stats: stamps for every category, region and milestone reached. |
+| 368 | [Flashcard Listing](https://github.com/altera-skills/flashcard-listing) | `/flashcard-listing` | 74 | A real-estate listing for flashcards: 'cozy', 'full of character', priced to move. |
+| 369 | [The Screen Grab Specials Board](https://github.com/altera-skills/the-screen-grab-specials-board) | `/the-screen-grab-specials-board` | 70 | A restaurant menu and critic review of screenshots: signature dishes and one to send back. |
+| 370 | [Task List Recipe](https://github.com/altera-skills/task-list-recipe) | `/task-list-recipe` | 74 | A recipe card for task list: ingredients, method, and why it sometimes fails. |
+| 371 | [Reading Podcast](https://github.com/altera-skills/reading-podcast) | `/reading-podcast` | 74 | A podcast episode about reading history: cold open, segments, and a listener question segment. |
+| 372 | [The Itinerary Goodbye](https://github.com/altera-skills/the-itinerary-goodbye) | `/the-itinerary-goodbye` | 70 | A funny funeral for the parts of travel history that are gone: epitaphs and a memorial card. |
+| 373 | [Meeting Mission Log](https://github.com/altera-skills/meeting-mission-log) | `/meeting-mission-log` | 70 | A space mission log for meeting notes: launch, anomalies, and contact with mission control. |
+| 374 | [The Changelog Temperament](https://github.com/altera-skills/the-changelog-temperament) | `/the-changelog-temperament` | 86 | A 16-type personality test scored from release notes: your type, strengths and blind spot. |
+| 375 | [Diary of Commit](https://github.com/altera-skills/diary-of-commit) | `/diary-of-commit` | 78 | A diary written by commit times: entries in its voice, based on real events. |
+| 376 | [Skill Daily Luck](https://github.com/altera-skills/skill-daily-luck) | `/skill-daily-luck` | 80 | Fortune cookies baked from skills used: one a day, each with a lucky number from real data. |
+| 377 | [Bug on Trial](https://github.com/altera-skills/bug-on-trial) | `/bug-on-trial` | 75 | A mock trial of bugs and issues: charges, evidence with receipts, a defence and a verdict card. |
+| 378 | [The Horsepower Photo Finish](https://github.com/altera-skills/the-horsepower-photo-finish) | `/the-horsepower-photo-finish` | 81 | An Olympics for model usage: events, medal table and one photo-finish controversy. |
+| 379 | [The Approval Draw](https://github.com/altera-skills/the-approval-draw) | `/the-approval-draw` | 75 | A lottery ticket drawn from pull requests: lucky numbers, odds, and last week's near-miss. |
+| 380 | [Habit Atlas](https://github.com/altera-skills/habit-atlas) | `/habit-atlas` | 74 | An atlas of habit tracker: regions, borders, capital city and uncharted territory. |
+| 381 | [Channel Wrapped](https://github.com/altera-skills/channel-wrapped) | `/channel-wrapped` | 80 | A year-in-review recap of channel stats: totals, streaks, top items and one identity label. |
+| 382 | [Calendar Runway](https://github.com/altera-skills/calendar-runway) | `/calendar-runway` | 74 | A fashion runway show for calendar: looks, designer notes and a best-dressed verdict. |
+| 383 | [Screen Time Provenance](https://github.com/altera-skills/screen-time-provenance) | `/screen-time-provenance` | 74 | An auction catalogue for watch history: lots, provenance, estimates and one bidding war. |
+| 384 | [TODO Stock Ticker](https://github.com/altera-skills/todo-stock-ticker) | `/todo-stock-ticker` | 84 | A stock ticker for TODOs and comments: price moves, analyst notes and a buy/sell/hold verdict. |
+| 385 | [Terminal Bloodline](https://github.com/altera-skills/terminal-bloodline) | `/terminal-bloodline` | 86 | An ancestry DNA breakdown of terminal history: percentages, origins and one surprising relative. |
+| 386 | [Photo Album Treasure Map](https://github.com/altera-skills/photo-album-treasure-map) | `/photo-album-treasure-map` | 71 | A treasure map of photo albums: X marks the valuable thing buried three folders deep. |
+| 387 | [Client Project Setlist](https://github.com/altera-skills/client-project-setlist) | `/client-project-setlist` | 71 | A concert setlist from client projects: opener, deep cuts, encore and the song that always lands. |
+| 388 | [File Time Capsule](https://github.com/altera-skills/file-time-capsule) | `/file-time-capsule` | 79 | A time capsule of files: what future-you will find, and what present-you hid. |
+| 389 | [Package Day Monologues](https://github.com/altera-skills/package-day-monologues) | `/package-day-monologues` | 77 | A villain origin card from order history: the turning point, the lair and the monologue. |
+| 390 | [The Appreciation Hologram](https://github.com/altera-skills/the-appreciation-hologram) | `/the-appreciation-hologram` | 87 | A collectible trading card for thank-yous to AI: rarity, stats, special move and a weakness. |
+| 391 | [Playlist Zoo](https://github.com/altera-skills/playlist-zoo) | `/playlist-zoo` | 76 | A zoo exhibit for playlists: species signs, endangered list and feeding times. |
+| 392 | [Contributor Greenhouse](https://github.com/altera-skills/contributor-greenhouse) | `/contributor-greenhouse` | 72 | A garden report on contributor patterns: what is growing, what needs water, what quietly died. |
+| 393 | [Collection Board Game](https://github.com/altera-skills/collection-board-game) | `/collection-board-game` | 75 | A board game built from collection: board, cards, house rules and one broken strategy. |
+| 394 | [Lockfile Weakness Map](https://github.com/altera-skills/lockfile-weakness-map) | `/lockfile-weakness-map` | 79 | A coach's scouting report on dependencies: strengths, tendencies and how to beat it. |
+| 395 | [Seasoning Term Results](https://github.com/altera-skills/seasoning-term-results) | `/seasoning-term-results` | 75 | A school report card for cooking history: grades per subject, teacher comments and attendance. |
+| 396 | [Reading List Census](https://github.com/altera-skills/reading-list-census) | `/reading-list-census` | 69 | A census report on reading list: population, growth, migration and one ghost town. |
+| 397 | [The Inbox Zero Matchday](https://github.com/altera-skills/the-inbox-zero-matchday) | `/the-inbox-zero-matchday` | 75 | Live sports commentary on downloads folder: play-by-play, stats and a post-match interview. |
+| 398 | [Sleep: The Book](https://github.com/altera-skills/sleep-the-book) | `/sleep-the-book` | 75 | A book cover and blurb for sleep and fitness: title, chapter list and a review quote. |
+| 399 | [Video Project Weather](https://github.com/altera-skills/video-project-weather) | `/video-project-weather` | 81 | A weather forecast for video projects: today's conditions, risk of storms and a 7-day outlook. |
+| 400 | [Branch Museum](https://github.com/altera-skills/branch-museum) | `/branch-museum` | 79 | A museum exhibit of branches: oldest artefacts carbon-dated, labelled and lit like treasures. |
+| 401 | [The Brain Dump Acceptance Speech](https://github.com/altera-skills/the-brain-dump-acceptance-speech) | `/the-brain-dump-acceptance-speech` | 81 | An award show for notes: nominees, winners, acceptance speeches and one lifetime award. |
+| 402 | [Deleted Code Wedding](https://github.com/altera-skills/deleted-code-wedding) | `/deleted-code-wedding` | 79 | A wedding story for deleted code: how they met, vows, and the relative who objected. |
+| 403 | [Daily Comment Thread](https://github.com/altera-skills/daily-comment-thread) | `/daily-comment-thread` | 87 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 404 | [Blank Page Upsets](https://github.com/altera-skills/blank-page-upsets) | `/blank-page-upsets` | 81 | A single-elimination bracket for writing drafts: seeds, upsets and one champion. |
+| 405 | [AI Chat Honest Resume](https://github.com/altera-skills/ai-chat-honest-resume) | `/ai-chat-honest-resume` | 80 | The brutally honest resume of AI chats: real skills, gaps explained, references available. |
+| 406 | [Reflection Clues](https://github.com/altera-skills/reflection-clues) | `/reflection-clues` | 76 | A detective case file on journal: clues, suspects, timeline and the twist ending. |
+| 407 | [The Retry Cape](https://github.com/altera-skills/the-retry-cape) | `/the-retry-cape` | 86 | A superhero origin card from test results: powers, weakness and the origin incident. |
+| 408 | [Caption Gentle Fixes](https://github.com/altera-skills/caption-gentle-fixes) | `/caption-gentle-fixes` | 74 | A gentle, funny therapy session for commit messages: patterns named, one small homework step. |
+| 409 | [Post Draft Tarot](https://github.com/altera-skills/post-draft-tarot) | `/post-draft-tarot` | 81 | A three-card tarot pull from post drafts: past, present and the card you keep avoiding. |
+| 410 | [Cash Flow Signals](https://github.com/altera-skills/cash-flow-signals) | `/cash-flow-signals` | 81 | A dating profile for spending: bio, prompts, green flags, red flags and a dealbreaker. |
+| 411 | [AI Hours Prophecy](https://github.com/altera-skills/ai-hours-prophecy) | `/ai-hours-prophecy` | 81 | A prophecy scroll for AI session hours: three predictions, each tied to a real pattern. |
+| 412 | [Newsletter: The Trailer](https://github.com/altera-skills/newsletter-the-trailer) | `/newsletter-the-trailer` | 70 | A movie-trailer script for newsletter drafts: dramatic voiceover lines cut from real moments. |
+| 413 | [Listening Wanted Poster](https://github.com/altera-skills/listening-wanted-poster) | `/listening-wanted-poster` | 80 | Wanted posters for the repeat offenders hiding in listening history: crimes, aliases, reward. |
+| 414 | [Class of Saved Link](https://github.com/altera-skills/class-of-saved-link) | `/class-of-saved-link` | 82 | Yearbook superlatives for bookmarks: Most Likely To..., class photos and a signature page. |
+| 415 | [Slide Deck Front Page](https://github.com/altera-skills/slide-deck-front-page) | `/slide-deck-front-page` | 76 | A front-page newspaper about slide decks: headline, scandal, sports section and weather. |
+| 416 | [The Camera Roll Viewing](https://github.com/altera-skills/the-camera-roll-viewing) | `/the-camera-roll-viewing` | 71 | A real-estate listing for photo library: 'cozy', 'full of character', priced to move. |
+| 417 | [The Highlights Launchpad](https://github.com/altera-skills/the-highlights-launchpad) | `/the-highlights-launchpad` | 71 | A space mission log for saved posts: launch, anomalies, and contact with mission control. |
+| 418 | [Formulas Signature Dishes](https://github.com/altera-skills/formulas-signature-dishes) | `/formulas-signature-dishes` | 71 | A restaurant menu and critic review of spreadsheets: signature dishes and one to send back. |
+| 419 | [Design File Podcast](https://github.com/altera-skills/design-file-podcast) | `/design-file-podcast` | 71 | A podcast episode about design files: cold open, segments, and a listener question segment. |
+| 420 | [Wishlist Personality Test](https://github.com/altera-skills/wishlist-personality-test) | `/wishlist-personality-test` | 83 | A 16-type personality test scored from wishlist: your type, strengths and blind spot. |
+| 421 | [The Prompt Wishing Well](https://github.com/altera-skills/the-prompt-wishing-well) | `/the-prompt-wishing-well` | 81 | Fortune cookies baked from prompts: one a day, each with a lucky number from real data. |
+| 422 | [In Memory of Blueprint](https://github.com/altera-skills/in-memory-of-blueprint) | `/in-memory-of-blueprint` | 75 | A funny funeral for the parts of repo structure that are gone: epitaphs and a memorial card. |
+| 423 | [Correction Passport](https://github.com/altera-skills/correction-passport) | `/correction-passport` | 81 | A passport for AI corrections: stamps for every category, region and milestone reached. |
+| 424 | [Gaming Recipe](https://github.com/altera-skills/gaming-recipe) | `/gaming-recipe` | 74 | A recipe card for gaming stats: ingredients, method, and why it sometimes fails. |
+| 425 | [Travel Countdown](https://github.com/altera-skills/travel-countdown) | `/travel-countdown` | 76 | An advent calendar of travel history: one door a day, each hiding a real moment. |
+| 426 | [The Reply All Midnight Pages](https://github.com/altera-skills/the-reply-all-midnight-pages) | `/the-reply-all-midnight-pages` | 70 | A diary written by inbox: entries in its voice, based on real events. |
+| 427 | [Meeting Medal Table](https://github.com/altera-skills/meeting-medal-table) | `/meeting-medal-table` | 77 | An Olympics for meeting notes: events, medal table and one photo-finish controversy. |
+| 428 | [Capture Bulls and Bears](https://github.com/altera-skills/capture-bulls-and-bears) | `/capture-bulls-and-bears` | 77 | A stock ticker for screenshots: price moves, analyst notes and a buy/sell/hold verdict. |
+| 429 | [Reading Lottery Ticket](https://github.com/altera-skills/reading-lottery-ticket) | `/reading-lottery-ticket` | 75 | A lottery ticket drawn from reading history: lucky numbers, odds, and last week's near-miss. |
+| 430 | [Skill Atlas](https://github.com/altera-skills/skill-atlas) | `/skill-atlas` | 75 | An atlas of skills used: regions, borders, capital city and uncharted territory. |
+| 431 | [Task List Runway](https://github.com/altera-skills/task-list-runway) | `/task-list-runway` | 75 | A fashion runway show for task list: looks, designer notes and a best-dressed verdict. |
+| 432 | [Flashcard Wrapped](https://github.com/altera-skills/flashcard-wrapped) | `/flashcard-wrapped` | 81 | A year-in-review recap of flashcards: totals, streaks, top items and one identity label. |
+| 433 | [Tool Call on Trial](https://github.com/altera-skills/tool-call-on-trial) | `/tool-call-on-trial` | 75 | A mock trial of agent tool calls: charges, evidence with receipts, a defence and a verdict card. |
+| 434 | [Commit Auction](https://github.com/altera-skills/commit-auction) | `/commit-auction` | 79 | An auction catalogue for commit times: lots, provenance, estimates and one bidding war. |
+| 435 | [The Model Mix Origins](https://github.com/altera-skills/the-model-mix-origins) | `/the-model-mix-origins` | 87 | An ancestry DNA breakdown of model usage: percentages, origins and one surprising relative. |
+| 436 | [The Changelog Dig-Up Date](https://github.com/altera-skills/the-changelog-dig-up-date) | `/the-changelog-dig-up-date` | 76 | A time capsule of release notes: what future-you will find, and what present-you hid. |
+| 437 | [The Heisenbug Tour](https://github.com/altera-skills/the-heisenbug-tour) | `/the-heisenbug-tour` | 76 | A concert setlist from bugs and issues: opener, deep cuts, encore and the song that always lands. |
+| 438 | [Diff Hidden Riches](https://github.com/altera-skills/diff-hidden-riches) | `/diff-hidden-riches` | 76 | A treasure map of pull requests: X marks the valuable thing buried three folders deep. |
+| 439 | [Prints Monologues](https://github.com/altera-skills/prints-monologues) | `/prints-monologues` | 77 | A villain origin card from photo albums: the turning point, the lair and the monologue. |
+| 440 | [The Time Block Pull](https://github.com/altera-skills/the-time-block-pull) | `/the-time-block-pull` | 87 | A collectible trading card for calendar: rarity, stats, special move and a weakness. |
+| 441 | [Channel Museum](https://github.com/altera-skills/channel-museum) | `/channel-museum` | 76 | A museum exhibit of channel stats: oldest artefacts carbon-dated, labelled and lit like treasures. |
+| 442 | [Delivery Feeding Times](https://github.com/altera-skills/delivery-feeding-times) | `/delivery-feeding-times` | 72 | A zoo exhibit for order history: species signs, endangered list and feeding times. |
+| 443 | [The Brief Harvest](https://github.com/altera-skills/the-brief-harvest) | `/the-brief-harvest` | 72 | A garden report on client projects: what is growing, what needs water, what quietly died. |
+| 444 | [File Board Game](https://github.com/altera-skills/file-board-game) | `/file-board-game` | 80 | A board game built from files: board, cards, house rules and one broken strategy. |
+| 445 | [The Terminal Oracle](https://github.com/altera-skills/the-terminal-oracle) | `/the-terminal-oracle` | 88 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 446 | [The Credits Transcript](https://github.com/altera-skills/the-credits-transcript) | `/the-credits-transcript` | 76 | A school report card for watch history: grades per subject, teacher comments and attendance. |
+| 447 | [TODO Awards](https://github.com/altera-skills/todo-awards) | `/todo-awards` | 86 | An award show for TODOs and comments: nominees, winners, acceptance speeches and one lifetime award. |
+| 448 | [Playlist Weather](https://github.com/altera-skills/playlist-weather) | `/playlist-weather` | 82 | A weather forecast for playlists: today's conditions, risk of storms and a 7-day outlook. |
+| 449 | [Habit Census](https://github.com/altera-skills/habit-census) | `/habit-census` | 70 | A census report on habit tracker: population, growth, migration and one ghost town. |
+| 450 | [Many Hands Strengths File](https://github.com/altera-skills/many-hands-strengths-file) | `/many-hands-strengths-file` | 72 | A coach's scouting report on contributor patterns: strengths, tendencies and how to beat it. |
+| 451 | [The Manners First Edition](https://github.com/altera-skills/the-manners-first-edition) | `/the-manners-first-edition` | 76 | A book cover and blurb for thank-yous to AI: title, chapter list and a review quote. |
+| 452 | [Deleted Code Match Commentary](https://github.com/altera-skills/deleted-code-match-commentary) | `/deleted-code-match-commentary` | 79 | Live sports commentary on deleted code: play-by-play, stats and a post-match interview. |
+| 453 | [Sleep Championship Bracket](https://github.com/altera-skills/sleep-championship-bracket) | `/sleep-championship-bracket` | 81 | A single-elimination bracket for sleep and fitness: seeds, upsets and one champion. |
+| 454 | [Collection Wedding](https://github.com/altera-skills/collection-wedding) | `/collection-wedding` | 75 | A wedding story for collection: how they met, vows, and the relative who objected. |
+| 455 | [The Approval Stamp Spread](https://github.com/altera-skills/the-approval-stamp-spread) | `/the-approval-stamp-spread` | 82 | A three-card tarot pull from code reviews: past, present and the card you keep avoiding. |
+| 456 | [Video Project Therapy](https://github.com/altera-skills/video-project-therapy) | `/video-project-therapy` | 70 | A gentle, funny therapy session for video projects: patterns named, one small homework step. |
+| 457 | [Reading List Dating Profile](https://github.com/altera-skills/reading-list-dating-profile) | `/reading-list-dating-profile` | 82 | A dating profile for reading list: bio, prompts, green flags, red flags and a dealbreaker. |
+| 458 | [Journal Career File](https://github.com/altera-skills/journal-career-file) | `/journal-career-file` | 76 | The brutally honest resume of journal: real skills, gaps explained, references available. |
+| 459 | [AI Chat Case File](https://github.com/altera-skills/ai-chat-case-file) | `/ai-chat-case-file` | 80 | A detective case file on AI chats: clues, suspects, timeline and the twist ending. |
+| 460 | [The Wordsmith Cape](https://github.com/altera-skills/the-wordsmith-cape) | `/the-wordsmith-cape` | 86 | A superhero origin card from commit messages: powers, weakness and the origin incident. |
+| 461 | [The Cooking Bulletin](https://github.com/altera-skills/the-cooking-bulletin) | `/the-cooking-bulletin` | 77 | A front-page newspaper about cooking history: headline, scandal, sports section and weather. |
+| 462 | [The Pipeline Fugitives](https://github.com/altera-skills/the-pipeline-fugitives) | `/the-pipeline-fugitives` | 81 | Wanted posters for the repeat offenders hiding in test results: crimes, aliases, reward. |
+| 463 | [Notes Future Signs](https://github.com/altera-skills/notes-future-signs) | `/notes-future-signs` | 77 | A prophecy scroll for notes: three predictions, each tied to a real pattern. |
+| 464 | [Downloads: The Trailer](https://github.com/altera-skills/downloads-the-trailer) | `/downloads-the-trailer` | 71 | A movie-trailer script for downloads folder: dramatic voiceover lines cut from real moments. |
+| 465 | [Dependency Hall of Titles](https://github.com/altera-skills/dependency-hall-of-titles) | `/dependency-hall-of-titles` | 87 | Yearbook superlatives for dependencies: Most Likely To..., class photos and a signature page. |
+| 466 | [Branch Secret Sauce](https://github.com/altera-skills/branch-secret-sauce) | `/branch-secret-sauce` | 76 | A recipe card for branches: ingredients, method, and why it sometimes fails. |
+| 467 | [Draft Character Sheet](https://github.com/altera-skills/draft-character-sheet) | `/draft-character-sheet` | 84 | A 16-type personality test scored from writing drafts: your type, strengths and blind spot. |
+| 468 | [AI Hours Advent Calendar](https://github.com/altera-skills/ai-hours-advent-calendar) | `/ai-hours-advent-calendar` | 82 | An advent calendar of AI session hours: one door a day, each hiding a real moment. |
+| 469 | [Open Rate Courses](https://github.com/altera-skills/open-rate-courses) | `/open-rate-courses` | 71 | A restaurant menu and critic review of newsletter drafts: signature dishes and one to send back. |
+| 470 | [Collections Omens](https://github.com/altera-skills/collections-omens) | `/collections-omens` | 77 | Fortune cookies baked from saved posts: one a day, each with a lucky number from real data. |
+| 471 | [Design File Listing](https://github.com/altera-skills/design-file-listing) | `/design-file-listing` | 71 | A real-estate listing for design files: 'cozy', 'full of character', priced to move. |
+| 472 | [Diary of Listening](https://github.com/altera-skills/diary-of-listening) | `/diary-of-listening` | 75 | A diary written by listening history: entries in its voice, based on real events. |
+| 473 | [Starred Tombstones](https://github.com/altera-skills/starred-tombstones) | `/starred-tombstones` | 71 | A funny funeral for the parts of bookmarks that are gone: epitaphs and a memorial card. |
+| 474 | [Gift Ideas Listener Mail](https://github.com/altera-skills/gift-ideas-listener-mail) | `/gift-ideas-listener-mail` | 71 | A podcast episode about wishlist: cold open, segments, and a listener question segment. |
+| 475 | [The Snapshot Ground Control](https://github.com/altera-skills/the-snapshot-ground-control) | `/the-snapshot-ground-control` | 71 | A space mission log for photo library: launch, anomalies, and contact with mission control. |
+| 476 | [Post Draft Passport](https://github.com/altera-skills/post-draft-passport) | `/post-draft-passport` | 77 | A passport for post drafts: stamps for every category, region and milestone reached. |
+| 477 | [Rows Borders](https://github.com/altera-skills/rows-borders) | `/rows-borders` | 72 | An atlas of spreadsheets: regions, borders, capital city and uncharted territory. |
+| 478 | [The Wallet Roots](https://github.com/altera-skills/the-wallet-roots) | `/the-wallet-roots` | 84 | An ancestry DNA breakdown of spending: percentages, origins and one surprising relative. |
+| 479 | [The Paid in Full Exchange](https://github.com/altera-skills/the-paid-in-full-exchange) | `/the-paid-in-full-exchange` | 74 | A stock ticker for invoices: price moves, analyst notes and a buy/sell/hold verdict. |
+| 480 | [Repo Hammer Room](https://github.com/altera-skills/repo-hammer-room) | `/repo-hammer-room` | 76 | An auction catalogue for repo structure: lots, provenance, estimates and one bidding war. |
+| 481 | [Prompt Lottery Ticket](https://github.com/altera-skills/prompt-lottery-ticket) | `/prompt-lottery-ticket` | 76 | A lottery ticket drawn from prompts: lucky numbers, odds, and last week's near-miss. |
+| 482 | [Slide Deck Olympics](https://github.com/altera-skills/slide-deck-olympics) | `/slide-deck-olympics` | 78 | An Olympics for slide decks: events, medal table and one photo-finish controversy. |
+| 483 | [Correction on Trial](https://github.com/altera-skills/correction-on-trial) | `/correction-on-trial` | 76 | A mock trial of AI corrections: charges, evidence with receipts, a defence and a verdict card. |
+| 484 | [Meeting Runway](https://github.com/altera-skills/meeting-runway) | `/meeting-runway` | 71 | A fashion runway show for meeting notes: looks, designer notes and a best-dressed verdict. |
+| 485 | [Year of Unread](https://github.com/altera-skills/year-of-unread) | `/year-of-unread` | 77 | A year-in-review recap of inbox: totals, streaks, top items and one identity label. |
+| 486 | [Screenshot Treasure Map](https://github.com/altera-skills/screenshot-treasure-map) | `/screenshot-treasure-map` | 72 | A treasure map of screenshots: X marks the valuable thing buried three folders deep. |
+| 487 | [Reading Villain Card](https://github.com/altera-skills/reading-villain-card) | `/reading-villain-card` | 82 | A villain origin card from reading history: the turning point, the lair and the monologue. |
+| 488 | [Automation Tomorrow Box](https://github.com/altera-skills/automation-tomorrow-box) | `/automation-tomorrow-box` | 76 | A time capsule of agent tool calls: what future-you will find, and what present-you hid. |
+| 489 | [Task List Setlist](https://github.com/altera-skills/task-list-setlist) | `/task-list-setlist` | 76 | A concert setlist from task list: opener, deep cuts, encore and the song that always lands. |
+| 490 | [Skill Rarity Deck](https://github.com/altera-skills/skill-rarity-deck) | `/skill-rarity-deck` | 88 | A collectible trading card for skills used: rarity, stats, special move and a weakness. |
+| 491 | [The Gearbox Curator](https://github.com/altera-skills/the-gearbox-curator) | `/the-gearbox-curator` | 77 | A museum exhibit of model usage: oldest artefacts carbon-dated, labelled and lit like treasures. |
+| 492 | [Commit Census](https://github.com/altera-skills/commit-census) | `/commit-census` | 75 | A census report on commit times: population, growth, migration and one ghost town. |
+| 493 | [Road Trip Upsets](https://github.com/altera-skills/road-trip-upsets) | `/road-trip-upsets` | 79 | A single-elimination bracket for travel history: seeds, upsets and one champion. |
+| 494 | [Pull Request Zoo](https://github.com/altera-skills/pull-request-zoo) | `/pull-request-zoo` | 77 | A zoo exhibit for pull requests: species signs, endangered list and feeding times. |
+| 495 | [Gaming Match Commentary](https://github.com/altera-skills/gaming-match-commentary) | `/gaming-match-commentary` | 77 | Live sports commentary on gaming stats: play-by-play, stats and a post-match interview. |
+| 496 | [Release Notes Garden Report](https://github.com/altera-skills/release-notes-garden-report) | `/release-notes-garden-report` | 77 | A garden report on release notes: what is growing, what needs water, what quietly died. |
+| 497 | [Flashcard Board Game](https://github.com/altera-skills/flashcard-board-game) | `/flashcard-board-game` | 77 | A board game built from flashcards: board, cards, house rules and one broken strategy. |
+| 498 | [Bug Promise Day](https://github.com/altera-skills/bug-promise-day) | `/bug-promise-day` | 77 | A wedding story for bugs and issues: how they met, vows, and the relative who objected. |
+| 499 | [The Frames Outlook](https://github.com/altera-skills/the-frames-outlook) | `/the-frames-outlook` | 78 | A weather forecast for photo albums: today's conditions, risk of storms and a 7-day outlook. |
+| 500 | [Client Project Scouting Report](https://github.com/altera-skills/client-project-scouting-report) | `/client-project-scouting-report` | 72 | A coach's scouting report on client projects: strengths, tendencies and how to beat it. |
+| 501 | [Channel Horoscope](https://github.com/altera-skills/channel-horoscope) | `/channel-horoscope` | 88 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 502 | [Later List Blurb](https://github.com/altera-skills/later-list-blurb) | `/later-list-blurb` | 80 | A book cover and blurb for TODOs and comments: title, chapter list and a review quote. |
+| 503 | [Shell Attendance](https://github.com/altera-skills/shell-attendance) | `/shell-attendance` | 76 | A school report card for terminal history: grades per subject, teacher comments and attendance. |
+| 504 | [The Cart Laurels](https://github.com/altera-skills/the-cart-laurels) | `/the-cart-laurels` | 78 | An award show for order history: nominees, winners, acceptance speeches and one lifetime award. |
+| 505 | [Swipe Collective](https://github.com/altera-skills/swipe-collective) | `/swipe-collective` | 79 | A dating profile for contributor patterns: bio, prompts, green flags, red flags and a dealbreaker. |
+| 506 | [File Therapy](https://github.com/altera-skills/file-therapy) | `/file-therapy` | 75 | A gentle, funny therapy session for files: patterns named, one small homework step. |
+| 507 | [The Gratitude Cape](https://github.com/altera-skills/the-gratitude-cape) | `/the-gratitude-cape` | 83 | A superhero origin card from thank-yous to AI: powers, weakness and the origin incident. |
+| 508 | [Busy Day Suspects](https://github.com/altera-skills/busy-day-suspects) | `/busy-day-suspects` | 77 | A detective case file on calendar: clues, suspects, timeline and the twist ending. |
+| 509 | [Habit Tarot](https://github.com/altera-skills/habit-tarot) | `/habit-tarot` | 83 | A three-card tarot pull from habit tracker: past, present and the card you keep avoiding. |
+| 510 | [The Episode Interview](https://github.com/altera-skills/the-episode-interview) | `/the-episode-interview` | 77 | The brutally honest resume of watch history: real skills, gaps explained, references available. |
+| 511 | [Playlist: The Trailer](https://github.com/altera-skills/playlist-the-trailer) | `/playlist-the-trailer` | 72 | A movie-trailer script for playlists: dramatic voiceover lines cut from real moments. |
+| 512 | [Collection Yearbook](https://github.com/altera-skills/collection-yearbook) | `/collection-yearbook` | 83 | Yearbook superlatives for collection: Most Likely To..., class photos and a signature page. |
+| 513 | [The Nitpick Predictions](https://github.com/altera-skills/the-nitpick-predictions) | `/the-nitpick-predictions` | 77 | A prophecy scroll for code reviews: three predictions, each tied to a real pattern. |
+| 514 | [Confession Outlaws](https://github.com/altera-skills/confession-outlaws) | `/confession-outlaws` | 81 | Wanted posters for the repeat offenders hiding in commit messages: crimes, aliases, reward. |
+| 515 | [The First Draft Chronicle](https://github.com/altera-skills/the-first-draft-chronicle) | `/the-first-draft-chronicle` | 77 | A front-page newspaper about writing drafts: headline, scandal, sports section and weather. |
+| 516 | [Reading List Podcast](https://github.com/altera-skills/reading-list-podcast) | `/reading-list-podcast` | 72 | A podcast episode about reading list: cold open, segments, and a listener question segment. |
+| 517 | [Video Project Listing](https://github.com/altera-skills/video-project-listing) | `/video-project-listing` | 72 | A real-estate listing for video projects: 'cozy', 'full of character', priced to move. |
+| 518 | [Margin Deep Space](https://github.com/altera-skills/margin-deep-space) | `/margin-deep-space` | 72 | A space mission log for notes: launch, anomalies, and contact with mission control. |
+| 519 | [Leftovers Flavor File](https://github.com/altera-skills/leftovers-flavor-file) | `/leftovers-flavor-file` | 72 | A recipe card for cooking history: ingredients, method, and why it sometimes fails. |
+| 520 | [Dependency Menu](https://github.com/altera-skills/dependency-menu) | `/dependency-menu` | 76 | A restaurant menu and critic review of dependencies: signature dishes and one to send back. |
+| 521 | [Journal Last Words](https://github.com/altera-skills/journal-last-words) | `/journal-last-words` | 72 | A funny funeral for the parts of journal that are gone: epitaphs and a memorial card. |
+| 522 | [Stamps of Workout](https://github.com/altera-skills/stamps-of-workout) | `/stamps-of-workout` | 78 | A passport for sleep and fitness: stamps for every category, region and milestone reached. |
+| 523 | [Downloads Type Lab](https://github.com/altera-skills/downloads-type-lab) | `/downloads-type-lab` | 84 | A 16-type personality test scored from downloads folder: your type, strengths and blind spot. |
+| 524 | [AI Chat Advent Calendar](https://github.com/altera-skills/ai-chat-advent-calendar) | `/ai-chat-advent-calendar` | 82 | An advent calendar of AI chats: one door a day, each hiding a real moment. |
+| 525 | [Flake Private Pages](https://github.com/altera-skills/flake-private-pages) | `/flake-private-pages` | 76 | A diary written by test results: entries in its voice, based on real events. |
+| 526 | [AI Hours Fortune Cookies](https://github.com/altera-skills/ai-hours-fortune-cookies) | `/ai-hours-fortune-cookies` | 82 | Fortune cookies baked from AI session hours: one a day, each with a lucky number from real data. |
+| 527 | [The Fork Front Row](https://github.com/altera-skills/the-fork-front-row) | `/the-fork-front-row` | 77 | A fashion runway show for branches: looks, designer notes and a best-dressed verdict. |
+| 528 | [Deleted Code on Trial](https://github.com/altera-skills/deleted-code-on-trial) | `/deleted-code-on-trial` | 77 | A mock trial of deleted code: charges, evidence with receipts, a defence and a verdict card. |
+| 529 | [The Revisit Bell](https://github.com/altera-skills/the-revisit-bell) | `/the-revisit-bell` | 78 | A stock ticker for saved posts: price moves, analyst notes and a buy/sell/hold verdict. |
+| 530 | [Listening Atlas](https://github.com/altera-skills/listening-atlas) | `/listening-atlas` | 76 | An atlas of listening history: regions, borders, capital city and uncharted territory. |
+| 531 | [Wishlist Lottery Ticket](https://github.com/altera-skills/wishlist-lottery-ticket) | `/wishlist-lottery-ticket` | 72 | A lottery ticket drawn from wishlist: lucky numbers, odds, and last week's near-miss. |
+| 532 | [The Bookmark Arena Games](https://github.com/altera-skills/the-bookmark-arena-games) | `/the-bookmark-arena-games` | 78 | An Olympics for bookmarks: events, medal table and one photo-finish controversy. |
+| 533 | [Newsletter Wrapped](https://github.com/altera-skills/newsletter-wrapped) | `/newsletter-wrapped` | 78 | A year-in-review recap of newsletter drafts: totals, streaks, top items and one identity label. |
+| 534 | [The Skeleton Origins](https://github.com/altera-skills/the-skeleton-origins) | `/the-skeleton-origins` | 88 | An ancestry DNA breakdown of repo structure: percentages, origins and one surprising relative. |
+| 535 | [Post Draft Auction](https://github.com/altera-skills/post-draft-auction) | `/post-draft-auction` | 72 | An auction catalogue for post drafts: lots, provenance, estimates and one bidding war. |
+| 536 | [Spending Power Stats](https://github.com/altera-skills/spending-power-stats) | `/spending-power-stats` | 85 | A collectible trading card for spending: rarity, stats, special move and a weakness. |
+| 537 | [The Line Item Buried Gold](https://github.com/altera-skills/the-line-item-buried-gold) | `/the-line-item-buried-gold` | 69 | A treasure map of invoices: X marks the valuable thing buried three folders deep. |
+| 538 | [Design File Villain Card](https://github.com/altera-skills/design-file-villain-card) | `/design-file-villain-card` | 79 | A villain origin card from design files: the turning point, the lair and the monologue. |
+| 539 | [Steering Sealed Envelope](https://github.com/altera-skills/steering-sealed-envelope) | `/steering-sealed-envelope` | 77 | A time capsule of AI corrections: what future-you will find, and what present-you hid. |
+| 540 | [The Album Soundcheck](https://github.com/altera-skills/the-album-soundcheck) | `/the-album-soundcheck` | 73 | A concert setlist from photo library: opener, deep cuts, encore and the song that always lands. |
+| 541 | [The Cells Union](https://github.com/altera-skills/the-cells-union) | `/the-cells-union` | 74 | A wedding story for spreadsheets: how they met, vows, and the relative who objected. |
+| 542 | [Spell Pruning Day](https://github.com/altera-skills/spell-pruning-day) | `/spell-pruning-day` | 78 | A garden report on prompts: what is growing, what needs water, what quietly died. |
+| 543 | [Slide Deck Census](https://github.com/altera-skills/slide-deck-census) | `/slide-deck-census` | 68 | A census report on slide decks: population, growth, migration and one ghost town. |
+| 544 | [Layover Exhibit Hall](https://github.com/altera-skills/layover-exhibit-hall) | `/layover-exhibit-hall` | 73 | A museum exhibit of travel history: oldest artefacts carbon-dated, labelled and lit like treasures. |
+| 545 | [Task List Weather](https://github.com/altera-skills/task-list-weather) | `/task-list-weather` | 83 | A weather forecast for task list: today's conditions, risk of storms and a 7-day outlook. |
+| 546 | [The Standup Keeper](https://github.com/altera-skills/the-standup-keeper) | `/the-standup-keeper` | 73 | A zoo exhibit for meeting notes: species signs, endangered list and feeding times. |
+| 547 | [Model Board Game](https://github.com/altera-skills/model-board-game) | `/model-board-game` | 77 | A board game built from model usage: board, cards, house rules and one broken strategy. |
+| 548 | [Outbox Upsets](https://github.com/altera-skills/outbox-upsets) | `/outbox-upsets` | 79 | A single-elimination bracket for inbox: seeds, upsets and one champion. |
+| 549 | [Screenshot Extra Time](https://github.com/altera-skills/screenshot-extra-time) | `/screenshot-extra-time` | 73 | Live sports commentary on screenshots: play-by-play, stats and a post-match interview. |
+| 550 | [Commit Scouting Report](https://github.com/altera-skills/commit-scouting-report) | `/commit-scouting-report` | 81 | A coach's scouting report on commit times: strengths, tendencies and how to beat it. |
+| 551 | [The Quiz Marks](https://github.com/altera-skills/the-quiz-marks) | `/the-quiz-marks` | 77 | A school report card for flashcards: grades per subject, teacher comments and attendance. |
+| 552 | [The Approval Novel](https://github.com/altera-skills/the-approval-novel) | `/the-approval-novel` | 77 | A book cover and blurb for pull requests: title, chapter list and a review quote. |
+| 553 | [Release Notes Horoscope](https://github.com/altera-skills/release-notes-horoscope) | `/release-notes-horoscope` | 89 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 554 | [Gaming Awards](https://github.com/altera-skills/gaming-awards) | `/gaming-awards` | 83 | An award show for gaming stats: nominees, winners, acceptance speeches and one lifetime award. |
+| 555 | [Reading Honest Resume](https://github.com/altera-skills/reading-honest-resume) | `/reading-honest-resume` | 78 | The brutally honest resume of reading history: real skills, gaps explained, references available. |
+| 556 | [The Levers Cape](https://github.com/altera-skills/the-levers-cape) | `/the-levers-cape` | 84 | A superhero origin card from agent tool calls: powers, weakness and the origin incident. |
+| 557 | [Bug Moon Cards](https://github.com/altera-skills/bug-moon-cards) | `/bug-moon-cards` | 84 | A three-card tarot pull from bugs and issues: past, present and the card you keep avoiding. |
+| 558 | [Skill Case File](https://github.com/altera-skills/skill-case-file) | `/skill-case-file` | 78 | A detective case file on skills used: clues, suspects, timeline and the twist ending. |
+| 559 | [Habit Therapy](https://github.com/altera-skills/habit-therapy) | `/habit-therapy` | 71 | A gentle, funny therapy session for habit tracker: patterns named, one small homework step. |
+| 560 | [Calendar Compatibility Lab](https://github.com/altera-skills/calendar-compatibility-lab) | `/calendar-compatibility-lab` | 83 | A dating profile for calendar: bio, prompts, green flags, red flags and a dealbreaker. |
+| 561 | [Channel: The Trailer](https://github.com/altera-skills/channel-the-trailer) | `/channel-the-trailer` | 72 | A movie-trailer script for channel stats: dramatic voiceover lines cut from real moments. |
+| 562 | [Class of Checkout](https://github.com/altera-skills/class-of-checkout) | `/class-of-checkout` | 80 | Yearbook superlatives for order history: Most Likely To..., class photos and a signature page. |
+| 563 | [The Deliverable Chronicle](https://github.com/altera-skills/the-deliverable-chronicle) | `/the-deliverable-chronicle` | 74 | A front-page newspaper about client projects: headline, scandal, sports section and weather. |
+| 564 | [The Contributor Seer Scroll](https://github.com/altera-skills/the-contributor-seer-scroll) | `/the-contributor-seer-scroll` | 74 | A prophecy scroll for contributor patterns: three predictions, each tied to a real pattern. |
+| 565 | [The Credits Fugitives](https://github.com/altera-skills/the-credits-fugitives) | `/the-credits-fugitives` | 78 | Wanted posters for the repeat offenders hiding in watch history: crimes, aliases, reward. |
+| 566 | [TODO Eulogy](https://github.com/altera-skills/todo-eulogy) | `/todo-eulogy` | 77 | A funny funeral for the parts of TODOs and comments that are gone: epitaphs and a memorial card. |
+| 567 | [The Gallery Doors](https://github.com/altera-skills/the-gallery-doors) | `/the-gallery-doors` | 75 | An advent calendar of photo albums: one door a day, each hiding a real moment. |
+| 568 | [File Listing](https://github.com/altera-skills/file-listing) | `/file-listing` | 77 | A real-estate listing for files: 'cozy', 'full of character', priced to move. |
+| 569 | [Playlist Podcast](https://github.com/altera-skills/playlist-podcast) | `/playlist-podcast` | 73 | A podcast episode about playlists: cold open, segments, and a listener question segment. |
+| 570 | [Diary of Thank-You](https://github.com/altera-skills/diary-of-thank-you) | `/diary-of-thank-you` | 73 | A diary written by thank-yous to AI: entries in its voice, based on real events. |
+| 571 | [Terminal Mission Log](https://github.com/altera-skills/terminal-mission-log) | `/terminal-mission-log` | 73 | A space mission log for terminal history: launch, anomalies, and contact with mission control. |
+| 572 | [Collection Passport](https://github.com/altera-skills/collection-passport) | `/collection-passport` | 78 | A passport for collection: stamps for every category, region and milestone reached. |
+| 573 | [Deleted Code Recipe](https://github.com/altera-skills/deleted-code-recipe) | `/deleted-code-recipe` | 76 | A recipe card for deleted code: ingredients, method, and why it sometimes fails. |
+| 574 | [The Morning Pages Sixteen Types](https://github.com/altera-skills/the-morning-pages-sixteen-types) | `/the-morning-pages-sixteen-types` | 84 | A 16-type personality test scored from journal: your type, strengths and blind spot. |
+| 575 | [Reading List Menu](https://github.com/altera-skills/reading-list-menu) | `/reading-list-menu` | 72 | A restaurant menu and critic review of reading list: signature dishes and one to send back. |
+| 576 | [Revision Omens](https://github.com/altera-skills/revision-omens) | `/revision-omens` | 78 | Fortune cookies baked from writing drafts: one a day, each with a lucky number from real data. |
+| 577 | [AI Hours Auction](https://github.com/altera-skills/ai-hours-auction) | `/ai-hours-auction` | 77 | An auction catalogue for AI session hours: lots, provenance, estimates and one bidding war. |
+| 578 | [Sleep Jackpot Watch](https://github.com/altera-skills/sleep-jackpot-watch) | `/sleep-jackpot-watch` | 73 | A lottery ticket drawn from sleep and fitness: lucky numbers, odds, and last week's near-miss. |
+| 579 | [The Nitpick Origins](https://github.com/altera-skills/the-nitpick-origins) | `/the-nitpick-origins` | 85 | An ancestry DNA breakdown of code reviews: percentages, origins and one surprising relative. |
+| 580 | [The Notes Trading Floor](https://github.com/altera-skills/the-notes-trading-floor) | `/the-notes-trading-floor` | 79 | A stock ticker for notes: price moves, analyst notes and a buy/sell/hold verdict. |
+| 581 | [Assertion Designer Notes](https://github.com/altera-skills/assertion-designer-notes) | `/assertion-designer-notes` | 77 | A fashion runway show for test results: looks, designer notes and a best-dressed verdict. |
+| 582 | [Downloads Highlights Reel](https://github.com/altera-skills/downloads-highlights-reel) | `/downloads-highlights-reel` | 79 | A year-in-review recap of downloads folder: totals, streaks, top items and one identity label. |
+| 583 | [Video Project on Trial](https://github.com/altera-skills/video-project-on-trial) | `/video-project-on-trial` | 73 | A mock trial of video projects: charges, evidence with receipts, a defence and a verdict card. |
+| 584 | [Simmer Uncharted](https://github.com/altera-skills/simmer-uncharted) | `/simmer-uncharted` | 73 | An atlas of cooking history: regions, borders, capital city and uncharted territory. |
+| 585 | [Branch Podium Finishes](https://github.com/altera-skills/branch-podium-finishes) | `/branch-podium-finishes` | 83 | An Olympics for branches: events, medal table and one photo-finish controversy. |
+| 586 | [The Footnote Vault](https://github.com/altera-skills/the-footnote-vault) | `/the-footnote-vault` | 78 | A time capsule of commit messages: what future-you will find, and what present-you hid. |
+| 587 | [Lockfile Pirate Ledger](https://github.com/altera-skills/lockfile-pirate-ledger) | `/lockfile-pirate-ledger` | 78 | A treasure map of dependencies: X marks the valuable thing buried three folders deep. |
+| 588 | [AI Chat Setlist](https://github.com/altera-skills/ai-chat-setlist) | `/ai-chat-setlist` | 78 | A concert setlist from AI chats: opener, deep cuts, encore and the song that always lands. |
+| 589 | [Listening Villain Card](https://github.com/altera-skills/listening-villain-card) | `/listening-villain-card` | 83 | A villain origin card from listening history: the turning point, the lair and the monologue. |
+| 590 | [The Totals Pull](https://github.com/altera-skills/the-totals-pull) | `/the-totals-pull` | 85 | A collectible trading card for spreadsheets: rarity, stats, special move and a weakness. |
+| 591 | [Post Draft Zoo](https://github.com/altera-skills/post-draft-zoo) | `/post-draft-zoo` | 74 | A zoo exhibit for post drafts: species signs, endangered list and feeding times. |
+| 592 | [Wishlist Garden Report](https://github.com/altera-skills/wishlist-garden-report) | `/wishlist-garden-report` | 74 | A garden report on wishlist: what is growing, what needs water, what quietly died. |
+| 593 | [Correction Weather](https://github.com/altera-skills/correction-weather) | `/correction-weather` | 84 | A weather forecast for AI corrections: today's conditions, risk of storms and a 7-day outlook. |
+| 594 | [Bookmark Census](https://github.com/altera-skills/bookmark-census) | `/bookmark-census` | 68 | A census report on bookmarks: population, growth, migration and one ghost town. |
+| 595 | [Newsletter Play-by-Play](https://github.com/altera-skills/newsletter-play-by-play) | `/newsletter-play-by-play` | 74 | Live sports commentary on newsletter drafts: play-by-play, stats and a post-match interview. |
+| 596 | [The Due Date Game Night](https://github.com/altera-skills/the-due-date-game-night) | `/the-due-date-game-night` | 70 | A board game built from invoices: board, cards, house rules and one broken strategy. |
+| 597 | [Slide Deck Wedding](https://github.com/altera-skills/slide-deck-wedding) | `/slide-deck-wedding` | 74 | A wedding story for slide decks: how they met, vows, and the relative who objected. |
+| 598 | [Design File Championship Bracket](https://github.com/altera-skills/design-file-championship-bracket) | `/design-file-championship-bracket` | 80 | A single-elimination bracket for design files: seeds, upsets and one champion. |
+| 599 | [Cabinet of Snapshot](https://github.com/altera-skills/cabinet-of-snapshot) | `/cabinet-of-snapshot` | 74 | A museum exhibit of photo library: oldest artefacts carbon-dated, labelled and lit like treasures. |
+| 600 | [Saved Attendance](https://github.com/altera-skills/saved-attendance) | `/saved-attendance` | 74 | A school report card for saved posts: grades per subject, teacher comments and attendance. |
+| 601 | [The Repo Podium](https://github.com/altera-skills/the-repo-podium) | `/the-repo-podium` | 84 | An award show for repo structure: nominees, winners, acceptance speeches and one lifetime award. |
+| 602 | [The Spending Seer](https://github.com/altera-skills/the-spending-seer) | `/the-spending-seer` | 86 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 603 | [Reading Scouting Report](https://github.com/altera-skills/reading-scouting-report) | `/reading-scouting-report` | 77 | A coach's scouting report on reading history: strengths, tendencies and how to beat it. |
+| 604 | [Commit: The Book](https://github.com/altera-skills/commit-the-book) | `/commit-the-book` | 81 | A book cover and blurb for commit times: title, chapter list and a review quote. |
+| 605 | [Prompt Hearts Board](https://github.com/altera-skills/prompt-hearts-board) | `/prompt-hearts-board` | 85 | A dating profile for prompts: bio, prompts, green flags, red flags and a dealbreaker. |
+| 606 | [Flashcard Case File](https://github.com/altera-skills/flashcard-case-file) | `/flashcard-case-file` | 78 | A detective case file on flashcards: clues, suspects, timeline and the twist ending. |
+| 607 | [Inbox Superpowers](https://github.com/altera-skills/inbox-superpowers) | `/inbox-superpowers` | 80 | A superhero origin card from inbox: powers, weakness and the origin incident. |
+| 608 | [Gaming Therapy](https://github.com/altera-skills/gaming-therapy) | `/gaming-therapy` | 72 | A gentle, funny therapy session for gaming stats: patterns named, one small homework step. |
+| 609 | [Bug Work History](https://github.com/altera-skills/bug-work-history) | `/bug-work-history` | 78 | The brutally honest resume of bugs and issues: real skills, gaps explained, references available. |
+| 610 | [Loadout Cards of Skill](https://github.com/altera-skills/loadout-cards-of-skill) | `/loadout-cards-of-skill` | 84 | A three-card tarot pull from skills used: past, present and the card you keep avoiding. |
+| 611 | [The Switchboard Preview](https://github.com/altera-skills/the-switchboard-preview) | `/the-switchboard-preview` | 73 | A movie-trailer script for model usage: dramatic voiceover lines cut from real moments. |
+| 612 | [Task List Yearbook](https://github.com/altera-skills/task-list-yearbook) | `/task-list-yearbook` | 85 | Yearbook superlatives for task list: Most Likely To..., class photos and a signature page. |
+| 613 | [Tool Call Front Page](https://github.com/altera-skills/tool-call-front-page) | `/tool-call-front-page` | 79 | A front-page newspaper about agent tool calls: headline, scandal, sports section and weather. |
+| 614 | [The Approval Predictions](https://github.com/altera-skills/the-approval-predictions) | `/the-approval-predictions` | 79 | A prophecy scroll for pull requests: three predictions, each tied to a real pattern. |
+| 615 | [The Decision Log Fugitives](https://github.com/altera-skills/the-decision-log-fugitives) | `/the-decision-log-fugitives` | 75 | Wanted posters for the repeat offenders hiding in meeting notes: crimes, aliases, reward. |
+| 616 | [Release Notes Podcast](https://github.com/altera-skills/release-notes-podcast) | `/release-notes-podcast` | 74 | A podcast episode about release notes: cold open, segments, and a listener question segment. |
+| 617 | [The Layover Viewing](https://github.com/altera-skills/the-layover-viewing) | `/the-layover-viewing` | 70 | A real-estate listing for travel history: 'cozy', 'full of character', priced to move. |
+| 618 | [Screenshot Star Log](https://github.com/altera-skills/screenshot-star-log) | `/screenshot-star-log` | 70 | A space mission log for screenshots: launch, anomalies, and contact with mission control. |
+| 619 | [Stamps of Receipt](https://github.com/altera-skills/stamps-of-receipt) | `/stamps-of-receipt` | 75 | A passport for order history: stamps for every category, region and milestone reached. |
+| 620 | [The Anonymous Doors](https://github.com/altera-skills/the-anonymous-doors) | `/the-anonymous-doors` | 75 | An advent calendar of contributor patterns: one door a day, each hiding a real moment. |
+| 621 | [Diary of Habit](https://github.com/altera-skills/diary-of-habit) | `/diary-of-habit` | 73 | A diary written by habit tracker: entries in its voice, based on real events. |
+| 622 | [The Schedule Farewell](https://github.com/altera-skills/the-schedule-farewell) | `/the-schedule-farewell` | 73 | A funny funeral for the parts of calendar that are gone: epitaphs and a memorial card. |
+| 623 | [Watch History Menu](https://github.com/altera-skills/watch-history-menu) | `/watch-history-menu` | 73 | A restaurant menu and critic review of watch history: signature dishes and one to send back. |
+| 624 | [Playlist Recipe](https://github.com/altera-skills/playlist-recipe) | `/playlist-recipe` | 73 | A recipe card for playlists: ingredients, method, and why it sometimes fails. |
+| 625 | [TODO Fortune Cookies](https://github.com/altera-skills/todo-fortune-cookies) | `/todo-fortune-cookies` | 83 | Fortune cookies baked from TODOs and comments: one a day, each with a lucky number from real data. |
+| 626 | [The Command Line Sixteen Types](https://github.com/altera-skills/the-command-line-sixteen-types) | `/the-command-line-sixteen-types` | 85 | A 16-type personality test scored from terminal history: your type, strengths and blind spot. |
+| 627 | [Client Project Auction](https://github.com/altera-skills/client-project-auction) | `/client-project-auction` | 70 | An auction catalogue for client projects: lots, provenance, estimates and one bidding war. |
+| 628 | [Photo Album Wrapped](https://github.com/altera-skills/photo-album-wrapped) | `/photo-album-wrapped` | 76 | A year-in-review recap of photo albums: totals, streaks, top items and one identity label. |
+| 629 | [Channel Atlas](https://github.com/altera-skills/channel-atlas) | `/channel-atlas` | 74 | An atlas of channel stats: regions, borders, capital city and uncharted territory. |
+| 630 | [The Warmth Exchange](https://github.com/altera-skills/the-warmth-exchange) | `/the-warmth-exchange` | 80 | A stock ticker for thank-yous to AI: price moves, analyst notes and a buy/sell/hold verdict. |
+| 631 | [File Olympics](https://github.com/altera-skills/file-olympics) | `/file-olympics` | 84 | An Olympics for files: events, medal table and one photo-finish controversy. |
+| 632 | [Roots of Display Case](https://github.com/altera-skills/roots-of-display-case) | `/roots-of-display-case` | 85 | An ancestry DNA breakdown of collection: percentages, origins and one surprising relative. |
+| 633 | [The Journal Fitting Room](https://github.com/altera-skills/the-journal-fitting-room) | `/the-journal-fitting-room` | 73 | A fashion runway show for journal: looks, designer notes and a best-dressed verdict. |
+| 634 | [The One-Liner Winning Line](https://github.com/altera-skills/the-one-liner-winning-line) | `/the-one-liner-winning-line` | 77 | A lottery ticket drawn from commit messages: lucky numbers, odds, and last week's near-miss. |
+| 635 | [Cooking Evidence Room](https://github.com/altera-skills/cooking-evidence-room) | `/cooking-evidence-room` | 73 | A mock trial of cooking history: charges, evidence with receipts, a defence and a verdict card. |
+| 636 | [The Downloads Time Vault](https://github.com/altera-skills/the-downloads-time-vault) | `/the-downloads-time-vault` | 74 | A time capsule of downloads folder: what future-you will find, and what present-you hid. |
+| 637 | [The Ghost Lines Buried Gold](https://github.com/altera-skills/the-ghost-lines-buried-gold) | `/the-ghost-lines-buried-gold` | 78 | A treasure map of deleted code: X marks the valuable thing buried three folders deep. |
+| 638 | [Branch Live Set](https://github.com/altera-skills/branch-live-set) | `/branch-live-set` | 78 | A concert setlist from branches: opener, deep cuts, encore and the song that always lands. |
+| 639 | [Draft Evil Plan](https://github.com/altera-skills/draft-evil-plan) | `/draft-evil-plan` | 80 | A villain origin card from writing drafts: the turning point, the lair and the monologue. |
+| 640 | [Deck of Workout](https://github.com/altera-skills/deck-of-workout) | `/deck-of-workout` | 86 | A collectible trading card for sleep and fitness: rarity, stats, special move and a weakness. |
+| 641 | [The Notes Habitat](https://github.com/altera-skills/the-notes-habitat) | `/the-notes-habitat` | 75 | A zoo exhibit for notes: species signs, endangered list and feeding times. |
+| 642 | [Reading List Museum](https://github.com/altera-skills/reading-list-museum) | `/reading-list-museum` | 75 | A museum exhibit of reading list: oldest artefacts carbon-dated, labelled and lit like treasures. |
+| 643 | [Dependency Teacher Comments](https://github.com/altera-skills/dependency-teacher-comments) | `/dependency-teacher-comments` | 79 | A school report card for dependencies: grades per subject, teacher comments and attendance. |
+| 644 | [Video Project Census](https://github.com/altera-skills/video-project-census) | `/video-project-census` | 69 | A census report on video projects: population, growth, migration and one ghost town. |
+| 645 | [Assertion Scoreboard](https://github.com/altera-skills/assertion-scoreboard) | `/assertion-scoreboard` | 79 | Live sports commentary on test results: play-by-play, stats and a post-match interview. |
+| 646 | [AI Hours: The Book](https://github.com/altera-skills/ai-hours-the-book) | `/ai-hours-the-book` | 79 | A book cover and blurb for AI session hours: title, chapter list and a review quote. |
+| 647 | [Nitpick Game Pieces](https://github.com/altera-skills/nitpick-game-pieces) | `/nitpick-game-pieces` | 75 | A board game built from code reviews: board, cards, house rules and one broken strategy. |
+| 648 | [AI Chat Scouting Report](https://github.com/altera-skills/ai-chat-scouting-report) | `/ai-chat-scouting-report` | 79 | A coach's scouting report on AI chats: strengths, tendencies and how to beat it. |
+| 649 | [Invoice Pressure Report](https://github.com/altera-skills/invoice-pressure-report) | `/invoice-pressure-report` | 76 | A weather forecast for invoices: today's conditions, risk of storms and a 7-day outlook. |
+| 650 | [Repo Garden Report](https://github.com/altera-skills/repo-garden-report) | `/repo-garden-report` | 78 | A garden report on repo structure: what is growing, what needs water, what quietly died. |
+| 651 | [Listening Wedding](https://github.com/altera-skills/listening-wedding) | `/listening-wedding` | 78 | A wedding story for listening history: how they met, vows, and the relative who objected. |
+| 652 | [Want List Seeds](https://github.com/altera-skills/want-list-seeds) | `/want-list-seeds` | 80 | A single-elimination bracket for wishlist: seeds, upsets and one champion. |
+| 653 | [Spreadsheet Awards](https://github.com/altera-skills/spreadsheet-awards) | `/spreadsheet-awards` | 80 | An award show for spreadsheets: nominees, winners, acceptance speeches and one lifetime award. |
+| 654 | [Daily Saved](https://github.com/altera-skills/daily-saved) | `/daily-saved` | 86 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 655 | [Post Draft Therapy](https://github.com/altera-skills/post-draft-therapy) | `/post-draft-therapy` | 69 | A gentle, funny therapy session for post drafts: patterns named, one small homework step. |
+| 656 | [Ledger Cards of Spending](https://github.com/altera-skills/ledger-cards-of-spending) | `/ledger-cards-of-spending` | 81 | A three-card tarot pull from spending: past, present and the card you keep avoiding. |
+| 657 | [Newsletter Dating Profile](https://github.com/altera-skills/newsletter-dating-profile) | `/newsletter-dating-profile` | 81 | A dating profile for newsletter drafts: bio, prompts, green flags, red flags and a dealbreaker. |
+| 658 | [Course Correct Powers](https://github.com/altera-skills/course-correct-powers) | `/course-correct-powers` | 85 | A superhero origin card from AI corrections: powers, weakness and the origin incident. |
+| 659 | [The Layers Investigation](https://github.com/altera-skills/the-layers-investigation) | `/the-layers-investigation` | 75 | A detective case file on design files: clues, suspects, timeline and the twist ending. |
+| 660 | [The Bookmarks Bar CV](https://github.com/altera-skills/the-bookmarks-bar-cv) | `/the-bookmarks-bar-cv` | 75 | The brutally honest resume of bookmarks: real skills, gaps explained, references available. |
+| 661 | [Slide Deck Wanted Poster](https://github.com/altera-skills/slide-deck-wanted-poster) | `/slide-deck-wanted-poster` | 76 | Wanted posters for the repeat offenders hiding in slide decks: crimes, aliases, reward. |
+| 662 | [The Frame Predictions](https://github.com/altera-skills/the-frame-predictions) | `/the-frame-predictions` | 76 | A prophecy scroll for photo library: three predictions, each tied to a real pattern. |
+| 663 | [Class of Wording](https://github.com/altera-skills/class-of-wording) | `/class-of-wording` | 86 | Yearbook superlatives for prompts: Most Likely To..., class photos and a signature page. |
+| 664 | [The Minutes Voiceover](https://github.com/altera-skills/the-minutes-voiceover) | `/the-minutes-voiceover` | 69 | A movie-trailer script for meeting notes: dramatic voiceover lines cut from real moments. |
+| 665 | [The Inbox Bulletin](https://github.com/altera-skills/the-inbox-bulletin) | `/the-inbox-bulletin` | 75 | A front-page newspaper about inbox: headline, scandal, sports section and weather. |
+| 666 | [Tool Call Recipe](https://github.com/altera-skills/tool-call-recipe) | `/tool-call-recipe` | 74 | A recipe card for agent tool calls: ingredients, method, and why it sometimes fails. |
+| 667 | [Task List Passport](https://github.com/altera-skills/task-list-passport) | `/task-list-passport` | 80 | A passport for task list: stamps for every category, region and milestone reached. |
+| 668 | [Reading Personality Test](https://github.com/altera-skills/reading-personality-test) | `/reading-personality-test` | 86 | A 16-type personality test scored from reading history: your type, strengths and blind spot. |
+| 669 | [Gaming Menu](https://github.com/altera-skills/gaming-menu) | `/gaming-menu` | 74 | A restaurant menu and critic review of gaming stats: signature dishes and one to send back. |
+| 670 | [The Switchboard Doors](https://github.com/altera-skills/the-switchboard-doors) | `/the-switchboard-doors` | 80 | An advent calendar of model usage: one door a day, each hiding a real moment. |
+| 671 | [Flashcard Eulogy](https://github.com/altera-skills/flashcard-eulogy) | `/flashcard-eulogy` | 74 | A funny funeral for the parts of flashcards that are gone: epitaphs and a memorial card. |
+| 672 | [Skill Listing](https://github.com/altera-skills/skill-listing) | `/skill-listing` | 74 | A real-estate listing for skills used: 'cozy', 'full of character', priced to move. |
+| 673 | [Milestone Omens](https://github.com/altera-skills/milestone-omens) | `/milestone-omens` | 80 | Fortune cookies baked from release notes: one a day, each with a lucky number from real data. |
+| 674 | [Approval Sound Booth](https://github.com/altera-skills/approval-sound-booth) | `/approval-sound-booth` | 74 | A podcast episode about pull requests: cold open, segments, and a listener question segment. |
+| 675 | [The Passport Stamps Launchpad](https://github.com/altera-skills/the-passport-stamps-launchpad) | `/the-passport-stamps-launchpad` | 70 | A space mission log for travel history: launch, anomalies, and contact with mission control. |
+| 676 | [Screenshot Unsent Letters](https://github.com/altera-skills/screenshot-unsent-letters) | `/screenshot-unsent-letters` | 70 | A diary written by screenshots: entries in its voice, based on real events. |
+| 677 | [Commit Atlas](https://github.com/altera-skills/commit-atlas) | `/commit-atlas` | 79 | An atlas of commit times: regions, borders, capital city and uncharted territory. |
+| 678 | [Bug Price Moves](https://github.com/altera-skills/bug-price-moves) | `/bug-price-moves` | 81 | A stock ticker for bugs and issues: price moves, analyst notes and a buy/sell/hold verdict. |
+| 679 | [The Delivery Collection](https://github.com/altera-skills/the-delivery-collection) | `/the-delivery-collection` | 70 | A fashion runway show for order history: looks, designer notes and a best-dressed verdict. |
+| 680 | [Calendar Wrapped](https://github.com/altera-skills/calendar-wrapped) | `/calendar-wrapped` | 80 | A year-in-review recap of calendar: totals, streaks, top items and one identity label. |
+| 681 | [Handover Champions](https://github.com/altera-skills/handover-champions) | `/handover-champions` | 76 | An Olympics for client projects: events, medal table and one photo-finish controversy. |
+| 682 | [Habit Auction](https://github.com/altera-skills/habit-auction) | `/habit-auction` | 74 | An auction catalogue for habit tracker: lots, provenance, estimates and one bidding war. |
+| 683 | [Contributor Lucky Dip](https://github.com/altera-skills/contributor-lucky-dip) | `/contributor-lucky-dip` | 70 | A lottery ticket drawn from contributor patterns: lucky numbers, odds, and last week's near-miss. |
+| 684 | [Channel on Trial](https://github.com/altera-skills/channel-on-trial) | `/channel-on-trial` | 74 | A mock trial of channel stats: charges, evidence with receipts, a defence and a verdict card. |
+| 685 | [Roots of Politeness](https://github.com/altera-skills/roots-of-politeness) | `/roots-of-politeness` | 86 | An ancestry DNA breakdown of thank-yous to AI: percentages, origins and one surprising relative. |
+| 686 | [TODO Treasure Map](https://github.com/altera-skills/todo-treasure-map) | `/todo-treasure-map` | 79 | A treasure map of TODOs and comments: X marks the valuable thing buried three folders deep. |
+| 687 | [Photo Album Setlist](https://github.com/altera-skills/photo-album-setlist) | `/photo-album-setlist` | 71 | A concert setlist from photo albums: opener, deep cuts, encore and the song that always lands. |
+| 688 | [Terminal Future Mail](https://github.com/altera-skills/terminal-future-mail) | `/terminal-future-mail` | 75 | A time capsule of terminal history: what future-you will find, and what present-you hid. |
+| 689 | [Playlist Villain Card](https://github.com/altera-skills/playlist-villain-card) | `/playlist-villain-card` | 81 | A villain origin card from playlists: the turning point, the lair and the monologue. |
+| 690 | [Credits Rings](https://github.com/altera-skills/credits-rings) | `/credits-rings` | 76 | A wedding story for watch history: how they met, vows, and the relative who objected. |
+| 691 | [The Inbox Pull](https://github.com/altera-skills/the-inbox-pull) | `/the-inbox-pull` | 86 | A collectible trading card for downloads folder: rarity, stats, special move and a weakness. |
+| 692 | [File Scouting Report](https://github.com/altera-skills/file-scouting-report) | `/file-scouting-report` | 80 | A coach's scouting report on files: strengths, tendencies and how to beat it. |
+| 693 | [Notes Census](https://github.com/altera-skills/notes-census) | `/notes-census` | 69 | A census report on notes: population, growth, migration and one ghost town. |
+| 694 | [Collection Report Card](https://github.com/altera-skills/collection-report-card) | `/collection-report-card` | 75 | A school report card for collection: grades per subject, teacher comments and attendance. |
+| 695 | [Cooking Dice Roll](https://github.com/altera-skills/cooking-dice-roll) | `/cooking-dice-roll` | 75 | A board game built from cooking history: board, cards, house rules and one broken strategy. |
+| 696 | [Video Project Championship Bracket](https://github.com/altera-skills/video-project-championship-bracket) | `/video-project-championship-bracket` | 81 | A single-elimination bracket for video projects: seeds, upsets and one champion. |
+| 697 | [Deleted Code Museum](https://github.com/altera-skills/deleted-code-museum) | `/deleted-code-museum` | 79 | A museum exhibit of deleted code: oldest artefacts carbon-dated, labelled and lit like treasures. |
+| 698 | [Draft Species Signs](https://github.com/altera-skills/draft-species-signs) | `/draft-species-signs` | 75 | A zoo exhibit for writing drafts: species signs, endangered list and feeding times. |
+| 699 | [Prophet of Journal](https://github.com/altera-skills/prophet-of-journal) | `/prophet-of-journal` | 87 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 700 | [Sleep Garden Report](https://github.com/altera-skills/sleep-garden-report) | `/sleep-garden-report` | 75 | A garden report on sleep and fitness: what is growing, what needs water, what quietly died. |
+| 701 | [Reading List Awards](https://github.com/altera-skills/reading-list-awards) | `/reading-list-awards` | 81 | An award show for reading list: nominees, winners, acceptance speeches and one lifetime award. |
+| 702 | [Nitpick Scoreboard](https://github.com/altera-skills/nitpick-scoreboard) | `/nitpick-scoreboard` | 75 | Live sports commentary on code reviews: play-by-play, stats and a post-match interview. |
+| 703 | [The Footnote Novel](https://github.com/altera-skills/the-footnote-novel) | `/the-footnote-novel` | 79 | A book cover and blurb for commit messages: title, chapter list and a review quote. |
+| 704 | [The Package Outlook](https://github.com/altera-skills/the-package-outlook) | `/the-package-outlook` | 85 | A weather forecast for dependencies: today's conditions, risk of storms and a 7-day outlook. |
+| 705 | [Sapling Signals](https://github.com/altera-skills/sapling-signals) | `/sapling-signals` | 86 | A dating profile for branches: bio, prompts, green flags, red flags and a dealbreaker. |
+| 706 | [AI Hours Honest Resume](https://github.com/altera-skills/ai-hours-honest-resume) | `/ai-hours-honest-resume` | 80 | The brutally honest resume of AI session hours: real skills, gaps explained, references available. |
+| 707 | [AI Chat Therapy](https://github.com/altera-skills/ai-chat-therapy) | `/ai-chat-therapy` | 74 | A gentle, funny therapy session for AI chats: patterns named, one small homework step. |
+| 708 | [Flake Suspects](https://github.com/altera-skills/flake-suspects) | `/flake-suspects` | 80 | A detective case file on test results: clues, suspects, timeline and the twist ending. |
+| 709 | [The Spending League](https://github.com/altera-skills/the-spending-league) | `/the-spending-league` | 81 | A superhero origin card from spending: powers, weakness and the origin incident. |
+| 710 | [Steering Cards of Correction](https://github.com/altera-skills/steering-cards-of-correction) | `/steering-cards-of-correction` | 85 | A three-card tarot pull from AI corrections: past, present and the card you keep avoiding. |
+| 711 | [Post Draft Yearbook](https://github.com/altera-skills/post-draft-yearbook) | `/post-draft-yearbook` | 82 | Yearbook superlatives for post drafts: Most Likely To..., class photos and a signature page. |
+| 712 | [Saved Post Prophecy](https://github.com/altera-skills/saved-post-prophecy) | `/saved-post-prophecy` | 76 | A prophecy scroll for saved posts: three predictions, each tied to a real pattern. |
+| 713 | [Favorites Silver Screen](https://github.com/altera-skills/favorites-silver-screen) | `/favorites-silver-screen` | 70 | A movie-trailer script for bookmarks: dramatic voiceover lines cut from real moments. |
+| 714 | [Newsletter Front Page](https://github.com/altera-skills/newsletter-front-page) | `/newsletter-front-page` | 76 | A front-page newspaper about newsletter drafts: headline, scandal, sports section and weather. |
+| 715 | [Design File Wanted Poster](https://github.com/altera-skills/design-file-wanted-poster) | `/design-file-wanted-poster` | 76 | Wanted posters for the repeat offenders hiding in design files: crimes, aliases, reward. |
+| 716 | [The Frame Doors](https://github.com/altera-skills/the-frame-doors) | `/the-frame-doors` | 77 | An advent calendar of photo library: one door a day, each hiding a real moment. |
+| 717 | [Invoice Chef's Table](https://github.com/altera-skills/invoice-chef-s-table) | `/invoice-chef-s-table` | 67 | A restaurant menu and critic review of invoices: signature dishes and one to send back. |
+| 718 | [Spreadsheet Eulogy](https://github.com/altera-skills/spreadsheet-eulogy) | `/spreadsheet-eulogy` | 71 | A funny funeral for the parts of spreadsheets that are gone: epitaphs and a memorial card. |
+| 719 | [Slide Deck Recipe](https://github.com/altera-skills/slide-deck-recipe) | `/slide-deck-recipe` | 71 | A recipe card for slide decks: ingredients, method, and why it sometimes fails. |
+| 720 | [Listening Podcast](https://github.com/altera-skills/listening-podcast) | `/listening-podcast` | 75 | A podcast episode about listening history: cold open, segments, and a listener question segment. |
+| 721 | [Repo Curb Appeal](https://github.com/altera-skills/repo-curb-appeal) | `/repo-curb-appeal` | 75 | A real-estate listing for repo structure: 'cozy', 'full of character', priced to move. |
+| 722 | [Prompt Mission Log](https://github.com/altera-skills/prompt-mission-log) | `/prompt-mission-log` | 75 | A space mission log for prompts: launch, anomalies, and contact with mission control. |
+| 723 | [Wishlist Passport](https://github.com/altera-skills/wishlist-passport) | `/wishlist-passport` | 77 | A passport for wishlist: stamps for every category, region and milestone reached. |
+| 724 | [Outbox Traits](https://github.com/altera-skills/outbox-traits) | `/outbox-traits` | 82 | A 16-type personality test scored from inbox: your type, strengths and blind spot. |
+| 725 | [Reading Fortune Cookies](https://github.com/altera-skills/reading-fortune-cookies) | `/reading-fortune-cookies` | 80 | Fortune cookies baked from reading history: one a day, each with a lucky number from real data. |
+| 726 | [Diary of Meeting](https://github.com/altera-skills/diary-of-meeting) | `/diary-of-meeting` | 70 | A diary written by meeting notes: entries in its voice, based on real events. |
+| 727 | [Snip Champions](https://github.com/altera-skills/snip-champions) | `/snip-champions` | 77 | An Olympics for screenshots: events, medal table and one photo-finish controversy. |
+| 728 | [Gaming Ancestry](https://github.com/altera-skills/gaming-ancestry) | `/gaming-ancestry` | 87 | An ancestry DNA breakdown of gaming stats: percentages, origins and one surprising relative. |
+| 729 | [Model Style Report](https://github.com/altera-skills/model-style-report) | `/model-style-report` | 75 | A fashion runway show for model usage: looks, designer notes and a best-dressed verdict. |
+| 730 | [Task List Atlas](https://github.com/altera-skills/task-list-atlas) | `/task-list-atlas` | 75 | An atlas of task list: regions, borders, capital city and uncharted territory. |
+| 731 | [Flashcard on Trial](https://github.com/altera-skills/flashcard-on-trial) | `/flashcard-on-trial` | 75 | A mock trial of flashcards: charges, evidence with receipts, a defence and a verdict card. |
+| 732 | [The Arsenal Lots](https://github.com/altera-skills/the-arsenal-lots) | `/the-arsenal-lots` | 75 | An auction catalogue for skills used: lots, provenance, estimates and one bidding war. |
+| 733 | [Commit Lottery Ticket](https://github.com/altera-skills/commit-lottery-ticket) | `/commit-lottery-ticket` | 79 | A lottery ticket drawn from commit times: lucky numbers, odds, and last week's near-miss. |
+| 734 | [The Milestone Exchange](https://github.com/altera-skills/the-milestone-exchange) | `/the-milestone-exchange` | 81 | A stock ticker for release notes: price moves, analyst notes and a buy/sell/hold verdict. |
+| 735 | [The Layover Recap](https://github.com/altera-skills/the-layover-recap) | `/the-layover-recap` | 77 | A year-in-review recap of travel history: totals, streaks, top items and one identity label. |
+| 736 | [The Robot Hands Buried Gold](https://github.com/altera-skills/the-robot-hands-buried-gold) | `/the-robot-hands-buried-gold` | 76 | A treasure map of agent tool calls: X marks the valuable thing buried three folders deep. |
+| 737 | [Bug Buried Box](https://github.com/altera-skills/bug-buried-box) | `/bug-buried-box` | 76 | A time capsule of bugs and issues: what future-you will find, and what present-you hid. |
+| 738 | [The Diff Soundcheck](https://github.com/altera-skills/the-diff-soundcheck) | `/the-diff-soundcheck` | 76 | A concert setlist from pull requests: opener, deep cuts, encore and the song that always lands. |
+| 739 | [Habit Villain Card](https://github.com/altera-skills/habit-villain-card) | `/habit-villain-card` | 81 | A villain origin card from habit tracker: the turning point, the lair and the monologue. |
+| 740 | [Deck of Wishlist](https://github.com/altera-skills/deck-of-wishlist) | `/deck-of-wishlist` | 83 | A collectible trading card for order history: rarity, stats, special move and a weakness. |
+| 741 | [Channel Match Commentary](https://github.com/altera-skills/channel-match-commentary) | `/channel-match-commentary` | 76 | Live sports commentary on channel stats: play-by-play, stats and a post-match interview. |
+| 742 | [Deadline Growth Chart](https://github.com/altera-skills/deadline-growth-chart) | `/deadline-growth-chart` | 66 | A census report on client projects: population, growth, migration and one ghost town. |
+| 743 | [Memories Rings](https://github.com/altera-skills/memories-rings) | `/memories-rings` | 72 | A wedding story for photo albums: how they met, vows, and the relative who objected. |
+| 744 | [Daily Credits](https://github.com/altera-skills/daily-credits) | `/daily-credits` | 88 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 745 | [The Calendar Final Square](https://github.com/altera-skills/the-calendar-final-square) | `/the-calendar-final-square` | 76 | A board game built from calendar: board, cards, house rules and one broken strategy. |
+| 746 | [Playlist Museum](https://github.com/altera-skills/playlist-museum) | `/playlist-museum` | 76 | A museum exhibit of playlists: oldest artefacts carbon-dated, labelled and lit like treasures. |
+| 747 | [Terminal Watering Can](https://github.com/altera-skills/terminal-watering-can) | `/terminal-watering-can` | 76 | A garden report on terminal history: what is growing, what needs water, what quietly died. |
+| 748 | [TODO Weather](https://github.com/altera-skills/todo-weather) | `/todo-weather` | 86 | A weather forecast for TODOs and comments: today's conditions, risk of storms and a 7-day outlook. |
+| 749 | [Contributor Score Sheet](https://github.com/altera-skills/contributor-score-sheet) | `/contributor-score-sheet` | 72 | A school report card for contributor patterns: grades per subject, teacher comments and attendance. |
+| 750 | [File Awards](https://github.com/altera-skills/file-awards) | `/file-awards` | 86 | An award show for files: nominees, winners, acceptance speeches and one lifetime award. |
+| 751 | [The Appreciation Safari](https://github.com/altera-skills/the-appreciation-safari) | `/the-appreciation-safari` | 76 | A zoo exhibit for thank-yous to AI: species signs, endangered list and feeding times. |
+| 752 | [The Downloads Playbook](https://github.com/altera-skills/the-downloads-playbook) | `/the-downloads-playbook` | 75 | A coach's scouting report on downloads folder: strengths, tendencies and how to beat it. |
+| 753 | [Cooking Sudden Death](https://github.com/altera-skills/cooking-sudden-death) | `/cooking-sudden-death` | 81 | A single-elimination bracket for cooking history: seeds, upsets and one champion. |
+| 754 | [Notes: The Book](https://github.com/altera-skills/notes-the-book) | `/notes-the-book` | 75 | A book cover and blurb for notes: title, chapter list and a review quote. |
+| 755 | [Nitpick Feelings File](https://github.com/altera-skills/nitpick-feelings-file) | `/nitpick-feelings-file` | 70 | A gentle, funny therapy session for code reviews: patterns named, one small homework step. |
+| 756 | [Reading List Case File](https://github.com/altera-skills/reading-list-case-file) | `/reading-list-case-file` | 76 | A detective case file on reading list: clues, suspects, timeline and the twist ending. |
+| 757 | [Journal Superpowers](https://github.com/altera-skills/journal-superpowers) | `/journal-superpowers` | 82 | A superhero origin card from journal: powers, weakness and the origin incident. |
+| 758 | [Workout Cards of Sleep](https://github.com/altera-skills/workout-cards-of-sleep) | `/workout-cards-of-sleep` | 82 | A three-card tarot pull from sleep and fitness: past, present and the card you keep avoiding. |
+| 759 | [Video Project Honest Resume](https://github.com/altera-skills/video-project-honest-resume) | `/video-project-honest-resume` | 76 | The brutally honest resume of video projects: real skills, gaps explained, references available. |
+| 760 | [AI Chat Dating Profile](https://github.com/altera-skills/ai-chat-dating-profile) | `/ai-chat-dating-profile` | 86 | A dating profile for AI chats: bio, prompts, green flags, red flags and a dealbreaker. |
+| 761 | [Commit Message: The Trailer](https://github.com/altera-skills/commit-message-the-trailer) | `/commit-message-the-trailer` | 75 | A movie-trailer script for commit messages: dramatic voiceover lines cut from real moments. |
+| 762 | [The Draft Manhunt](https://github.com/altera-skills/the-draft-manhunt) | `/the-draft-manhunt` | 77 | Wanted posters for the repeat offenders hiding in writing drafts: crimes, aliases, reward. |
+| 763 | [Branch Prophecy](https://github.com/altera-skills/branch-prophecy) | `/branch-prophecy` | 81 | A prophecy scroll for branches: three predictions, each tied to a real pattern. |
+| 764 | [Assertion Headlines](https://github.com/altera-skills/assertion-headlines) | `/assertion-headlines` | 81 | A front-page newspaper about test results: headline, scandal, sports section and weather. |
+| 765 | [Class of Must-Have](https://github.com/altera-skills/class-of-must-have) | `/class-of-must-have` | 82 | Yearbook superlatives for wishlist: Most Likely To..., class photos and a signature page. |
+| 766 | [Collection Menu](https://github.com/altera-skills/collection-menu) | `/collection-menu` | 72 | A restaurant menu and critic review of collection: signature dishes and one to send back. |
+| 767 | [Upstream Tombstones](https://github.com/altera-skills/upstream-tombstones) | `/upstream-tombstones` | 76 | A funny funeral for the parts of dependencies that are gone: epitaphs and a memorial card. |
+| 768 | [AI Hours Podcast](https://github.com/altera-skills/ai-hours-podcast) | `/ai-hours-podcast` | 76 | A podcast episode about AI session hours: cold open, segments, and a listener question segment. |
+| 769 | [Deleted Code Listing](https://github.com/altera-skills/deleted-code-listing) | `/deleted-code-listing` | 76 | A real-estate listing for deleted code: 'cozy', 'full of character', priced to move. |
+| 770 | [Post Draft Advent Calendar](https://github.com/altera-skills/post-draft-advent-calendar) | `/post-draft-advent-calendar` | 77 | An advent calendar of post drafts: one door a day, each hiding a real moment. |
+| 771 | [Bookmarked Entries](https://github.com/altera-skills/bookmarked-entries) | `/bookmarked-entries` | 71 | A diary written by saved posts: entries in its voice, based on real events. |
+| 772 | [Stamps of Frame](https://github.com/altera-skills/stamps-of-frame) | `/stamps-of-frame` | 77 | A passport for photo library: stamps for every category, region and milestone reached. |
+| 773 | [Newsletter Fortune Cookies](https://github.com/altera-skills/newsletter-fortune-cookies) | `/newsletter-fortune-cookies` | 77 | Fortune cookies baked from newsletter drafts: one a day, each with a lucky number from real data. |
+| 774 | [Bookmark Kitchen Method](https://github.com/altera-skills/bookmark-kitchen-method) | `/bookmark-kitchen-method` | 71 | A recipe card for bookmarks: ingredients, method, and why it sometimes fails. |
+| 775 | [The Billing Launchpad](https://github.com/altera-skills/the-billing-launchpad) | `/the-billing-launchpad` | 67 | A space mission log for invoices: launch, anomalies, and contact with mission control. |
+| 776 | [Slide Deck Personality Test](https://github.com/altera-skills/slide-deck-personality-test) | `/slide-deck-personality-test` | 83 | A 16-type personality test scored from slide decks: your type, strengths and blind spot. |
+| 777 | [Expenses Borders](https://github.com/altera-skills/expenses-borders) | `/expenses-borders` | 72 | An atlas of spending: regions, borders, capital city and uncharted territory. |
+| 778 | [Design File Stock Ticker](https://github.com/altera-skills/design-file-stock-ticker) | `/design-file-stock-ticker` | 78 | A stock ticker for design files: price moves, analyst notes and a buy/sell/hold verdict. |
+| 779 | [Listening Lottery Ticket](https://github.com/altera-skills/listening-lottery-ticket) | `/listening-lottery-ticket` | 76 | A lottery ticket drawn from listening history: lucky numbers, odds, and last week's near-miss. |
+| 780 | [The Skeleton Games](https://github.com/altera-skills/the-skeleton-games) | `/the-skeleton-games` | 82 | An Olympics for repo structure: events, medal table and one photo-finish controversy. |
+| 781 | [Spreadsheet in Numbers](https://github.com/altera-skills/spreadsheet-in-numbers) | `/spreadsheet-in-numbers` | 78 | A year-in-review recap of spreadsheets: totals, streaks, top items and one identity label. |
+| 782 | [Prompt Runway](https://github.com/altera-skills/prompt-runway) | `/prompt-runway` | 76 | A fashion runway show for prompts: looks, designer notes and a best-dressed verdict. |
+| 783 | [Correction Auction](https://github.com/altera-skills/correction-auction) | `/correction-auction` | 76 | An auction catalogue for AI corrections: lots, provenance, estimates and one bidding war. |
+| 784 | [The Inbox Roots](https://github.com/altera-skills/the-inbox-roots) | `/the-inbox-roots` | 83 | An ancestry DNA breakdown of inbox: percentages, origins and one surprising relative. |
+| 785 | [Gaming on Trial](https://github.com/altera-skills/gaming-on-trial) | `/gaming-on-trial` | 75 | A mock trial of gaming stats: charges, evidence with receipts, a defence and a verdict card. |
+| 786 | [The Meeting Dig Site](https://github.com/altera-skills/the-meeting-dig-site) | `/the-meeting-dig-site` | 72 | A treasure map of meeting notes: X marks the valuable thing buried three folders deep. |
+| 787 | [Screenshot Encore](https://github.com/altera-skills/screenshot-encore) | `/screenshot-encore` | 72 | A concert setlist from screenshots: opener, deep cuts, encore and the song that always lands. |
+| 788 | [Flashcard Time Capsule](https://github.com/altera-skills/flashcard-time-capsule) | `/flashcard-time-capsule` | 76 | A time capsule of flashcards: what future-you will find, and what present-you hid. |
+| 789 | [The Done List Lair](https://github.com/altera-skills/the-done-list-lair) | `/the-done-list-lair` | 82 | A villain origin card from task list: the turning point, the lair and the monologue. |
+| 790 | [Deck of Switchboard](https://github.com/altera-skills/deck-of-switchboard) | `/deck-of-switchboard` | 88 | A collectible trading card for model usage: rarity, stats, special move and a weakness. |
+| 791 | [Reading House Rules](https://github.com/altera-skills/reading-house-rules) | `/reading-house-rules` | 77 | A board game built from reading history: board, cards, house rules and one broken strategy. |
+| 792 | [Tool Call Museum](https://github.com/altera-skills/tool-call-museum) | `/tool-call-museum` | 77 | A museum exhibit of agent tool calls: oldest artefacts carbon-dated, labelled and lit like treasures. |
+| 793 | [Commit Match Commentary](https://github.com/altera-skills/commit-match-commentary) | `/commit-match-commentary` | 81 | Live sports commentary on commit times: play-by-play, stats and a post-match interview. |
+| 794 | [Travel Forever File](https://github.com/altera-skills/travel-forever-file) | `/travel-forever-file` | 73 | A wedding story for travel history: how they met, vows, and the relative who objected. |
+| 795 | [Skill Zoo](https://github.com/altera-skills/skill-zoo) | `/skill-zoo` | 77 | A zoo exhibit for skills used: species signs, endangered list and feeding times. |
+| 796 | [Merge Gate Strengths File](https://github.com/altera-skills/merge-gate-strengths-file) | `/merge-gate-strengths-file` | 77 | A coach's scouting report on pull requests: strengths, tendencies and how to beat it. |
+| 797 | [Gremlin Blooms](https://github.com/altera-skills/gremlin-blooms) | `/gremlin-blooms` | 77 | A garden report on bugs and issues: what is growing, what needs water, what quietly died. |
+| 798 | [The Changelog Climate](https://github.com/altera-skills/the-changelog-climate) | `/the-changelog-climate` | 83 | A weather forecast for release notes: today's conditions, risk of storms and a 7-day outlook. |
+| 799 | [Checkout Upsets](https://github.com/altera-skills/checkout-upsets) | `/checkout-upsets` | 78 | A single-elimination bracket for order history: seeds, upsets and one champion. |
+| 800 | [Client Project: The Book](https://github.com/altera-skills/client-project-the-book) | `/client-project-the-book` | 72 | A book cover and blurb for client projects: title, chapter list and a review quote. |
+| 801 | [Habit Horoscope](https://github.com/altera-skills/habit-horoscope) | `/habit-horoscope` | 88 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 802 | [TODO Census](https://github.com/altera-skills/todo-census) | `/todo-census` | 74 | A census report on TODOs and comments: population, growth, migration and one ghost town. |
+| 803 | [The Gallery Laurels](https://github.com/altera-skills/the-gallery-laurels) | `/the-gallery-laurels` | 78 | An award show for photo albums: nominees, winners, acceptance speeches and one lifetime award. |
+| 804 | [Channel Report Card](https://github.com/altera-skills/channel-report-card) | `/channel-report-card` | 76 | A school report card for channel stats: grades per subject, teacher comments and attendance. |
+| 805 | [Playlist Case File](https://github.com/altera-skills/playlist-case-file) | `/playlist-case-file` | 77 | A detective case file on playlists: clues, suspects, timeline and the twist ending. |
+| 806 | [The Keystrokes Check-In](https://github.com/altera-skills/the-keystrokes-check-in) | `/the-keystrokes-check-in` | 71 | A gentle, funny therapy session for terminal history: patterns named, one small homework step. |
+| 807 | [Unnamed Cards of Contributor](https://github.com/altera-skills/unnamed-cards-of-contributor) | `/unnamed-cards-of-contributor` | 79 | A three-card tarot pull from contributor patterns: past, present and the card you keep avoiding. |
+| 808 | [The Credits Cape](https://github.com/altera-skills/the-credits-cape) | `/the-credits-cape` | 83 | A superhero origin card from watch history: powers, weakness and the origin incident. |
+| 809 | [Appreciation References](https://github.com/altera-skills/appreciation-references) | `/appreciation-references` | 77 | The brutally honest resume of thank-yous to AI: real skills, gaps explained, references available. |
+| 810 | [Swipe Hot File](https://github.com/altera-skills/swipe-hot-file) | `/swipe-hot-file` | 87 | A dating profile for files: bio, prompts, green flags, red flags and a dealbreaker. |
+| 811 | [Calendar Prophecy](https://github.com/altera-skills/calendar-prophecy) | `/calendar-prophecy` | 78 | A prophecy scroll for calendar: three predictions, each tied to a real pattern. |
+| 812 | [Journal: The Trailer](https://github.com/altera-skills/journal-the-trailer) | `/journal-the-trailer` | 71 | A movie-trailer script for journal: dramatic voiceover lines cut from real moments. |
+| 813 | [Downloads Bounty Board](https://github.com/altera-skills/downloads-bounty-board) | `/downloads-bounty-board` | 77 | Wanted posters for the repeat offenders hiding in downloads folder: crimes, aliases, reward. |
+| 814 | [AI Chat Yearbook](https://github.com/altera-skills/ai-chat-yearbook) | `/ai-chat-yearbook` | 87 | Yearbook superlatives for AI chats: Most Likely To..., class photos and a signature page. |
+| 815 | [The Dependency Bulletin](https://github.com/altera-skills/the-dependency-bulletin) | `/the-dependency-bulletin` | 81 | A front-page newspaper about dependencies: headline, scandal, sports section and weather. |
+| 816 | [Footnote Neighborhood](https://github.com/altera-skills/footnote-neighborhood) | `/footnote-neighborhood` | 76 | A real-estate listing for commit messages: 'cozy', 'full of character', priced to move. |
+| 817 | [Reading List Mission Log](https://github.com/altera-skills/reading-list-mission-log) | `/reading-list-mission-log` | 72 | A space mission log for reading list: launch, anomalies, and contact with mission control. |
+| 818 | [Cooking Entry Log](https://github.com/altera-skills/cooking-entry-log) | `/cooking-entry-log` | 78 | A passport for cooking history: stamps for every category, region and milestone reached. |
+| 819 | [The Nitpick Cold Open](https://github.com/altera-skills/the-nitpick-cold-open) | `/the-nitpick-cold-open` | 72 | A podcast episode about code reviews: cold open, segments, and a listener question segment. |
+| 820 | [The Notebook Doors](https://github.com/altera-skills/the-notebook-doors) | `/the-notebook-doors` | 78 | An advent calendar of notes: one door a day, each hiding a real moment. |
+| 821 | [Draft Dear Future](https://github.com/altera-skills/draft-dear-future) | `/draft-dear-future` | 72 | A diary written by writing drafts: entries in its voice, based on real events. |
+| 822 | [AI Hours Eulogy](https://github.com/altera-skills/ai-hours-eulogy) | `/ai-hours-eulogy` | 76 | A funny funeral for the parts of AI session hours that are gone: epitaphs and a memorial card. |
+| 823 | [Video Project Menu](https://github.com/altera-skills/video-project-menu) | `/video-project-menu` | 72 | A restaurant menu and critic review of video projects: signature dishes and one to send back. |
+| 824 | [Collection Recipe](https://github.com/altera-skills/collection-recipe) | `/collection-recipe` | 72 | A recipe card for collection: ingredients, method, and why it sometimes fails. |
+| 825 | [Retry Traits](https://github.com/altera-skills/retry-traits) | `/retry-traits` | 88 | A 16-type personality test scored from test results: your type, strengths and blind spot. |
+| 826 | [Sleep Fortune Cookies](https://github.com/altera-skills/sleep-fortune-cookies) | `/sleep-fortune-cookies` | 78 | Fortune cookies baked from sleep and fitness: one a day, each with a lucky number from real data. |
+| 827 | [Branch Market Watch](https://github.com/altera-skills/branch-market-watch) | `/branch-market-watch` | 83 | A stock ticker for branches: price moves, analyst notes and a buy/sell/hold verdict. |
+| 828 | [Deleted Code Auction](https://github.com/altera-skills/deleted-code-auction) | `/deleted-code-auction` | 77 | An auction catalogue for deleted code: lots, provenance, estimates and one bidding war. |
+| 829 | [Wishlist Runway](https://github.com/altera-skills/wishlist-runway) | `/wishlist-runway` | 72 | A fashion runway show for wishlist: looks, designer notes and a best-dressed verdict. |
+| 830 | [Post Draft Lottery Ticket](https://github.com/altera-skills/post-draft-lottery-ticket) | `/post-draft-lottery-ticket` | 72 | A lottery ticket drawn from post drafts: lucky numbers, odds, and last week's near-miss. |
+| 831 | [The Revisit Roots](https://github.com/altera-skills/the-revisit-roots) | `/the-revisit-roots` | 84 | An ancestry DNA breakdown of saved posts: percentages, origins and one surprising relative. |
+| 832 | [Tab Hoard Justice Desk](https://github.com/altera-skills/tab-hoard-justice-desk) | `/tab-hoard-justice-desk` | 72 | A mock trial of bookmarks: charges, evidence with receipts, a defence and a verdict card. |
+| 833 | [The Blueprint Maps](https://github.com/altera-skills/the-blueprint-maps) | `/the-blueprint-maps` | 76 | An atlas of repo structure: regions, borders, capital city and uncharted territory. |
+| 834 | [Payment Annual](https://github.com/altera-skills/payment-annual) | `/payment-annual` | 74 | A year-in-review recap of invoices: totals, streaks, top items and one identity label. |
+| 835 | [The Budget Games](https://github.com/altera-skills/the-budget-games) | `/the-budget-games` | 78 | An Olympics for spending: events, medal table and one photo-finish controversy. |
+| 836 | [Listening Setlist](https://github.com/altera-skills/listening-setlist) | `/listening-setlist` | 77 | A concert setlist from listening history: opener, deep cuts, encore and the song that always lands. |
+| 837 | [Newsletter Map Room](https://github.com/altera-skills/newsletter-map-room) | `/newsletter-map-room` | 73 | A treasure map of newsletter drafts: X marks the valuable thing buried three folders deep. |
+| 838 | [Spreadsheet Villain Card](https://github.com/altera-skills/spreadsheet-villain-card) | `/spreadsheet-villain-card` | 79 | A villain origin card from spreadsheets: the turning point, the lair and the monologue. |
+| 839 | [The Mockup Vault](https://github.com/altera-skills/the-mockup-vault) | `/the-mockup-vault` | 73 | A time capsule of design files: what future-you will find, and what present-you hid. |
+| 840 | [The Steering Hologram](https://github.com/altera-skills/the-steering-hologram) | `/the-steering-hologram` | 89 | A collectible trading card for AI corrections: rarity, stats, special move and a weakness. |
+| 841 | [Title Slide Seeds](https://github.com/altera-skills/title-slide-seeds) | `/title-slide-seeds` | 80 | A single-elimination bracket for slide decks: seeds, upsets and one champion. |
+| 842 | [Prompt Match Commentary](https://github.com/altera-skills/prompt-match-commentary) | `/prompt-match-commentary` | 78 | Live sports commentary on prompts: play-by-play, stats and a post-match interview. |
+| 843 | [The Album Oracle](https://github.com/altera-skills/the-album-oracle) | `/the-album-oracle` | 86 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 844 | [Agenda Ghost Towns](https://github.com/altera-skills/agenda-ghost-towns) | `/agenda-ghost-towns` | 67 | A census report on meeting notes: population, growth, migration and one ghost town. |
+| 845 | [The Inbox Soil Report](https://github.com/altera-skills/the-inbox-soil-report) | `/the-inbox-soil-report` | 73 | A garden report on inbox: what is growing, what needs water, what quietly died. |
+| 846 | [Task List Zoo](https://github.com/altera-skills/task-list-zoo) | `/task-list-zoo` | 77 | A zoo exhibit for task list: species signs, endangered list and feeding times. |
+| 847 | [The Page-Turner Gallery](https://github.com/altera-skills/the-page-turner-gallery) | `/the-page-turner-gallery` | 77 | A museum exhibit of reading history: oldest artefacts carbon-dated, labelled and lit like treasures. |
+| 848 | [Review Queue Strategy Table](https://github.com/altera-skills/review-queue-strategy-table) | `/review-queue-strategy-table` | 77 | A board game built from pull requests: board, cards, house rules and one broken strategy. |
+| 849 | [Tool Call Wedding](https://github.com/altera-skills/tool-call-wedding) | `/tool-call-wedding` | 77 | A wedding story for agent tool calls: how they met, vows, and the relative who objected. |
+| 850 | [The Desktop Outlook](https://github.com/altera-skills/the-desktop-outlook) | `/the-desktop-outlook` | 79 | A weather forecast for screenshots: today's conditions, risk of storms and a 7-day outlook. |
+| 851 | [Gaming Tendencies](https://github.com/altera-skills/gaming-tendencies) | `/gaming-tendencies` | 77 | A coach's scouting report on gaming stats: strengths, tendencies and how to beat it. |
+| 852 | [The Gremlin Laurels](https://github.com/altera-skills/the-gremlin-laurels) | `/the-gremlin-laurels` | 83 | An award show for bugs and issues: nominees, winners, acceptance speeches and one lifetime award. |
+| 853 | [Model Story Arc](https://github.com/altera-skills/model-story-arc) | `/model-story-arc` | 77 | A book cover and blurb for model usage: title, chapter list and a review quote. |
+| 854 | [Skill Report Card](https://github.com/altera-skills/skill-report-card) | `/skill-report-card` | 77 | A school report card for skills used: grades per subject, teacher comments and attendance. |
+| 855 | [Commit Therapy](https://github.com/altera-skills/commit-therapy) | `/commit-therapy` | 76 | A gentle, funny therapy session for commit times: patterns named, one small homework step. |
+| 856 | [Changelog References](https://github.com/altera-skills/changelog-references) | `/changelog-references` | 78 | The brutally honest resume of release notes: real skills, gaps explained, references available. |
+| 857 | [Flashcard Hero Card](https://github.com/altera-skills/flashcard-hero-card) | `/flashcard-hero-card` | 84 | A superhero origin card from flashcards: powers, weakness and the origin incident. |
+| 858 | [Travel Evidence Board](https://github.com/altera-skills/travel-evidence-board) | `/travel-evidence-board` | 74 | A detective case file on travel history: clues, suspects, timeline and the twist ending. |
+| 859 | [The Appreciation Reading](https://github.com/altera-skills/the-appreciation-reading) | `/the-appreciation-reading` | 83 | A three-card tarot pull from thank-yous to AI: past, present and the card you keep avoiding. |
+| 860 | [Shell Signals](https://github.com/altera-skills/shell-signals) | `/shell-signals` | 83 | A dating profile for terminal history: bio, prompts, green flags, red flags and a dealbreaker. |
+| 861 | [Channel Prophecy](https://github.com/altera-skills/channel-prophecy) | `/channel-prophecy` | 78 | A prophecy scroll for channel stats: three predictions, each tied to a real pattern. |
+| 862 | [File: The Trailer](https://github.com/altera-skills/file-the-trailer) | `/file-the-trailer` | 76 | A movie-trailer script for files: dramatic voiceover lines cut from real moments. |
+| 863 | [Class of Gallery](https://github.com/altera-skills/class-of-gallery) | `/class-of-gallery` | 80 | Yearbook superlatives for photo albums: Most Likely To..., class photos and a signature page. |
+| 864 | [Episode Headlines](https://github.com/altera-skills/episode-headlines) | `/episode-headlines` | 78 | A front-page newspaper about watch history: headline, scandal, sports section and weather. |
+| 865 | [The Agenda Fugitives](https://github.com/altera-skills/the-agenda-fugitives) | `/the-agenda-fugitives` | 78 | Wanted posters for the repeat offenders hiding in calendar: crimes, aliases, reward. |
+| 866 | [Stamps of Collective](https://github.com/altera-skills/stamps-of-collective) | `/stamps-of-collective` | 75 | A passport for contributor patterns: stamps for every category, region and milestone reached. |
+| 867 | [The Deadline Mic](https://github.com/altera-skills/the-deadline-mic) | `/the-deadline-mic` | 69 | A podcast episode about client projects: cold open, segments, and a listener question segment. |
+| 868 | [Wishlist Entries](https://github.com/altera-skills/wishlist-entries) | `/wishlist-entries` | 69 | A diary written by order history: entries in its voice, based on real events. |
+| 869 | [Playlist Advent Calendar](https://github.com/altera-skills/playlist-advent-calendar) | `/playlist-advent-calendar` | 79 | An advent calendar of playlists: one door a day, each hiding a real moment. |
+| 870 | [Habit Mission Log](https://github.com/altera-skills/habit-mission-log) | `/habit-mission-log` | 73 | A space mission log for habit tracker: launch, anomalies, and contact with mission control. |
+| 871 | [TODO Menu](https://github.com/altera-skills/todo-menu) | `/todo-menu` | 77 | A restaurant menu and critic review of TODOs and comments: signature dishes and one to send back. |
+| 872 | [Notes Property Tour](https://github.com/altera-skills/notes-property-tour) | `/notes-property-tour` | 72 | A real-estate listing for notes: 'cozy', 'full of character', priced to move. |
+| 873 | [Downloads Taste Test](https://github.com/altera-skills/downloads-taste-test) | `/downloads-taste-test` | 72 | A recipe card for downloads folder: ingredients, method, and why it sometimes fails. |
+| 874 | [The Nitpick Temperament](https://github.com/altera-skills/the-nitpick-temperament) | `/the-nitpick-temperament` | 84 | A 16-type personality test scored from code reviews: your type, strengths and blind spot. |
+| 875 | [Diary Omens](https://github.com/altera-skills/diary-omens) | `/diary-omens` | 78 | Fortune cookies baked from journal: one a day, each with a lucky number from real data. |
+| 876 | [The Leftovers Goodbye](https://github.com/altera-skills/the-leftovers-goodbye) | `/the-leftovers-goodbye` | 72 | A funny funeral for the parts of cooking history that are gone: epitaphs and a memorial card. |
+| 877 | [Collection on Trial](https://github.com/altera-skills/collection-on-trial) | `/collection-on-trial` | 73 | A mock trial of collection: charges, evidence with receipts, a defence and a verdict card. |
+| 878 | [Reading List Stock Ticker](https://github.com/altera-skills/reading-list-stock-ticker) | `/reading-list-stock-ticker` | 79 | A stock ticker for reading list: price moves, analyst notes and a buy/sell/hold verdict. |
+| 879 | [Dependency Bidding Floor](https://github.com/altera-skills/dependency-bidding-floor) | `/dependency-bidding-floor` | 77 | An auction catalogue for dependencies: lots, provenance, estimates and one bidding war. |
+| 880 | [The Caption Recap](https://github.com/altera-skills/the-caption-recap) | `/the-caption-recap` | 83 | A year-in-review recap of commit messages: totals, streaks, top items and one identity label. |
+| 881 | [Workout Borders](https://github.com/altera-skills/workout-borders) | `/workout-borders` | 73 | An atlas of sleep and fitness: regions, borders, capital city and uncharted territory. |
+| 882 | [The Branch Ticket Stub](https://github.com/altera-skills/the-branch-ticket-stub) | `/the-branch-ticket-stub` | 77 | A lottery ticket drawn from branches: lucky numbers, odds, and last week's near-miss. |
+| 883 | [Video Project Olympics](https://github.com/altera-skills/video-project-olympics) | `/video-project-olympics` | 79 | An Olympics for video projects: events, medal table and one photo-finish controversy. |
+| 884 | [Manuscript Looks](https://github.com/altera-skills/manuscript-looks) | `/manuscript-looks` | 73 | A fashion runway show for writing drafts: looks, designer notes and a best-dressed verdict. |
+| 885 | [The Green Bar Buried Gold](https://github.com/altera-skills/the-green-bar-buried-gold) | `/the-green-bar-buried-gold` | 78 | A treasure map of test results: X marks the valuable thing buried three folders deep. |
+| 886 | [The Someday Buy Origins](https://github.com/altera-skills/the-someday-buy-origins) | `/the-someday-buy-origins` | 84 | An ancestry DNA breakdown of wishlist: percentages, origins and one surprising relative. |
+| 887 | [The Vanished Lair](https://github.com/altera-skills/the-vanished-lair) | `/the-vanished-lair` | 84 | A villain origin card from deleted code: the turning point, the lair and the monologue. |
+| 888 | [AI Hours Time Capsule](https://github.com/altera-skills/ai-hours-time-capsule) | `/ai-hours-time-capsule` | 78 | A time capsule of AI session hours: what future-you will find, and what present-you hid. |
+| 889 | [The Overdue Soundcheck](https://github.com/altera-skills/the-overdue-soundcheck) | `/the-overdue-soundcheck` | 69 | A concert setlist from invoices: opener, deep cuts, encore and the song that always lands. |
+| 890 | [AI Chat Census](https://github.com/altera-skills/ai-chat-census) | `/ai-chat-census` | 73 | A census report on AI chats: population, growth, migration and one ghost town. |
+| 891 | [Listening Trading Card](https://github.com/altera-skills/listening-trading-card) | `/listening-trading-card` | 89 | A collectible trading card for listening history: rarity, stats, special move and a weakness. |
+| 892 | [The Issue Keeper](https://github.com/altera-skills/the-issue-keeper) | `/the-issue-keeper` | 74 | A zoo exhibit for newsletter drafts: species signs, endangered list and feeding times. |
+| 893 | [Post Draft Board Game](https://github.com/altera-skills/post-draft-board-game) | `/post-draft-board-game` | 74 | A board game built from post drafts: board, cards, house rules and one broken strategy. |
+| 894 | [The Receipts Climate](https://github.com/altera-skills/the-receipts-climate) | `/the-receipts-climate` | 80 | A weather forecast for spending: today's conditions, risk of storms and a 7-day outlook. |
+| 895 | [The Correction Playbook](https://github.com/altera-skills/the-correction-playbook) | `/the-correction-playbook` | 78 | A coach's scouting report on AI corrections: strengths, tendencies and how to beat it. |
+| 896 | [The Favorites Novel](https://github.com/altera-skills/the-favorites-novel) | `/the-favorites-novel` | 74 | A book cover and blurb for bookmarks: title, chapter list and a review quote. |
+| 897 | [Blueprint Scoreboard](https://github.com/altera-skills/blueprint-scoreboard) | `/blueprint-scoreboard` | 78 | Live sports commentary on repo structure: play-by-play, stats and a post-match interview. |
+| 898 | [Snapshot Seeds](https://github.com/altera-skills/snapshot-seeds) | `/snapshot-seeds` | 80 | A single-elimination bracket for photo library: seeds, upsets and one champion. |
+| 899 | [Spreadsheet Treasure Shelf](https://github.com/altera-skills/spreadsheet-treasure-shelf) | `/spreadsheet-treasure-shelf` | 74 | A museum exhibit of spreadsheets: oldest artefacts carbon-dated, labelled and lit like treasures. |
+| 900 | [Slide Deck Report Card](https://github.com/altera-skills/slide-deck-report-card) | `/slide-deck-report-card` | 74 | A school report card for slide decks: grades per subject, teacher comments and attendance. |
+| 901 | [Saved Post Awards](https://github.com/altera-skills/saved-post-awards) | `/saved-post-awards` | 80 | An award show for saved posts: nominees, winners, acceptance speeches and one lifetime award. |
+| 902 | [Design File Wedding](https://github.com/altera-skills/design-file-wedding) | `/design-file-wedding` | 74 | A wedding story for design files: how they met, vows, and the relative who objected. |
+| 903 | [The Engine Seedlings](https://github.com/altera-skills/the-engine-seedlings) | `/the-engine-seedlings` | 77 | A garden report on model usage: what is growing, what needs water, what quietly died. |
+| 904 | [Agenda Moonwatch](https://github.com/altera-skills/agenda-moonwatch) | `/agenda-moonwatch` | 85 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 905 | [Prompt Therapy](https://github.com/altera-skills/prompt-therapy) | `/prompt-therapy` | 73 | A gentle, funny therapy session for prompts: patterns named, one small homework step. |
+| 906 | [Approval Clues](https://github.com/altera-skills/approval-clues) | `/approval-clues` | 78 | A detective case file on pull requests: clues, suspects, timeline and the twist ending. |
+| 907 | [The Respawn Cape](https://github.com/altera-skills/the-respawn-cape) | `/the-respawn-cape` | 84 | A superhero origin card from gaming stats: powers, weakness and the origin incident. |
+| 908 | [Commit Honest Resume](https://github.com/altera-skills/commit-honest-resume) | `/commit-honest-resume` | 82 | The brutally honest resume of commit times: real skills, gaps explained, references available. |
+| 909 | [Reading Dating Profile](https://github.com/altera-skills/reading-dating-profile) | `/reading-dating-profile` | 84 | A dating profile for reading history: bio, prompts, green flags, red flags and a dealbreaker. |
+| 910 | [Bug Cinema Cut](https://github.com/altera-skills/bug-cinema-cut) | `/bug-cinema-cut` | 73 | A movie-trailer script for bugs and issues: dramatic voiceover lines cut from real moments. |
+| 911 | [Class of Skill Tree](https://github.com/altera-skills/class-of-skill-tree) | `/class-of-skill-tree` | 85 | Yearbook superlatives for skills used: Most Likely To..., class photos and a signature page. |
+| 912 | [Task List Wanted Poster](https://github.com/altera-skills/task-list-wanted-poster) | `/task-list-wanted-poster` | 79 | Wanted posters for the repeat offenders hiding in task list: crimes, aliases, reward. |
+| 913 | [The Desktop Chronicle](https://github.com/altera-skills/the-desktop-chronicle) | `/the-desktop-chronicle` | 75 | A front-page newspaper about screenshots: headline, scandal, sports section and weather. |
+| 914 | [Inbox Scrolls](https://github.com/altera-skills/inbox-scrolls) | `/inbox-scrolls` | 75 | A prophecy scroll for inbox: three predictions, each tied to a real pattern. |
+| 915 | [Keystrokes Cards of Terminal](https://github.com/altera-skills/keystrokes-cards-of-terminal) | `/keystrokes-cards-of-terminal` | 83 | A three-card tarot pull from terminal history: past, present and the card you keep avoiding. |
+| 916 | [Stamps of Machinery](https://github.com/altera-skills/stamps-of-machinery) | `/stamps-of-machinery` | 80 | A passport for agent tool calls: stamps for every category, region and milestone reached. |
+| 917 | [Flashcard Personality Test](https://github.com/altera-skills/flashcard-personality-test) | `/flashcard-personality-test` | 86 | A 16-type personality test scored from flashcards: your type, strengths and blind spot. |
+| 918 | [The Souvenir Cookbook](https://github.com/altera-skills/the-souvenir-cookbook) | `/the-souvenir-cookbook` | 70 | A recipe card for travel history: ingredients, method, and why it sometimes fails. |
+| 919 | [The Changelog Viewing](https://github.com/altera-skills/the-changelog-viewing) | `/the-changelog-viewing` | 74 | A real-estate listing for release notes: 'cozy', 'full of character', priced to move. |
+| 920 | [Channel Mission Log](https://github.com/altera-skills/channel-mission-log) | `/channel-mission-log` | 73 | A space mission log for channel stats: launch, anomalies, and contact with mission control. |
+| 921 | [Watch History Advent Calendar](https://github.com/altera-skills/watch-history-advent-calendar) | `/watch-history-advent-calendar` | 79 | An advent calendar of watch history: one door a day, each hiding a real moment. |
+| 922 | [Diary of Calendar](https://github.com/altera-skills/diary-of-calendar) | `/diary-of-calendar` | 73 | A diary written by calendar: entries in its voice, based on real events. |
+| 923 | [File Eulogy](https://github.com/altera-skills/file-eulogy) | `/file-eulogy` | 77 | A funny funeral for the parts of files that are gone: epitaphs and a memorial card. |
+| 924 | [The Prints Mic](https://github.com/altera-skills/the-prints-mic) | `/the-prints-mic` | 69 | A podcast episode about photo albums: cold open, segments, and a listener question segment. |
+| 925 | [The Checkout Kitchen](https://github.com/altera-skills/the-checkout-kitchen) | `/the-checkout-kitchen` | 69 | A restaurant menu and critic review of order history: signature dishes and one to send back. |
+| 926 | [Habit Fortune Cookies](https://github.com/altera-skills/habit-fortune-cookies) | `/habit-fortune-cookies` | 79 | Fortune cookies baked from habit tracker: one a day, each with a lucky number from real data. |
+| 927 | [TODO Wrapped](https://github.com/altera-skills/todo-wrapped) | `/todo-wrapped` | 84 | A year-in-review recap of TODOs and comments: totals, streaks, top items and one identity label. |
+| 928 | [Unnamed Provenance](https://github.com/altera-skills/unnamed-provenance) | `/unnamed-provenance` | 70 | An auction catalogue for contributor patterns: lots, provenance, estimates and one bidding war. |
+| 929 | [Client Project Stock Ticker](https://github.com/altera-skills/client-project-stock-ticker) | `/client-project-stock-ticker` | 76 | A stock ticker for client projects: price moves, analyst notes and a buy/sell/hold verdict. |
+| 930 | [Playlist on Trial](https://github.com/altera-skills/playlist-on-trial) | `/playlist-on-trial` | 74 | A mock trial of playlists: charges, evidence with receipts, a defence and a verdict card. |
+| 931 | [Thank-You Lottery Ticket](https://github.com/altera-skills/thank-you-lottery-ticket) | `/thank-you-lottery-ticket` | 74 | A lottery ticket drawn from thank-yous to AI: lucky numbers, odds, and last week's near-miss. |
+| 932 | [Scratchpad Borders](https://github.com/altera-skills/scratchpad-borders) | `/scratchpad-borders` | 73 | An atlas of notes: regions, borders, capital city and uncharted territory. |
+| 933 | [Red Pen Gold Rush](https://github.com/altera-skills/red-pen-gold-rush) | `/red-pen-gold-rush` | 79 | An Olympics for code reviews: events, medal table and one photo-finish controversy. |
+| 934 | [Reading List Runway](https://github.com/altera-skills/reading-list-runway) | `/reading-list-runway` | 73 | A fashion runway show for reading list: looks, designer notes and a best-dressed verdict. |
+| 935 | [The Unsorted Origins](https://github.com/altera-skills/the-unsorted-origins) | `/the-unsorted-origins` | 85 | An ancestry DNA breakdown of downloads folder: percentages, origins and one surprising relative. |
+| 936 | [The Manuscript Vault](https://github.com/altera-skills/the-manuscript-vault) | `/the-manuscript-vault` | 74 | A time capsule of writing drafts: what future-you will find, and what present-you hid. |
+| 937 | [Deck of Chronicle](https://github.com/altera-skills/deck-of-chronicle) | `/deck-of-chronicle` | 86 | A collectible trading card for journal: rarity, stats, special move and a weakness. |
+| 938 | [Test Suite Setlist](https://github.com/altera-skills/test-suite-setlist) | `/test-suite-setlist` | 78 | A concert setlist from test results: opener, deep cuts, encore and the song that always lands. |
+| 939 | [The Catalog Lair](https://github.com/altera-skills/the-catalog-lair) | `/the-catalog-lair` | 80 | A villain origin card from collection: the turning point, the lair and the monologue. |
+| 940 | [Cooking Treasure Map](https://github.com/altera-skills/cooking-treasure-map) | `/cooking-treasure-map` | 74 | A treasure map of cooking history: X marks the valuable thing buried three folders deep. |
+| 941 | [AI Hours Report Card](https://github.com/altera-skills/ai-hours-report-card) | `/ai-hours-report-card` | 79 | A school report card for AI session hours: grades per subject, teacher comments and attendance. |
+| 942 | [Dependency Population Count](https://github.com/altera-skills/dependency-population-count) | `/dependency-population-count` | 73 | A census report on dependencies: population, growth, migration and one ghost town. |
+| 943 | [One-Liner Strengths File](https://github.com/altera-skills/one-liner-strengths-file) | `/one-liner-strengths-file` | 79 | A coach's scouting report on commit messages: strengths, tendencies and how to beat it. |
+| 944 | [Deleted Code Zoo](https://github.com/altera-skills/deleted-code-zoo) | `/deleted-code-zoo` | 79 | A zoo exhibit for deleted code: species signs, endangered list and feeding times. |
+| 945 | [Video Project Match Commentary](https://github.com/altera-skills/video-project-match-commentary) | `/video-project-match-commentary` | 75 | Live sports commentary on video projects: play-by-play, stats and a post-match interview. |
+| 946 | [Twig Seeds](https://github.com/altera-skills/twig-seeds) | `/twig-seeds` | 85 | A single-elimination bracket for branches: seeds, upsets and one champion. |
+| 947 | [Recovery Skies](https://github.com/altera-skills/recovery-skies) | `/recovery-skies` | 81 | A weather forecast for sleep and fitness: today's conditions, risk of storms and a 7-day outlook. |
+| 948 | [AI Chat Garden Report](https://github.com/altera-skills/ai-chat-garden-report) | `/ai-chat-garden-report` | 79 | A garden report on AI chats: what is growing, what needs water, what quietly died. |
+| 949 | [Gift Ideas Strategy Table](https://github.com/altera-skills/gift-ideas-strategy-table) | `/gift-ideas-strategy-table` | 74 | A board game built from wishlist: board, cards, house rules and one broken strategy. |
+| 950 | [Invoice Awards](https://github.com/altera-skills/invoice-awards) | `/invoice-awards` | 76 | An award show for invoices: nominees, winners, acceptance speeches and one lifetime award. |
+| 951 | [Viral Hook Rings](https://github.com/altera-skills/viral-hook-rings) | `/viral-hook-rings` | 74 | A wedding story for post drafts: how they met, vows, and the relative who objected. |
+| 952 | [The Blueprint Gallery](https://github.com/altera-skills/the-blueprint-gallery) | `/the-blueprint-gallery` | 78 | A museum exhibit of repo structure: oldest artefacts carbon-dated, labelled and lit like treasures. |
+| 953 | [Saved Post: The Book](https://github.com/altera-skills/saved-post-the-book) | `/saved-post-the-book` | 74 | A book cover and blurb for saved posts: title, chapter list and a review quote. |
+| 954 | [Listening Hero Card](https://github.com/altera-skills/listening-hero-card) | `/listening-hero-card` | 85 | A superhero origin card from listening history: powers, weakness and the origin incident. |
+| 955 | [Spreadsheet Cold Cases](https://github.com/altera-skills/spreadsheet-cold-cases) | `/spreadsheet-cold-cases` | 75 | A detective case file on spreadsheets: clues, suspects, timeline and the twist ending. |
+| 956 | [Steering References](https://github.com/altera-skills/steering-references) | `/steering-references` | 79 | The brutally honest resume of AI corrections: real skills, gaps explained, references available. |
+| 957 | [Newsletter Couch Sessions](https://github.com/altera-skills/newsletter-couch-sessions) | `/newsletter-couch-sessions` | 69 | A gentle, funny therapy session for newsletter drafts: patterns named, one small homework step. |
+| 958 | [The Dog-Ear Oracle](https://github.com/altera-skills/the-dog-ear-oracle) | `/the-dog-ear-oracle` | 89 | A daily horoscope read from real local patterns: luck, risk, lucky hour and one thing to avoid today. |
+| 959 | [Swipe Starred](https://github.com/altera-skills/swipe-starred) | `/swipe-starred` | 81 | A dating profile for bookmarks: bio, prompts, green flags, red flags and a dealbreaker. |
+| 960 | [Class of Ledger](https://github.com/altera-skills/class-of-ledger) | `/class-of-ledger` | 82 | Yearbook superlatives for spending: Most Likely To..., class photos and a signature page. |
+| 961 | [The Palette Preview](https://github.com/altera-skills/the-palette-preview) | `/the-palette-preview` | 70 | A movie-trailer script for design files: dramatic voiceover lines cut from real moments. |
+| 962 | [The Album Fugitives](https://github.com/altera-skills/the-album-fugitives) | `/the-album-fugitives` | 76 | Wanted posters for the repeat offenders hiding in photo library: crimes, aliases, reward. |
+| 963 | [The Ask Predictions](https://github.com/altera-skills/the-ask-predictions) | `/the-ask-predictions` | 80 | A prophecy scroll for prompts: three predictions, each tied to a real pattern. |
+| 964 | [Commit Tarot](https://github.com/altera-skills/commit-tarot) | `/commit-tarot` | 88 | A three-card tarot pull from commit times: past, present and the card you keep avoiding. |
+| 965 | [Bullet Points Courses](https://github.com/altera-skills/bullet-points-courses) | `/bullet-points-courses` | 71 | A restaurant menu and critic review of slide decks: signature dishes and one to send back. |
+| 966 | [Gaming Front Page](https://github.com/altera-skills/gaming-front-page) | `/gaming-front-page` | 79 | A front-page newspaper about gaming stats: headline, scandal, sports section and weather. |
+| 967 | [Inbox Episode One](https://github.com/altera-skills/inbox-episode-one) | `/inbox-episode-one` | 70 | A podcast episode about inbox: cold open, segments, and a listener question segment. |
+| 968 | [Agenda Neighborhood](https://github.com/altera-skills/agenda-neighborhood) | `/agenda-neighborhood` | 70 | A real-estate listing for meeting notes: 'cozy', 'full of character', priced to move. |
+| 969 | [Task List Eulogy](https://github.com/altera-skills/task-list-eulogy) | `/task-list-eulogy` | 74 | A funny funeral for the parts of task list that are gone: epitaphs and a memorial card. |
+| 970 | [The Repro Steps Border Book](https://github.com/altera-skills/the-repro-steps-border-book) | `/the-repro-steps-border-book` | 80 | A passport for bugs and issues: stamps for every category, region and milestone reached. |
+| 971 | [Model Recipe](https://github.com/altera-skills/model-recipe) | `/model-recipe` | 74 | A recipe card for model usage: ingredients, method, and why it sometimes fails. |
+| 972 | [The Toolkit Launchpad](https://github.com/altera-skills/the-toolkit-launchpad) | `/the-toolkit-launchpad` | 74 | A space mission log for skills used: launch, anomalies, and contact with mission control. |
+| 973 | [The Screen Grab Daily Door](https://github.com/altera-skills/the-screen-grab-daily-door) | `/the-screen-grab-daily-door` | 76 | An advent calendar of screenshots: one door a day, each hiding a real moment. |
+| 974 | [The Review Queue Midnight Pages](https://github.com/altera-skills/the-review-queue-midnight-pages) | `/the-review-queue-midnight-pages` | 74 | A diary written by pull requests: entries in its voice, based on real events. |
+| 975 | [Toolchain Traits](https://github.com/altera-skills/toolchain-traits) | `/toolchain-traits` | 86 | A 16-type personality test scored from agent tool calls: your type, strengths and blind spot. |
+| 976 | [The Wanderlust Games](https://github.com/altera-skills/the-wanderlust-games) | `/the-wanderlust-games` | 77 | An Olympics for travel history: events, medal table and one photo-finish controversy. |
+| 977 | [Flashcard Auction](https://github.com/altera-skills/flashcard-auction) | `/flashcard-auction` | 75 | An auction catalogue for flashcards: lots, provenance, estimates and one bidding war. |
+| 978 | [The Milestone Rewind](https://github.com/altera-skills/the-milestone-rewind) | `/the-milestone-rewind` | 81 | A year-in-review recap of release notes: totals, streaks, top items and one identity label. |
+| 979 | [The Crowd Omens](https://github.com/altera-skills/the-crowd-omens) | `/the-crowd-omens` | 75 | Fortune cookies baked from contributor patterns: one a day, each with a lucky number from real data. |
+| 980 | [The Wishlist Exchange](https://github.com/altera-skills/the-wishlist-exchange) | `/the-wishlist-exchange` | 76 | A stock ticker for order history: price moves, analyst notes and a buy/sell/hold verdict. |
+| 981 | [Shell Looks](https://github.com/altera-skills/shell-looks) | `/shell-looks` | 74 | A fashion runway show for terminal history: looks, designer notes and a best-dressed verdict. |
+| 982 | [Schedule Uncharted](https://github.com/altera-skills/schedule-uncharted) | `/schedule-uncharted` | 74 | An atlas of calendar: regions, borders, capital city and uncharted territory. |
+| 983 | [Habit Ancestry](https://github.com/altera-skills/habit-ancestry) | `/habit-ancestry` | 86 | An ancestry DNA breakdown of habit tracker: percentages, origins and one surprising relative. |
+| 984 | [The Prints Verdict](https://github.com/altera-skills/the-prints-verdict) | `/the-prints-verdict` | 70 | A mock trial of photo albums: charges, evidence with receipts, a defence and a verdict card. |
+| 985 | [File Lottery Ticket](https://github.com/altera-skills/file-lottery-ticket) | `/file-lottery-ticket` | 78 | A lottery ticket drawn from files: lucky numbers, odds, and last week's near-miss. |
+| 986 | [Channel Time Capsule](https://github.com/altera-skills/channel-time-capsule) | `/channel-time-capsule` | 75 | A time capsule of channel stats: what future-you will find, and what present-you hid. |
+| 987 | [Playlist Treasure Map](https://github.com/altera-skills/playlist-treasure-map) | `/playlist-treasure-map` | 75 | A treasure map of playlists: X marks the valuable thing buried three folders deep. |
+| 988 | [The Milestone Lair](https://github.com/altera-skills/the-milestone-lair) | `/the-milestone-lair` | 77 | A villain origin card from client projects: the turning point, the lair and the monologue. |
+| 989 | [TODO Setlist](https://github.com/altera-skills/todo-setlist) | `/todo-setlist` | 79 | A concert setlist from TODOs and comments: opener, deep cuts, encore and the song that always lands. |
+| 990 | [Binge Scoreboard](https://github.com/altera-skills/binge-scoreboard) | `/binge-scoreboard` | 76 | Live sports commentary on watch history: play-by-play, stats and a post-match interview. |
+| 991 | [Appreciation Attendance](https://github.com/altera-skills/appreciation-attendance) | `/appreciation-attendance` | 76 | A school report card for thank-yous to AI: grades per subject, teacher comments and attendance. |
+| 992 | [Deck of Nitpick](https://github.com/altera-skills/deck-of-nitpick) | `/deck-of-nitpick` | 86 | A collectible trading card for code reviews: rarity, stats, special move and a weakness. |
+| 993 | [Collection Weather](https://github.com/altera-skills/collection-weather) | `/collection-weather` | 81 | A weather forecast for collection: today's conditions, risk of storms and a 7-day outlook. |
+| 994 | [New Arrivals Strategy Table](https://github.com/altera-skills/new-arrivals-strategy-table) | `/new-arrivals-strategy-table` | 75 | A board game built from downloads folder: board, cards, house rules and one broken strategy. |
+| 995 | [The Leftovers Keeper](https://github.com/altera-skills/the-leftovers-keeper) | `/the-leftovers-keeper` | 75 | A zoo exhibit for cooking history: species signs, endangered list and feeding times. |
+| 996 | [The Pipeline Survey](https://github.com/altera-skills/the-pipeline-survey) | `/the-pipeline-survey` | 73 | A census report on test results: population, growth, migration and one ghost town. |
+| 997 | [Journal Talent Report](https://github.com/altera-skills/journal-talent-report) | `/journal-talent-report` | 75 | A coach's scouting report on journal: strengths, tendencies and how to beat it. |
+| 998 | [Manuscript Rings](https://github.com/altera-skills/manuscript-rings) | `/manuscript-rings` | 75 | A wedding story for writing drafts: how they met, vows, and the relative who objected. |
+| 999 | [The Margin Final](https://github.com/altera-skills/the-margin-final) | `/the-margin-final` | 81 | A single-elimination bracket for notes: seeds, upsets and one champion. |
+| 1000 | [Reading List: The Book](https://github.com/altera-skills/reading-list-the-book) | `/reading-list-the-book` | 75 | A book cover and blurb for reading list: title, chapter list and a review quote. |
 
 ## How to use a skill
 
-Each skill is a folder under [`skills/`](skills/) with:
+Open any skill's repo, copy its `SKILL.md` (and `skill.yaml`) into your agent's
+skills folder, then invoke its trigger (for example `/echo-meter`).
 
-- `SKILL.md` — the skill itself: trigger, workflow, safety rules and an example
-- `skill.yaml` — metadata (name, title, description, category)
+## Safety rules baked into every skill
 
-Copy any skill folder into your agent's skills directory (for example `~/.claude/skills/<skill-name>/`), then invoke it by its slash command or by describing what you want. `code-birthdays` also ships a tested local script (`skills/code-birthdays/scripts/code_birthdays.py`).
+- Local-only processing; nothing is uploaded by default.
+- Secrets, keys, passwords, tokens, emails and account IDs are redacted.
+- Roast code, patterns and artefacts — never people. No author names on public cards.
+- Example output is always labelled as example/sample data.
+- Viral scores are a heuristic, not a promise of reach.
 
-## Design rules (every skill)
+## Catalog files
 
-- **Local-only.** Data is read from your own machine; nothing is uploaded by default.
-- **Receipts first.** Every joke, score and label is computed from your real data. Missing data is stated, never invented.
-- **Private page, public card.** Full detail stays private; the share card carries redacted aggregates only — no names, emails, secrets or raw private text.
-- **Artefacts, not people.** Skills roast code, files and patterns. They never rank or name people.
-- **Your yes before posting.** Every skill shows you the card and caption first. Nothing posts without your approval.
+- [CATALOG.md](CATALOG.md) — full ranked catalog
+- [catalog.json](catalog.json) — machine-readable catalog
+- [REVIVED.md](REVIVED.md) — the 536 skills renamed with coined unique names
+- [sample-cards/](sample-cards/) — sample share cards for the top 10
 
-## About the ranking
-
-Skills are ranked 1–1000 by a transparent heuristic (format familiarity, personal-data specificity, identity-label strength, share-card visual, social loop, safety ease, novelty). The score predicts shareability mechanics; it does not guarantee virality. The top 10 were individually novelty-checked against existing tools; the full set was screened against known benchmarks (Claude Wrapped, Code Eulogy, Repo Dating Profile, court-style skills) so no concept duplicates them. 536 skills carry coined unique names (see [REVIVED.md](REVIVED.md)) after a uniqueness pass removed template-sounding names.
-
-## Sample cards
-
-See [`sample-cards/`](sample-cards/) for sample share cards (labelled sample data).
-
-## License
-
-No license file is included yet, so default copyright applies. If you would like to reuse these skills beyond personal use, open an issue.

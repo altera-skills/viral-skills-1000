@@ -1,5 +1,0 @@
-name: echo-meter
-title: Echo Meter
-description: "How much does your AI just agree with you? A personal echo score from your own chats."
-category: Viral Skills
-include_in_prompt: true

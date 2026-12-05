@@ -1,5 +1,0 @@
-name: shell-attendance
-title: "Shell Attendance"
-description: "A school report card for terminal history: grades per subject, teacher comments and attendance."
-category: Viral Skills
-include_in_prompt: true

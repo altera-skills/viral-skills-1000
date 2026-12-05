@@ -1,5 +1,0 @@
-name: client-project-stock-ticker
-title: "Client Project Stock Ticker"
-description: "A stock ticker for client projects: price moves, analyst notes and a buy/sell/hold verdict."
-category: Viral Skills
-include_in_prompt: true

@@ -1,5 +1,0 @@
-name: dependency-bidding-floor
-title: "Dependency Bidding Floor"
-description: "An auction catalogue for dependencies: lots, provenance, estimates and one bidding war."
-category: Viral Skills
-include_in_prompt: true

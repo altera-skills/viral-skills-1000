@@ -1,5 +1,0 @@
-name: file-board-game
-title: "File Board Game"
-description: "A board game built from files: board, cards, house rules and one broken strategy."
-category: Viral Skills
-include_in_prompt: true

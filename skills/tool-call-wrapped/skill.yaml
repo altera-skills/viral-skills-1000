@@ -1,5 +1,0 @@
-name: tool-call-wrapped
-title: "Tool Call Wrapped"
-description: "A year-in-review recap of agent tool calls: totals, streaks, top items and one identity label."
-category: Viral Skills
-include_in_prompt: true

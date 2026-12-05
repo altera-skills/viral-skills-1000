@@ -1,5 +1,0 @@
-name: tool-call-on-trial
-title: "Tool Call on Trial"
-description: "A mock trial of agent tool calls: charges, evidence with receipts, a defence and a verdict card."
-category: Viral Skills
-include_in_prompt: true

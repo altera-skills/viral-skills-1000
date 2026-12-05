@@ -1,5 +1,0 @@
-name: todo-stock-ticker
-title: "TODO Stock Ticker"
-description: "A stock ticker for TODOs and comments: price moves, analyst notes and a buy/sell/hold verdict."
-category: Viral Skills
-include_in_prompt: true

@@ -1,5 +1,0 @@
-name: commit-personality-test
-title: "Commit Personality Test"
-description: "A 16-type personality test scored from commit times: your type, strengths and blind spot."
-category: Viral Skills
-include_in_prompt: true

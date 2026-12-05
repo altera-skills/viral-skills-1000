@@ -1,5 +1,0 @@
-name: model-weather
-title: "Model Weather"
-description: "A weather forecast for model usage: today's conditions, risk of storms and a 7-day outlook."
-category: Viral Skills
-include_in_prompt: true

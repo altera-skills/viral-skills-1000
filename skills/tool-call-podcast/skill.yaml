@@ -1,5 +1,0 @@
-name: tool-call-podcast
-title: "Tool Call Podcast"
-description: "A podcast episode about agent tool calls: cold open, segments, and a listener question segment."
-category: Viral Skills
-include_in_prompt: true

@@ -1,5 +1,0 @@
-name: design-file-stock-ticker
-title: "Design File Stock Ticker"
-description: "A stock ticker for design files: price moves, analyst notes and a buy/sell/hold verdict."
-category: Viral Skills
-include_in_prompt: true

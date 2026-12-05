@@ -1,5 +1,0 @@
-name: repo-stat-cards
-title: "Repo Stat Cards"
-description: "A collectible trading card for repo structure: rarity, stats, special move and a weakness."
-category: Viral Skills
-include_in_prompt: true

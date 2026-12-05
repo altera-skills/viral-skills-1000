@@ -1,5 +1,0 @@
-name: lockfile-weakness-map
-title: "Lockfile Weakness Map"
-description: "A coach's scouting report on dependencies: strengths, tendencies and how to beat it."
-category: Viral Skills
-include_in_prompt: true

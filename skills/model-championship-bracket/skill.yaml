@@ -1,5 +1,0 @@
-name: model-championship-bracket
-title: "Model Championship Bracket"
-description: "A single-elimination bracket for model usage: seeds, upsets and one champion."
-category: Viral Skills
-include_in_prompt: true

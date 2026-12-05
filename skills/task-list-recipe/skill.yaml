@@ -1,5 +1,0 @@
-name: task-list-recipe
-title: "Task List Recipe"
-description: "A recipe card for task list: ingredients, method, and why it sometimes fails."
-category: Viral Skills
-include_in_prompt: true

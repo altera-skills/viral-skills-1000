@@ -1,5 +1,0 @@
-name: dependency-teacher-comments
-title: "Dependency Teacher Comments"
-description: "A school report card for dependencies: grades per subject, teacher comments and attendance."
-category: Viral Skills
-include_in_prompt: true

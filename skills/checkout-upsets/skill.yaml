@@ -1,5 +1,0 @@
-name: checkout-upsets
-title: "Checkout Upsets"
-description: "A single-elimination bracket for order history: seeds, upsets and one champion."
-category: Viral Skills
-include_in_prompt: true

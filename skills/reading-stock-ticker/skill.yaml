@@ -1,5 +1,0 @@
-name: reading-stock-ticker
-title: "Reading Stock Ticker"
-description: "A stock ticker for reading history: price moves, analyst notes and a buy/sell/hold verdict."
-category: Viral Skills
-include_in_prompt: true
